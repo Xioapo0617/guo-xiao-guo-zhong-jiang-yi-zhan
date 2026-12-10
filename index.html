@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light" />
 <link rel="icon" href="data:," />
-<title>國小國中講義站 — 小五、小六、國七～國九・108 課綱</title>
+<title>國小國中講義站 — 小五・小六・國一～國三</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
@@ -206,47 +206,41 @@ footer{text-align:left;color:var(--muted);font-size:13.5px;padding:28px 0 4px;bo
 <body>
 <div class="wrap">
 
-<nav class="topnav" aria-label="科目導覽"><div class="topnav-inner">
-  <button class="gnav-btn active" data-grade-nav="5" type="button">小五</button>
-  <button class="gnav-btn" data-grade-nav="6" type="button">小六</button>
-  <button class="gnav-btn" data-grade-nav="7" type="button">國七</button>
-  <button class="gnav-btn" data-grade-nav="8" type="button">國八</button>
-  <button class="gnav-btn" data-grade-nav="9" type="button">國九</button>
+<nav class="topnav" aria-label="主導覽"><div class="topnav-inner">
   <button class="nav-btn active" data-view="home" type="button">首頁</button>
-  <button class="nav-btn" data-view="chi" type="button">國語</button>
-  <button class="nav-btn" data-view="eng" type="button">英語</button>
-  <button class="nav-btn" data-view="math" type="button">數學</button>
-  <button class="nav-btn" data-view="soc" type="button">社會</button>
-  <button class="nav-btn" data-view="sci" type="button">自然</button>
+  <button class="nav-btn" data-stage-nav="elem" type="button">國小</button>
+  <button class="nav-btn" data-stage-nav="jh" type="button">國中</button>
 </div></nav>
 
-<!-- ================= 首頁 ================= -->
+<!-- ================= 第一層：首頁 ================= -->
 <main class="view show" id="view-home">
   <header class="home-head">
     <h1>國小國中講義站</h1>
-    <p class="home-sub">先選年級，再選科目、再選單元</p>
+    <p class="home-sub">請先選擇國小或國中</p>
   </header>
-  <p class="grade-sec-title">選年級</p>
-  <nav class="grade-list" aria-label="年級清單">
-    <button class="grade-row sel" type="button" data-grade-pick="5"><span class="gname">五年級</span><span class="gmeta">53 個單元</span><span class="gcheck">目前選擇</span></button>
-    <button class="grade-row" type="button" data-grade-pick="6"><span class="gname">六年級</span><span class="gmeta">53 個單元</span><span class="gcheck">目前選擇</span></button>
-    <button class="grade-row" type="button" data-grade-pick="7"><span class="gname">七年級（國七）</span><span class="gmeta">建置中</span><span class="gcheck">目前選擇</span></button>
-    <button class="grade-row" type="button" data-grade-pick="8"><span class="gname">八年級（國八）</span><span class="gmeta">建置中</span><span class="gcheck">目前選擇</span></button>
-    <button class="grade-row" type="button" data-grade-pick="9"><span class="gname">九年級（國九）</span><span class="gmeta">建置中</span><span class="gcheck">目前選擇</span></button>
-  </nav>
-  <p class="grade-sec-title">選科目</p>
-  <nav class="subj-list" aria-label="科目清單">
-    <button class="subj-row" type="button" data-goto="chi"><span class="subj-name">國語</span><span class="subj-meta">10 個單元</span><span class="subj-arrow" aria-hidden="true">›</span></button>
-    <button class="subj-row" type="button" data-goto="eng"><span class="subj-name">英語</span><span class="subj-meta">10 個單元</span><span class="subj-arrow" aria-hidden="true">›</span></button>
-    <button class="subj-row" type="button" data-goto="math"><span class="subj-name">數學</span><span class="subj-meta">12 個單元</span><span class="subj-arrow" aria-hidden="true">›</span></button>
-    <button class="subj-row" type="button" data-goto="soc"><span class="subj-name">社會</span><span class="subj-meta">10 個單元</span><span class="subj-arrow" aria-hidden="true">›</span></button>
-    <button class="subj-row" type="button" data-goto="sci"><span class="subj-name">自然</span><span class="subj-meta">11 個單元</span><span class="subj-arrow" aria-hidden="true">›</span></button>
+  <nav class="subj-list" aria-label="學制清單">
+    <button class="subj-row" type="button" data-stage-pick="elem"><span class="subj-name">國小</span><span class="subj-meta">五年級・六年級</span><span class="subj-arrow" aria-hidden="true">›</span></button>
+    <button class="subj-row" type="button" data-stage-pick="jh"><span class="subj-name">國中</span><span class="subj-meta">國一・國二・國三</span><span class="subj-arrow" aria-hidden="true">›</span></button>
   </nav>
 </main>
 
+<!-- ================= 第二層：選年級 ================= -->
+<section class="view" id="view-stage">
+  <button class="back-btn" type="button" data-goto="home">← 回首頁</button>
+  <header class="page-head"><h1 id="stageTitle">國小</h1><p class="page-sub">請選擇年級</p></header>
+  <nav class="subj-list" id="stageGradeList" aria-label="年級清單"></nav>
+</section>
+
+<!-- ================= 第三層：選科目 ================= -->
+<section class="view" id="view-grade">
+  <button class="back-btn" type="button" id="gradeBackBtn">← 回國小</button>
+  <header class="page-head"><h1 id="gradeTitle">五年級</h1><p class="page-sub">請選擇科目</p></header>
+  <nav class="subj-list" id="gradeSubjList" aria-label="科目清單"></nav>
+</section>
+
 <!-- ================= 國語 ================= -->
 <section class="view" id="view-chi">
-  <button class="back-btn" type="button" data-goto="home">← 回首頁</button>
+  <button class="back-btn subj-back-btn" type="button">← 回五年級</button>
   <header class="page-head"><h1>國語</h1><p class="page-sub">10 個單元</p></header>
 
   
@@ -273,7 +267,7 @@ footer{text-align:left;color:var(--muted);font-size:13.5px;padding:28px 0 4px;bo
 
 <!-- ================= 英語 ================= -->
 <section class="view" id="view-eng">
-  <button class="back-btn" type="button" data-goto="home">← 回首頁</button>
+  <button class="back-btn subj-back-btn" type="button">← 回五年級</button>
   <header class="page-head"><h1>英語</h1><p class="page-sub">10 個單元</p></header>
 
   
@@ -300,7 +294,7 @@ footer{text-align:left;color:var(--muted);font-size:13.5px;padding:28px 0 4px;bo
 
 <!-- ================= 數學 ================= -->
 <section class="view" id="view-math">
-  <button class="back-btn" type="button" data-goto="home">← 回首頁</button>
+  <button class="back-btn subj-back-btn" type="button">← 回五年級</button>
   <header class="page-head"><h1>數學</h1><p class="page-sub">12 個單元</p></header>
 
   
@@ -329,7 +323,7 @@ footer{text-align:left;color:var(--muted);font-size:13.5px;padding:28px 0 4px;bo
 
 <!-- ================= 社會 ================= -->
 <section class="view" id="view-soc">
-  <button class="back-btn" type="button" data-goto="home">← 回首頁</button>
+  <button class="back-btn subj-back-btn" type="button">← 回五年級</button>
   <header class="page-head"><h1>社會</h1><p class="page-sub">10 個單元</p></header>
 
   
@@ -356,7 +350,7 @@ footer{text-align:left;color:var(--muted);font-size:13.5px;padding:28px 0 4px;bo
 
 <!-- ================= 自然 ================= -->
 <section class="view" id="view-sci">
-  <button class="back-btn" type="button" data-goto="home">← 回首頁</button>
+  <button class="back-btn subj-back-btn" type="button">← 回五年級</button>
   <header class="page-head"><h1>自然</h1><p class="page-sub">11 個單元</p></header>
 
   
@@ -384,7 +378,7 @@ footer{text-align:left;color:var(--muted);font-size:13.5px;padding:28px 0 4px;bo
 
 <!-- ================= 生物 ================= -->
 <section class="view" id="view-bio">
-  <button class="back-btn" type="button" data-goto="home">← 回首頁</button>
+  <button class="back-btn subj-back-btn" type="button">← 回五年級</button>
   <header class="page-head"><h1>生物</h1><p class="page-sub">建置中</p></header>
   <div class="card bio">
     <div class="search-row" style="display:none"><input type="search" placeholder="搜尋這一科的單元…" data-filter="bioUnits" aria-label="搜尋生物單元" /></div>
@@ -395,7 +389,7 @@ footer{text-align:left;color:var(--muted);font-size:13.5px;padding:28px 0 4px;bo
 
 <!-- ================= 理化 ================= -->
 <section class="view" id="view-phy">
-  <button class="back-btn" type="button" data-goto="home">← 回首頁</button>
+  <button class="back-btn subj-back-btn" type="button">← 回五年級</button>
   <header class="page-head"><h1>理化</h1><p class="page-sub">建置中</p></header>
   <div class="card phy">
     <div class="search-row" style="display:none"><input type="search" placeholder="搜尋這一科的單元…" data-filter="phyUnits" aria-label="搜尋理化單元" /></div>
@@ -406,7 +400,7 @@ footer{text-align:left;color:var(--muted);font-size:13.5px;padding:28px 0 4px;bo
 
 <!-- ================= 地科 ================= -->
 <section class="view" id="view-earth">
-  <button class="back-btn" type="button" data-goto="home">← 回首頁</button>
+  <button class="back-btn subj-back-btn" type="button">← 回五年級</button>
   <header class="page-head"><h1>地科</h1><p class="page-sub">建置中</p></header>
   <div class="card earth">
     <div class="search-row" style="display:none"><input type="search" placeholder="搜尋這一科的單元…" data-filter="earthUnits" aria-label="搜尋地科單元" /></div>
@@ -417,7 +411,7 @@ footer{text-align:left;color:var(--muted);font-size:13.5px;padding:28px 0 4px;bo
 
 <!-- ================= 歷史 ================= -->
 <section class="view" id="view-his">
-  <button class="back-btn" type="button" data-goto="home">← 回首頁</button>
+  <button class="back-btn subj-back-btn" type="button">← 回五年級</button>
   <header class="page-head"><h1>歷史</h1><p class="page-sub">建置中</p></header>
   <div class="card his">
     <div class="search-row" style="display:none"><input type="search" placeholder="搜尋這一科的單元…" data-filter="hisUnits" aria-label="搜尋歷史單元" /></div>
@@ -428,7 +422,7 @@ footer{text-align:left;color:var(--muted);font-size:13.5px;padding:28px 0 4px;bo
 
 <!-- ================= 地理 ================= -->
 <section class="view" id="view-geo">
-  <button class="back-btn" type="button" data-goto="home">← 回首頁</button>
+  <button class="back-btn subj-back-btn" type="button">← 回五年級</button>
   <header class="page-head"><h1>地理</h1><p class="page-sub">建置中</p></header>
   <div class="card geo">
     <div class="search-row" style="display:none"><input type="search" placeholder="搜尋這一科的單元…" data-filter="geoUnits" aria-label="搜尋地理單元" /></div>
@@ -439,7 +433,7 @@ footer{text-align:left;color:var(--muted);font-size:13.5px;padding:28px 0 4px;bo
 
 <!-- ================= 公民 ================= -->
 <section class="view" id="view-civ">
-  <button class="back-btn" type="button" data-goto="home">← 回首頁</button>
+  <button class="back-btn subj-back-btn" type="button">← 回五年級</button>
   <header class="page-head"><h1>公民</h1><p class="page-sub">建置中</p></header>
   <div class="card civ">
     <div class="search-row" style="display:none"><input type="search" placeholder="搜尋這一科的單元…" data-filter="civUnits" aria-label="搜尋公民單元" /></div>
@@ -491,11 +485,15 @@ footer{text-align:left;color:var(--muted);font-size:13.5px;padding:28px 0 4px;bo
   </div>
 </section>
 
-<footer>國小國中講義站 ・ 小五、小六、國七～國九</footer>
+<footer>國小國中講義站 ・ 小五・小六・國一～國三</footer>
 </div>
 
 <script>
+window.CUR_STAGE='elem';
 window.CUR_GRADE=5;
+window.GRADE_LABELS={5:'五年級',6:'六年級',7:'國一',8:'國二',9:'國三'};
+window.STAGE_LABELS={elem:'國小',jh:'國中'};
+window.STAGE_GRADES={elem:[5,6],jh:[7,8,9]};
 window.GRADE_SUBJECTS={
   5:[{id:'chi',name:'國語'},{id:'eng',name:'英語'},{id:'math',name:'數學'},{id:'soc',name:'社會'},{id:'sci',name:'自然'}],
   6:[{id:'chi',name:'國語'},{id:'eng',name:'英語'},{id:'math',name:'數學'},{id:'soc',name:'社會'},{id:'sci',name:'自然'}],
@@ -510,11 +508,24 @@ window.getGradeUnitData=function(g){
   if(g===9) return window.UNIT_DATA9;
   return window.UNIT_DATA;
 };
+window.updateTopnavActive=function(viewName){
+  var curView=viewName;
+  if(!curView){
+    var active=document.querySelector('.view.show');
+    curView=active?active.id.replace('view-',''):'home';
+  }
+  var stage=(curView==='home')?'home':(curView==='stage'?window.CUR_STAGE:(window.CUR_GRADE>=7?'jh':'elem'));
+  document.querySelectorAll('.topnav-inner .nav-btn').forEach(function(b){
+    var isHome=b.getAttribute('data-view')==='home';
+    var st=b.getAttribute('data-stage-nav');
+    b.classList.toggle('active', stage==='home'?isHome:(st===stage));
+  });
+};
 (function(){
   function show(name){
     document.querySelectorAll('.view').forEach(function(v){v.classList.remove('show')});
     var el=document.getElementById('view-'+name); if(el) el.classList.add('show');
-    document.querySelectorAll('.nav-btn').forEach(function(b){b.classList.toggle('active',b.getAttribute('data-view')===name)});
+    window.updateTopnavActive(name);
     window.scrollTo({top:0,behavior:'smooth'});
     try{history.replaceState(null,'','#'+name)}catch(e){}
   }
@@ -523,12 +534,20 @@ window.getGradeUnitData=function(g){
   if(topnavInner){
     topnavInner.addEventListener('click',function(e){
       var btn=e.target.closest('.nav-btn');
-      if(btn) show(btn.getAttribute('data-view'));
+      if(!btn) return;
+      var v=btn.getAttribute('data-view');
+      var st=btn.getAttribute('data-stage-nav');
+      if(v==='home') show('home');
+      else if(st&&window.openStage) window.openStage(st);
     });
   }
   document.addEventListener('click',function(e){
-    var btn=e.target.closest('[data-goto]');
-    if(btn) show(btn.getAttribute('data-goto'));
+    var gbtn=e.target.closest('[data-goto]');
+    if(gbtn){ show(gbtn.getAttribute('data-goto')); return; }
+    var sbtn=e.target.closest('[data-stage-pick]');
+    if(sbtn&&window.openStage){ window.openStage(sbtn.getAttribute('data-stage-pick')); return; }
+    var sb=e.target.closest('.subj-back-btn');
+    if(sb&&window.openGrade){ window.openGrade(window.CUR_GRADE||5); }
   });
   document.querySelectorAll('[data-filter]').forEach(function(inp){
     inp.addEventListener('input',function(){
@@ -537,8 +556,6 @@ window.getGradeUnitData=function(g){
       list.querySelectorAll('li').forEach(function(li){li.style.display=(!q||li.textContent.toLowerCase().indexOf(q)>-1)?'':'none'});
     });
   });
-  var h=(location.hash||'').replace('#','');
-  if(['chi','eng','math','soc','sci','bio','phy','earth','his','geo','civ'].indexOf(h)>-1) show(h);
 })();
 </script>
 
@@ -676,7 +693,7 @@ function openUnit(subj,idx){
   buildQuiz(d); renderWrongBook(); renderReward(); switchUTab('lecture');
   document.querySelectorAll('.view').forEach(function(v){v.classList.remove('show');});
   document.getElementById('view-unit').classList.add('show');
-  document.querySelectorAll('.nav-btn').forEach(function(b){b.classList.toggle('active',b.getAttribute('data-view')===subj);});
+  if(window.updateTopnavActive) window.updateTopnavActive('unit');
   var src=window.getGradeUnitData(window.CUR_GRADE||5);
   var list=(src&&src[subj])||[];
   var nextUnit=list[idx+1]||null;
@@ -2102,61 +2119,32 @@ window.FIGMAP7 = window.FIGMAP7 || {chi:[],eng:[],math:[],bio:[],his:[],geo:[],c
 window.FIGMAP8 = window.FIGMAP8 || {chi:[],eng:[],math:[],phy:[],his:[],geo:[],civ:[]};
 window.FIGMAP9 = window.FIGMAP9 || {chi:[],eng:[],math:[],phy:[],earth:[],his:[],geo:[],civ:[]};
 
-/* ===== 年級切換：小五 / 小六 / 國七 / 國八 / 國九 ===== */
+/* ===== 四層分頁導覽：首頁 → 學制（國小/國中） → 年級 → 科目（單元清單） ===== */
 (function(){
-  var GRADE_LABELS={5:'五年級',6:'六年級',7:'七年級',8:'八年級',9:'九年級'};
+  var GRADE_LABELS=window.GRADE_LABELS||{5:'五年級',6:'六年級',7:'國一',8:'國二',9:'國三'};
+  var STAGE_LABELS=window.STAGE_LABELS||{elem:'國小',jh:'國中'};
+  var STAGE_GRADES=window.STAGE_GRADES||{elem:[5,6],jh:[7,8,9]};
   function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');}
   function dataFor(g,subj){
     var src=window.getGradeUnitData(g);
     return (src&&src[subj])?src[subj]:[];
   }
-  function getActiveViewId(){
-    var active=document.querySelector('.view.show');
-    return active?active.id.replace('view-',''):'home';
-  }
-  function renderTopnavSubjects(g,activeView){
-    var inner=document.querySelector('.topnav-inner'); if(!inner)return;
-    inner.querySelectorAll('.nav-btn').forEach(function(b){
-      if(b.getAttribute('data-view')!=='home') b.remove();
-    });
-    var subjs=window.GRADE_SUBJECTS[g]||window.GRADE_SUBJECTS[5];
-    subjs.forEach(function(s){
-      var btn=document.createElement('button');
-      btn.type='button';
-      btn.className='nav-btn'+(activeView===s.id?' active':'');
-      btn.setAttribute('data-view',s.id);
-      btn.textContent=s.name;
-      inner.appendChild(btn);
-    });
-    var homeBtn=inner.querySelector('.nav-btn[data-view="home"]');
-    if(homeBtn) homeBtn.classList.toggle('active',activeView==='home');
-  }
-  function renderHomeSubjects(g){
-    var list=document.querySelector('#view-home .subj-list'); if(!list)return;
-    var subjs=window.GRADE_SUBJECTS[g]||window.GRADE_SUBJECTS[5];
-    list.innerHTML=subjs.map(function(s){
-      var units=dataFor(g,s.id);
-      var metaText=units.length?units.length+' 個單元':'建置中';
-      return '<button class="subj-row" type="button" data-goto="'+esc(s.id)+'"><span class="subj-name">'+esc(s.name)+'</span><span class="subj-meta">'+esc(metaText)+'</span><span class="subj-arrow" aria-hidden="true">›</span></button>';
-    }).join('');
-  }
-  function updateGradeMetas(){
-    document.querySelectorAll('[data-grade-pick]').forEach(function(row){
-      var g=parseInt(row.getAttribute('data-grade-pick'),10);
-      var subjs=window.GRADE_SUBJECTS[g]||[];
-      var total=0;
-      subjs.forEach(function(s){ total+=dataFor(g,s.id).length; });
-      var meta=row.querySelector('.gmeta');
-      if(meta) meta.textContent=total>0?(total+' 個單元'):'建置中';
-    });
+  function gradeTotalUnits(g){
+    var subjs=window.GRADE_SUBJECTS[g]||[];
+    var total=0;
+    subjs.forEach(function(s){ total+=dataFor(g,s.id).length; });
+    return total;
   }
   function rebuildLists(g){
     var subjs=window.GRADE_SUBJECTS[g]||window.GRADE_SUBJECTS[5];
+    var backLabel='← 回'+(GRADE_LABELS[g]||'年級');
     subjs.forEach(function(s){
       var subj=s.id;
       var units=dataFor(g,subj);
       var view=document.getElementById('view-'+subj);
       if(view){
+        var backBtn=view.querySelector('.subj-back-btn');
+        if(backBtn) backBtn.textContent=backLabel;
         var h1=view.querySelector('.page-head h1');
         if(h1) h1.textContent=s.name;
         var sub=view.querySelector('.page-sub');
@@ -2188,36 +2176,78 @@ window.FIGMAP9 = window.FIGMAP9 || {chi:[],eng:[],math:[],phy:[],earth:[],his:[]
       }
     });
   }
-  function setGrade(g){
+  function openStage(stage){
+    if(!STAGE_GRADES[stage]) stage='elem';
+    window.CUR_STAGE=stage;
+    var title=document.getElementById('stageTitle');
+    if(title) title.textContent=STAGE_LABELS[stage]||'國小';
+    var list=document.getElementById('stageGradeList');
+    if(list){
+      var grades=STAGE_GRADES[stage];
+      list.innerHTML=grades.map(function(g){
+        var total=gradeTotalUnits(g);
+        var meta=total>0?(total+' 個單元'):'建置中';
+        return '<button class="subj-row" type="button" data-grade-pick="'+g+'"><span class="subj-name">'+esc(GRADE_LABELS[g]||'')+'</span><span class="subj-meta">'+esc(meta)+'</span><span class="subj-arrow" aria-hidden="true">›</span></button>';
+      }).join('');
+      list.querySelectorAll('[data-grade-pick]').forEach(function(b){
+        b.addEventListener('click',function(){
+          openGrade(parseInt(b.getAttribute('data-grade-pick'),10));
+        });
+      });
+    }
+    if(window.showView) window.showView('stage');
+  }
+  function openGrade(g){
     if(!window.GRADE_SUBJECTS[g]) g=5;
     window.CUR_GRADE=g;
-    document.querySelectorAll('[data-grade-pick]').forEach(function(b){
-      b.classList.toggle('sel',parseInt(b.getAttribute('data-grade-pick'),10)===g);
-    });
-    document.querySelectorAll('[data-grade-nav]').forEach(function(b){
-      b.classList.toggle('active',parseInt(b.getAttribute('data-grade-nav'),10)===g);
-    });
-    var curView=getActiveViewId();
-    var subjs=window.GRADE_SUBJECTS[g]||[];
-    var validSubj=subjs.some(function(s){return s.id===curView;});
-    var nextView=(curView==='home'||validSubj)?curView:'home';
-    renderTopnavSubjects(g,nextView);
-    renderHomeSubjects(g);
-    updateGradeMetas();
-    rebuildLists(g);
-    if(curView!==nextView){
-      if(window.showView) window.showView('home');
+    window.CUR_STAGE=(g>=7)?'jh':'elem';
+    var backBtn=document.getElementById('gradeBackBtn');
+    if(backBtn) backBtn.textContent='← 回'+(STAGE_LABELS[window.CUR_STAGE]||'國小');
+    var title=document.getElementById('gradeTitle');
+    if(title) title.textContent=GRADE_LABELS[g]||'五年級';
+    var list=document.getElementById('gradeSubjList');
+    if(list){
+      var subjs=window.GRADE_SUBJECTS[g];
+      list.innerHTML=subjs.map(function(s){
+        var units=dataFor(g,s.id);
+        var meta=units.length?(units.length+' 個單元'):'建置中';
+        return '<button class="subj-row" type="button" data-subj-pick="'+esc(s.id)+'"><span class="subj-name">'+esc(s.name)+'</span><span class="subj-meta">'+esc(meta)+'</span><span class="subj-arrow" aria-hidden="true">›</span></button>';
+      }).join('');
+      list.querySelectorAll('[data-subj-pick]').forEach(function(b){
+        b.addEventListener('click',function(){
+          openSubject(b.getAttribute('data-subj-pick'));
+        });
+      });
     }
-    if(typeof syncTopnavHeight==='function') syncTopnavHeight();
+    rebuildLists(g);
+    if(window.showView) window.showView('grade');
   }
-  document.querySelectorAll('[data-grade-pick]').forEach(function(b){
-    b.addEventListener('click',function(){ setGrade(parseInt(b.getAttribute('data-grade-pick'),10)); });
-  });
-  document.querySelectorAll('[data-grade-nav]').forEach(function(b){
-    b.addEventListener('click',function(){ setGrade(parseInt(b.getAttribute('data-grade-nav'),10)); });
-  });
-  window.setGrade=setGrade;
-  setGrade(window.CUR_GRADE||5);
+  function openSubject(subj){
+    var g=window.CUR_GRADE||5;
+    var subjs=window.GRADE_SUBJECTS[g]||window.GRADE_SUBJECTS[5];
+    if(!subjs.some(function(s){return s.id===subj;})){
+      if(window.showView) window.showView('home');
+      return;
+    }
+    rebuildLists(g);
+    if(window.showView) window.showView(subj);
+  }
+  var gradeBackBtn=document.getElementById('gradeBackBtn');
+  if(gradeBackBtn){
+    gradeBackBtn.addEventListener('click',function(){
+      openStage(window.CUR_STAGE||'elem');
+    });
+  }
+  window.openStage=openStage;
+  window.openGrade=openGrade;
+  window.openSubject=openSubject;
+  window.setGrade=function(g){ openGrade(g); };
+  rebuildLists(window.CUR_GRADE||5);
+  var h=(location.hash||'').replace('#','');
+  if(['chi','eng','math','soc','sci','bio','phy','earth','his','geo','civ'].indexOf(h)>-1){
+    openSubject(h);
+  }
+  if(typeof syncTopnavHeight==='function') syncTopnavHeight();
 })();
 
 </script>
