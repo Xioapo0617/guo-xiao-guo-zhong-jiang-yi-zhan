@@ -2222,6 +2222,22 @@ window.FIGMAP9 = window.FIGMAP9 || {chi:[],eng:[],math:[],phy:[],earth:[],his:[]
     rebuildLists(g);
     if(window.showView) window.showView('grade');
   }
+  var DATA_LOAD_CACHE={};
+  function loadJuniorSubject(g,subj){
+    var units=dataFor(g,subj);
+    if(units&&units.length) return Promise.resolve(units);
+    var key='g'+g+'-'+subj;
+    if(DATA_LOAD_CACHE[key]) return DATA_LOAD_CACHE[key];
+    DATA_LOAD_CACHE[key]=new Promise(function(resolve){
+      var s=document.createElement('script');
+      s.src='data/'+key+'.js';
+      s.async=true;
+      s.onload=function(){ resolve(dataFor(g,subj)||[]); };
+      s.onerror=function(){ resolve([]); };
+      document.head.appendChild(s);
+    });
+    return DATA_LOAD_CACHE[key];
+  }
   function openSubject(subj){
     var g=window.CUR_GRADE||5;
     var subjs=window.GRADE_SUBJECTS[g]||window.GRADE_SUBJECTS[5];
@@ -2231,6 +2247,11 @@ window.FIGMAP9 = window.FIGMAP9 || {chi:[],eng:[],math:[],phy:[],earth:[],his:[]
     }
     rebuildLists(g);
     if(window.showView) window.showView(subj);
+    if(g>=7 && dataFor(g,subj).length===0){
+      loadJuniorSubject(g,subj).then(function(){
+        if((window.CUR_GRADE||5)===g) rebuildLists(g);
+      });
+    }
   }
   var gradeBackBtn=document.getElementById('gradeBackBtn');
   if(gradeBackBtn){
@@ -2241,6 +2262,7 @@ window.FIGMAP9 = window.FIGMAP9 || {chi:[],eng:[],math:[],phy:[],earth:[],his:[]
   window.openStage=openStage;
   window.openGrade=openGrade;
   window.openSubject=openSubject;
+  window.loadJuniorSubject=loadJuniorSubject;
   window.setGrade=function(g){ openGrade(g); };
   rebuildLists(window.CUR_GRADE||5);
   var h=(location.hash||'').replace('#','');
