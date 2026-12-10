@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light" />
 <link rel="icon" href="data:," />
-<title>國小國中講義站 — 小五・小六五科・108 課綱</title>
+<title>國小國中講義站 — 小五、小六、國七～國九・108 課綱</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
@@ -209,6 +209,9 @@ footer{text-align:left;color:var(--muted);font-size:13.5px;padding:28px 0 4px;bo
 <nav class="topnav" aria-label="科目導覽"><div class="topnav-inner">
   <button class="gnav-btn active" data-grade-nav="5" type="button">小五</button>
   <button class="gnav-btn" data-grade-nav="6" type="button">小六</button>
+  <button class="gnav-btn" data-grade-nav="7" type="button">國七</button>
+  <button class="gnav-btn" data-grade-nav="8" type="button">國八</button>
+  <button class="gnav-btn" data-grade-nav="9" type="button">國九</button>
   <button class="nav-btn active" data-view="home" type="button">首頁</button>
   <button class="nav-btn" data-view="chi" type="button">國語</button>
   <button class="nav-btn" data-view="eng" type="button">英語</button>
@@ -227,6 +230,9 @@ footer{text-align:left;color:var(--muted);font-size:13.5px;padding:28px 0 4px;bo
   <nav class="grade-list" aria-label="年級清單">
     <button class="grade-row sel" type="button" data-grade-pick="5"><span class="gname">五年級</span><span class="gmeta">53 個單元</span><span class="gcheck">目前選擇</span></button>
     <button class="grade-row" type="button" data-grade-pick="6"><span class="gname">六年級</span><span class="gmeta">53 個單元</span><span class="gcheck">目前選擇</span></button>
+    <button class="grade-row" type="button" data-grade-pick="7"><span class="gname">七年級（國七）</span><span class="gmeta">建置中</span><span class="gcheck">目前選擇</span></button>
+    <button class="grade-row" type="button" data-grade-pick="8"><span class="gname">八年級（國八）</span><span class="gmeta">建置中</span><span class="gcheck">目前選擇</span></button>
+    <button class="grade-row" type="button" data-grade-pick="9"><span class="gname">九年級（國九）</span><span class="gmeta">建置中</span><span class="gcheck">目前選擇</span></button>
   </nav>
   <p class="grade-sec-title">選科目</p>
   <nav class="subj-list" aria-label="科目清單">
@@ -259,7 +265,7 @@ footer{text-align:left;color:var(--muted);font-size:13.5px;padding:28px 0 4px;bo
       <li><span class="unit-no"></span><div><div class="ut">應用文與實用寫作</div></div></li>
       <li><span class="unit-no"></span><div><div class="ut">古典詩文與文化</div></div></li>
     </ol>
-    
+    <div class="empty-box" id="chiEmpty" style="display:none"><div class="big">本科目講義建置中，敬請期待</div><p>我們正在整理對應 108 課綱的單元講義與測驗題庫，完成後就會在這裡上架。</p></div>
   </div>
 
   
@@ -286,6 +292,7 @@ footer{text-align:left;color:var(--muted);font-size:13.5px;padding:28px 0 4px;bo
       <li><span class="unit-no"></span><div><div class="ut">簡易短文、歌謠與故事閱讀</div></div></li>
       <li><span class="unit-no"></span><div><div class="ut">節慶文化與國際理解</div></div></li>
     </ol>
+    <div class="empty-box" id="engEmpty" style="display:none"><div class="big">本科目講義建置中，敬請期待</div><p>我們正在整理對應 108 課綱的單元講義與測驗題庫，完成後就會在這裡上架。</p></div>
   </div>
 
   
@@ -314,6 +321,7 @@ footer{text-align:left;color:var(--muted);font-size:13.5px;padding:28px 0 4px;bo
       <li><span class="unit-no"></span><div><div class="ut">立體圖形：柱體、錐體、球與空間關係</div></div></li>
       <li><span class="unit-no"></span><div><div class="ut">統計圖表：折線圖</div></div></li>
     </ol>
+    <div class="empty-box" id="mathEmpty" style="display:none"><div class="big">本科目講義建置中，敬請期待</div><p>我們正在整理對應 108 課綱的單元講義與測驗題庫，完成後就會在這裡上架。</p></div>
   </div>
 
   
@@ -340,6 +348,7 @@ footer{text-align:left;color:var(--muted);font-size:13.5px;padding:28px 0 4px;bo
       <li><span class="unit-no"></span><div><div class="ut">開港通商與日治時期的臺灣</div></div></li>
       <li><span class="unit-no"></span><div><div class="ut">日治建設、社會變遷與環境永續的經濟生活</div></div></li>
     </ol>
+    <div class="empty-box" id="socEmpty" style="display:none"><div class="big">本科目講義建置中，敬請期待</div><p>我們正在整理對應 108 課綱的單元講義與測驗題庫，完成後就會在這裡上架。</p></div>
   </div>
 
   
@@ -367,9 +376,76 @@ footer{text-align:left;color:var(--muted);font-size:13.5px;padding:28px 0 4px;bo
       <li><span class="unit-no"></span><div><div class="ut">植物的構造、光合作用與繁殖</div></div></li>
       <li><span class="unit-no"></span><div><div class="ut">熱的傳播與保溫</div></div></li>
     </ol>
+    <div class="empty-box" id="sciEmpty" style="display:none"><div class="big">本科目講義建置中，敬請期待</div><p>我們正在整理對應 108 課綱的單元講義與測驗題庫，完成後就會在這裡上架。</p></div>
   </div>
 
   
+</section>
+
+<!-- ================= 生物 ================= -->
+<section class="view" id="view-bio">
+  <button class="back-btn" type="button" data-goto="home">← 回首頁</button>
+  <header class="page-head"><h1>生物</h1><p class="page-sub">建置中</p></header>
+  <div class="card bio">
+    <div class="search-row" style="display:none"><input type="search" placeholder="搜尋這一科的單元…" data-filter="bioUnits" aria-label="搜尋生物單元" /></div>
+    <ol class="unit-list" id="bioUnits"></ol>
+    <div class="empty-box" id="bioEmpty"><div class="big">本科目講義建置中，敬請期待</div><p>我們正在整理對應 108 課綱的單元講義與測驗題庫，完成後就會在這裡上架。</p></div>
+  </div>
+</section>
+
+<!-- ================= 理化 ================= -->
+<section class="view" id="view-phy">
+  <button class="back-btn" type="button" data-goto="home">← 回首頁</button>
+  <header class="page-head"><h1>理化</h1><p class="page-sub">建置中</p></header>
+  <div class="card phy">
+    <div class="search-row" style="display:none"><input type="search" placeholder="搜尋這一科的單元…" data-filter="phyUnits" aria-label="搜尋理化單元" /></div>
+    <ol class="unit-list" id="phyUnits"></ol>
+    <div class="empty-box" id="phyEmpty"><div class="big">本科目講義建置中，敬請期待</div><p>我們正在整理對應 108 課綱的單元講義與測驗題庫，完成後就會在這裡上架。</p></div>
+  </div>
+</section>
+
+<!-- ================= 地科 ================= -->
+<section class="view" id="view-earth">
+  <button class="back-btn" type="button" data-goto="home">← 回首頁</button>
+  <header class="page-head"><h1>地科</h1><p class="page-sub">建置中</p></header>
+  <div class="card earth">
+    <div class="search-row" style="display:none"><input type="search" placeholder="搜尋這一科的單元…" data-filter="earthUnits" aria-label="搜尋地科單元" /></div>
+    <ol class="unit-list" id="earthUnits"></ol>
+    <div class="empty-box" id="earthEmpty"><div class="big">本科目講義建置中，敬請期待</div><p>我們正在整理對應 108 課綱的單元講義與測驗題庫，完成後就會在這裡上架。</p></div>
+  </div>
+</section>
+
+<!-- ================= 歷史 ================= -->
+<section class="view" id="view-his">
+  <button class="back-btn" type="button" data-goto="home">← 回首頁</button>
+  <header class="page-head"><h1>歷史</h1><p class="page-sub">建置中</p></header>
+  <div class="card his">
+    <div class="search-row" style="display:none"><input type="search" placeholder="搜尋這一科的單元…" data-filter="hisUnits" aria-label="搜尋歷史單元" /></div>
+    <ol class="unit-list" id="hisUnits"></ol>
+    <div class="empty-box" id="hisEmpty"><div class="big">本科目講義建置中，敬請期待</div><p>我們正在整理對應 108 課綱的單元講義與測驗題庫，完成後就會在這裡上架。</p></div>
+  </div>
+</section>
+
+<!-- ================= 地理 ================= -->
+<section class="view" id="view-geo">
+  <button class="back-btn" type="button" data-goto="home">← 回首頁</button>
+  <header class="page-head"><h1>地理</h1><p class="page-sub">建置中</p></header>
+  <div class="card geo">
+    <div class="search-row" style="display:none"><input type="search" placeholder="搜尋這一科的單元…" data-filter="geoUnits" aria-label="搜尋地理單元" /></div>
+    <ol class="unit-list" id="geoUnits"></ol>
+    <div class="empty-box" id="geoEmpty"><div class="big">本科目講義建置中，敬請期待</div><p>我們正在整理對應 108 課綱的單元講義與測驗題庫，完成後就會在這裡上架。</p></div>
+  </div>
+</section>
+
+<!-- ================= 公民 ================= -->
+<section class="view" id="view-civ">
+  <button class="back-btn" type="button" data-goto="home">← 回首頁</button>
+  <header class="page-head"><h1>公民</h1><p class="page-sub">建置中</p></header>
+  <div class="card civ">
+    <div class="search-row" style="display:none"><input type="search" placeholder="搜尋這一科的單元…" data-filter="civUnits" aria-label="搜尋公民單元" /></div>
+    <ol class="unit-list" id="civUnits"></ol>
+    <div class="empty-box" id="civEmpty"><div class="big">本科目講義建置中，敬請期待</div><p>我們正在整理對應 108 課綱的單元講義與測驗題庫，完成後就會在這裡上架。</p></div>
+  </div>
 </section>
 
 
@@ -415,22 +491,45 @@ footer{text-align:left;color:var(--muted);font-size:13.5px;padding:28px 0 4px;bo
   </div>
 </section>
 
-<footer>國小國中講義站 ・ 小五、小六五科</footer>
+<footer>國小國中講義站 ・ 小五、小六、國七～國九</footer>
 </div>
 
 <script>
 window.CUR_GRADE=5;
+window.GRADE_SUBJECTS={
+  5:[{id:'chi',name:'國語'},{id:'eng',name:'英語'},{id:'math',name:'數學'},{id:'soc',name:'社會'},{id:'sci',name:'自然'}],
+  6:[{id:'chi',name:'國語'},{id:'eng',name:'英語'},{id:'math',name:'數學'},{id:'soc',name:'社會'},{id:'sci',name:'自然'}],
+  7:[{id:'chi',name:'國文'},{id:'eng',name:'英語'},{id:'math',name:'數學'},{id:'bio',name:'生物'},{id:'his',name:'歷史'},{id:'geo',name:'地理'},{id:'civ',name:'公民'}],
+  8:[{id:'chi',name:'國文'},{id:'eng',name:'英語'},{id:'math',name:'數學'},{id:'phy',name:'理化'},{id:'his',name:'歷史'},{id:'geo',name:'地理'},{id:'civ',name:'公民'}],
+  9:[{id:'chi',name:'國文'},{id:'eng',name:'英語'},{id:'math',name:'數學'},{id:'phy',name:'理化'},{id:'earth',name:'地科'},{id:'his',name:'歷史'},{id:'geo',name:'地理'},{id:'civ',name:'公民'}]
+};
+window.getGradeUnitData=function(g){
+  if(g===6) return window.UNIT_DATA6;
+  if(g===7) return window.UNIT_DATA7;
+  if(g===8) return window.UNIT_DATA8;
+  if(g===9) return window.UNIT_DATA9;
+  return window.UNIT_DATA;
+};
 (function(){
-  var navBtns=document.querySelectorAll('.nav-btn');
   function show(name){
     document.querySelectorAll('.view').forEach(function(v){v.classList.remove('show')});
     var el=document.getElementById('view-'+name); if(el) el.classList.add('show');
-    navBtns.forEach(function(b){b.classList.toggle('active',b.getAttribute('data-view')===name)});
+    document.querySelectorAll('.nav-btn').forEach(function(b){b.classList.toggle('active',b.getAttribute('data-view')===name)});
     window.scrollTo({top:0,behavior:'smooth'});
     try{history.replaceState(null,'','#'+name)}catch(e){}
   }
-  navBtns.forEach(function(b){b.addEventListener('click',function(){show(b.getAttribute('data-view'))})});
-  document.querySelectorAll('[data-goto]').forEach(function(b){b.addEventListener('click',function(){show(b.getAttribute('data-goto'))})});
+  window.showView=show;
+  var topnavInner=document.querySelector('.topnav-inner');
+  if(topnavInner){
+    topnavInner.addEventListener('click',function(e){
+      var btn=e.target.closest('.nav-btn');
+      if(btn) show(btn.getAttribute('data-view'));
+    });
+  }
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest('[data-goto]');
+    if(btn) show(btn.getAttribute('data-goto'));
+  });
   document.querySelectorAll('[data-filter]').forEach(function(inp){
     inp.addEventListener('input',function(){
       var list=document.getElementById(inp.getAttribute('data-filter')); if(!list) return;
@@ -439,7 +538,7 @@ window.CUR_GRADE=5;
     });
   });
   var h=(location.hash||'').replace('#','');
-  if(['chi','eng','math','soc','sci'].indexOf(h)>-1) show(h);
+  if(['chi','eng','math','soc','sci','bio','phy','earth','his','geo','civ'].indexOf(h)>-1) show(h);
 })();
 </script>
 
@@ -564,7 +663,7 @@ function collapseLecture(){
     box.appendChild(detail);
   });
 }
-function unitData(){ var src=(window.CUR_GRADE===6&&window.UNIT_DATA6)?window.UNIT_DATA6:window.UNIT_DATA; return (src&&src[cur.subj]&&src[cur.subj][cur.idx])||null; }
+function unitData(){ var src=window.getGradeUnitData(window.CUR_GRADE||5); return (src&&src[cur.subj]&&src[cur.subj][cur.idx])||null; }
 function openUnit(subj,idx){
   cur={subj:subj,idx:idx}; var d=unitData(); if(!d)return;
   document.getElementById('unitTitle').textContent=d.t;
@@ -578,7 +677,7 @@ function openUnit(subj,idx){
   document.querySelectorAll('.view').forEach(function(v){v.classList.remove('show');});
   document.getElementById('view-unit').classList.add('show');
   document.querySelectorAll('.nav-btn').forEach(function(b){b.classList.toggle('active',b.getAttribute('data-view')===subj);});
-  var src=(window.CUR_GRADE===6&&window.UNIT_DATA6)?window.UNIT_DATA6:window.UNIT_DATA;
+  var src=window.getGradeUnitData(window.CUR_GRADE||5);
   var list=(src&&src[subj])||[];
   var nextUnit=list[idx+1]||null;
   var nextBtn=document.getElementById('nextUnitBtn');
@@ -706,7 +805,8 @@ renderReward();
 function gridDots(rows,cols,x0,y0,dx,dy,r,fill){var s='';for(var i=0;i<rows;i++){for(var j=0;j<cols;j++){s+='<circle cx="'+(x0+j*dx)+'" cy="'+(y0+i*dy)+'" r="'+r+'" fill="'+fill+'"/>';}}return s;}
 function renderVisual(){
   var root=document.getElementById('vizRoot'); if(!root)return; root.innerHTML='';
-  var vkey=(window.CUR_GRADE===6?'g6-':'')+cur.subj+':'+cur.idx;
+  var g=window.CUR_GRADE||5;
+  var vkey=(g>5?'g'+g+'-':'')+cur.subj+':'+cur.idx;
   var v=window.VISUALS&&window.VISUALS[vkey]; if(!v)return;
   var card=document.createElement('div'); card.className='viz-card';
   card.innerHTML='<div class="viz-head"><span class="viz-badge">圖像記憶</span><h3>'+v.title+'</h3></div><p class="viz-hint">點圖上的圖形，看說明。</p><div class="viz-stage">'+v.svg+'</div><div class="viz-info" aria-live="polite"><b></b><p></p></div>';
@@ -1067,9 +1167,16 @@ sci:[['animal',null,null],
 [null,'plant',null],
 ['heat',null,null]]
 };
+function getGradeFigMap(g){
+  if(g===6) return window.FIGMAP6;
+  if(g===7) return window.FIGMAP7;
+  if(g===8) return window.FIGMAP8;
+  if(g===9) return window.FIGMAP9;
+  return FIGMAP;
+}
 function conceptFigure(subj,uidx,ci,title,text){
-  var map=(window.CUR_GRADE===6&&window.FIGMAP6)?window.FIGMAP6:FIGMAP;
-  var m=map[subj]; if(!m)return null;
+  var map=getGradeFigMap(window.CUR_GRADE||5);
+  var m=map&&map[subj]; if(!m)return null;
   var row=m[uidx]; if(!row)return null;
   var name=row[ci]; if(!name||!FIG[name])return null;
   return FIG[name]();
@@ -1987,33 +2094,102 @@ window.VISUALS['g6-math:11']={title:'點點看：柱體體積和圓形圖',def:'
 
 </script>
 <script>
-/* ===== 年級切換：小五 / 小六 ===== */
+/* ===== 國中 7-9 年級預先架構（建置中） ===== */
+window.UNIT_DATA7 = window.UNIT_DATA7 || {chi:[],eng:[],math:[],bio:[],his:[],geo:[],civ:[]};
+window.UNIT_DATA8 = window.UNIT_DATA8 || {chi:[],eng:[],math:[],phy:[],his:[],geo:[],civ:[]};
+window.UNIT_DATA9 = window.UNIT_DATA9 || {chi:[],eng:[],math:[],phy:[],earth:[],his:[],geo:[],civ:[]};
+window.FIGMAP7 = window.FIGMAP7 || {chi:[],eng:[],math:[],bio:[],his:[],geo:[],civ:[]};
+window.FIGMAP8 = window.FIGMAP8 || {chi:[],eng:[],math:[],phy:[],his:[],geo:[],civ:[]};
+window.FIGMAP9 = window.FIGMAP9 || {chi:[],eng:[],math:[],phy:[],earth:[],his:[],geo:[],civ:[]};
+
+/* ===== 年級切換：小五 / 小六 / 國七 / 國八 / 國九 ===== */
 (function(){
-  var SUBJS=['chi','eng','math','soc','sci'];
-  var NAMES={chi:'國語',eng:'英語',math:'數學',soc:'社會',sci:'自然'};
-  function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;');}
-  function dataFor(g,subj){return (g===6&&window.UNIT_DATA6)?window.UNIT_DATA6[subj]:window.UNIT_DATA[subj];}
-  function rebuildLists(g){
-    SUBJS.forEach(function(subj){
-      var units=dataFor(g,subj); if(!units)return;
-      var list=document.getElementById(subj+'Units'); if(!list)return;
-      list.innerHTML=units.map(function(u){
-        return '<li><span class="unit-no"></span><div><div class="ut">'+esc(u.t)+'</div></div></li>';
-      }).join('');
-      list.querySelectorAll('li').forEach(function(li,idx){
-        var b=document.createElement('button'); b.type='button'; b.className='unit-open-btn'; b.textContent='開始 →';
-        b.addEventListener('click',function(){ openUnit(subj,idx); });
-        li.appendChild(b);
-      });
-      var view=document.getElementById('view-'+subj);
-      if(view){var sub=view.querySelector('.page-sub'); if(sub)sub.textContent=(g===6?'六年級':'五年級')+' ・ '+units.length+' 個單元';}
+  var GRADE_LABELS={5:'五年級',6:'六年級',7:'七年級',8:'八年級',9:'九年級'};
+  function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');}
+  function dataFor(g,subj){
+    var src=window.getGradeUnitData(g);
+    return (src&&src[subj])?src[subj]:[];
+  }
+  function getActiveViewId(){
+    var active=document.querySelector('.view.show');
+    return active?active.id.replace('view-',''):'home';
+  }
+  function renderTopnavSubjects(g,activeView){
+    var inner=document.querySelector('.topnav-inner'); if(!inner)return;
+    inner.querySelectorAll('.nav-btn').forEach(function(b){
+      if(b.getAttribute('data-view')!=='home') b.remove();
     });
-    document.querySelectorAll('.subj-row').forEach(function(row){
-      var subj=row.getAttribute('data-goto'); var units=dataFor(g,subj); if(!units)return;
-      var meta=row.querySelector('.subj-meta'); if(meta)meta.textContent=units.length+' 個單元';
+    var subjs=window.GRADE_SUBJECTS[g]||window.GRADE_SUBJECTS[5];
+    subjs.forEach(function(s){
+      var btn=document.createElement('button');
+      btn.type='button';
+      btn.className='nav-btn'+(activeView===s.id?' active':'');
+      btn.setAttribute('data-view',s.id);
+      btn.textContent=s.name;
+      inner.appendChild(btn);
+    });
+    var homeBtn=inner.querySelector('.nav-btn[data-view="home"]');
+    if(homeBtn) homeBtn.classList.toggle('active',activeView==='home');
+  }
+  function renderHomeSubjects(g){
+    var list=document.querySelector('#view-home .subj-list'); if(!list)return;
+    var subjs=window.GRADE_SUBJECTS[g]||window.GRADE_SUBJECTS[5];
+    list.innerHTML=subjs.map(function(s){
+      var units=dataFor(g,s.id);
+      var metaText=units.length?units.length+' 個單元':'建置中';
+      return '<button class="subj-row" type="button" data-goto="'+esc(s.id)+'"><span class="subj-name">'+esc(s.name)+'</span><span class="subj-meta">'+esc(metaText)+'</span><span class="subj-arrow" aria-hidden="true">›</span></button>';
+    }).join('');
+  }
+  function updateGradeMetas(){
+    document.querySelectorAll('[data-grade-pick]').forEach(function(row){
+      var g=parseInt(row.getAttribute('data-grade-pick'),10);
+      var subjs=window.GRADE_SUBJECTS[g]||[];
+      var total=0;
+      subjs.forEach(function(s){ total+=dataFor(g,s.id).length; });
+      var meta=row.querySelector('.gmeta');
+      if(meta) meta.textContent=total>0?(total+' 個單元'):'建置中';
+    });
+  }
+  function rebuildLists(g){
+    var subjs=window.GRADE_SUBJECTS[g]||window.GRADE_SUBJECTS[5];
+    subjs.forEach(function(s){
+      var subj=s.id;
+      var units=dataFor(g,subj);
+      var view=document.getElementById('view-'+subj);
+      if(view){
+        var h1=view.querySelector('.page-head h1');
+        if(h1) h1.textContent=s.name;
+        var sub=view.querySelector('.page-sub');
+        if(sub) sub.textContent=(GRADE_LABELS[g]||'')+' ・ '+(units.length?(units.length+' 個單元'):'建置中');
+        var searchRow=view.querySelector('.search-row');
+        var searchInp=view.querySelector('.search-row input');
+        if(searchInp) searchInp.value='';
+        var emptyBox=document.getElementById(subj+'Empty');
+        var list=document.getElementById(subj+'Units');
+        if(units.length>0){
+          if(searchRow) searchRow.style.display='';
+          if(emptyBox) emptyBox.style.display='none';
+          if(list){
+            list.style.display='';
+            list.innerHTML=units.map(function(u){
+              return '<li><span class="unit-no"></span><div><div class="ut">'+esc(u.t)+'</div></div></li>';
+            }).join('');
+            list.querySelectorAll('li').forEach(function(li,idx){
+              var b=document.createElement('button'); b.type='button'; b.className='unit-open-btn'; b.textContent='開始 →';
+              b.addEventListener('click',function(){ openUnit(subj,idx); });
+              li.appendChild(b);
+            });
+          }
+        }else{
+          if(searchRow) searchRow.style.display='none';
+          if(list){ list.innerHTML=''; list.style.display='none'; }
+          if(emptyBox) emptyBox.style.display='';
+        }
+      }
     });
   }
   function setGrade(g){
+    if(!window.GRADE_SUBJECTS[g]) g=5;
     window.CUR_GRADE=g;
     document.querySelectorAll('[data-grade-pick]').forEach(function(b){
       b.classList.toggle('sel',parseInt(b.getAttribute('data-grade-pick'),10)===g);
@@ -2021,28 +2197,27 @@ window.VISUALS['g6-math:11']={title:'點點看：柱體體積和圓形圖',def:'
     document.querySelectorAll('[data-grade-nav]').forEach(function(b){
       b.classList.toggle('active',parseInt(b.getAttribute('data-grade-nav'),10)===g);
     });
+    var curView=getActiveViewId();
+    var subjs=window.GRADE_SUBJECTS[g]||[];
+    var validSubj=subjs.some(function(s){return s.id===curView;});
+    var nextView=(curView==='home'||validSubj)?curView:'home';
+    renderTopnavSubjects(g,nextView);
+    renderHomeSubjects(g);
+    updateGradeMetas();
     rebuildLists(g);
-    var unitView=document.getElementById('view-unit');
-    if(unitView&&unitView.classList.contains('show')){
-      document.querySelectorAll('.view').forEach(function(v){v.classList.remove('show');});
-      document.getElementById('view-home').classList.add('show');
-      document.querySelectorAll('.nav-btn').forEach(function(b){b.classList.toggle('active',b.getAttribute('data-view')==='home');});
-      window.scrollTo({top:0});
+    if(curView!==nextView){
+      if(window.showView) window.showView('home');
     }
+    if(typeof syncTopnavHeight==='function') syncTopnavHeight();
   }
   document.querySelectorAll('[data-grade-pick]').forEach(function(b){
     b.addEventListener('click',function(){ setGrade(parseInt(b.getAttribute('data-grade-pick'),10)); });
   });
   document.querySelectorAll('[data-grade-nav]').forEach(function(b){
-    b.addEventListener('click',function(){
-      setGrade(parseInt(b.getAttribute('data-grade-nav'),10));
-      document.querySelectorAll('.view').forEach(function(v){v.classList.remove('show');});
-      document.getElementById('view-home').classList.add('show');
-      document.querySelectorAll('.nav-btn').forEach(function(b){b.classList.toggle('active',b.getAttribute('data-view')==='home');});
-      window.scrollTo({top:0});
-    });
+    b.addEventListener('click',function(){ setGrade(parseInt(b.getAttribute('data-grade-nav'),10)); });
   });
   window.setGrade=setGrade;
+  setGrade(window.CUR_GRADE||5);
 })();
 
 </script>
