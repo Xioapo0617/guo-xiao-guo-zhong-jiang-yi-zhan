@@ -497,7 +497,7 @@ window.STAGE_GRADES={elem:[5,6],jh:[7,8,9]};
 window.GRADE_SUBJECTS={
   5:[{id:'chi',name:'國語'},{id:'eng',name:'英語'},{id:'math',name:'數學'},{id:'soc',name:'社會'},{id:'sci',name:'自然'}],
   6:[{id:'chi',name:'國語'},{id:'eng',name:'英語'},{id:'math',name:'數學'},{id:'soc',name:'社會'},{id:'sci',name:'自然'}],
-  7:[{id:'chi',name:'國文'},{id:'eng',name:'英語'},{id:'math',name:'數學'},{id:'bio',name:'生物'},{id:'his',name:'歷史'},{id:'geo',name:'地理'},{id:'civ',name:'公民'}],
+  7:[{id:'chi',name:'國文'},{id:'eng',name:'英語'},{id:'math',name:'數學',count:12},{id:'bio',name:'生物'},{id:'his',name:'歷史'},{id:'geo',name:'地理'},{id:'civ',name:'公民'}],
   8:[{id:'chi',name:'國文'},{id:'eng',name:'英語'},{id:'math',name:'數學'},{id:'phy',name:'理化'},{id:'his',name:'歷史'},{id:'geo',name:'地理'},{id:'civ',name:'公民'}],
   9:[{id:'chi',name:'國文'},{id:'eng',name:'英語'},{id:'math',name:'數學'},{id:'phy',name:'理化'},{id:'earth',name:'地科'},{id:'his',name:'歷史'},{id:'geo',name:'地理'},{id:'civ',name:'公民'}]
 };
@@ -2132,7 +2132,7 @@ window.FIGMAP9 = window.FIGMAP9 || {chi:[],eng:[],math:[],phy:[],earth:[],his:[]
   function gradeTotalUnits(g){
     var subjs=window.GRADE_SUBJECTS[g]||[];
     var total=0;
-    subjs.forEach(function(s){ total+=dataFor(g,s.id).length; });
+    subjs.forEach(function(s){ total+=(dataFor(g,s.id).length||s.count||0); });
     return total;
   }
   function rebuildLists(g){
@@ -2210,7 +2210,8 @@ window.FIGMAP9 = window.FIGMAP9 || {chi:[],eng:[],math:[],phy:[],earth:[],his:[]
       var subjs=window.GRADE_SUBJECTS[g];
       list.innerHTML=subjs.map(function(s){
         var units=dataFor(g,s.id);
-        var meta=units.length?(units.length+' 個單元'):'建置中';
+        var cnt=units.length||s.count||0;
+        var meta=cnt?(cnt+' 個單元'):'建置中';
         return '<button class="subj-row" type="button" data-subj-pick="'+esc(s.id)+'"><span class="subj-name">'+esc(s.name)+'</span><span class="subj-meta">'+esc(meta)+'</span><span class="subj-arrow" aria-hidden="true">›</span></button>';
       }).join('');
       list.querySelectorAll('[data-subj-pick]').forEach(function(b){
