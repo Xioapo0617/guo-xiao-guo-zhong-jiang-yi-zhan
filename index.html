@@ -497,7 +497,7 @@ window.STAGE_GRADES={elem:[5,6],jh:[7,8,9]};
 window.GRADE_SUBJECTS={
   5:[{id:'chi',name:'國語'},{id:'eng',name:'英語'},{id:'math',name:'數學'},{id:'soc',name:'社會'},{id:'sci',name:'自然'}],
   6:[{id:'chi',name:'國語'},{id:'eng',name:'英語'},{id:'math',name:'數學'},{id:'soc',name:'社會'},{id:'sci',name:'自然'}],
-  7:[{id:'chi',name:'國文'},{id:'eng',name:'英語'},{id:'math',name:'數學',count:12},{id:'bio',name:'生物'},{id:'his',name:'歷史'},{id:'geo',name:'地理'},{id:'civ',name:'公民'}],
+  7:[{id:'chi',name:'國文',count:10},{id:'eng',name:'英語'},{id:'math',name:'數學',count:12},{id:'bio',name:'生物'},{id:'his',name:'歷史'},{id:'geo',name:'地理'},{id:'civ',name:'公民'}],
   8:[{id:'chi',name:'國文'},{id:'eng',name:'英語'},{id:'math',name:'數學'},{id:'phy',name:'理化'},{id:'his',name:'歷史'},{id:'geo',name:'地理'},{id:'civ',name:'公民'}],
   9:[{id:'chi',name:'國文'},{id:'eng',name:'英語'},{id:'math',name:'數學'},{id:'phy',name:'理化'},{id:'earth',name:'地科'},{id:'his',name:'歷史'},{id:'geo',name:'地理'},{id:'civ',name:'公民'}]
 };
@@ -2110,6 +2110,29 @@ window.VISUALS['g6-math:11']={title:'點點看：柱體體積和圓形圖',def:'
  svg:'<svg viewBox="0 0 340 190" role="img" aria-label="柱體與圓形圖圖解"><g class="vh" data-spot="cy"><path d="M28 52 L28 128 A34 9 0 0 0 96 128 L96 52" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2.5"/><ellipse cx="62" cy="52" rx="34" ry="9" fill="#bcd7fb" stroke="#2d7ff9" stroke-width="2.5"/><text x="62" y="156" text-anchor="middle" font-size="12.5" font-weight="700" fill="#22304d">圓柱</text><circle class="vh-dot" cx="62" cy="174" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="62" y="179" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">1</text></g><g class="vh" data-spot="pr"><polygon points="150,128 196,128 150,74" fill="#ffd9a0" stroke="#e08a00" stroke-width="2.5" stroke-linejoin="round"/><polygon points="182,106 228,106 182,52" fill="#e8eefb" stroke="#8aa5c4" stroke-width="2"/><line x1="150" y1="128" x2="182" y2="106" stroke="#8aa5c4" stroke-width="2"/><line x1="196" y1="128" x2="228" y2="106" stroke="#8aa5c4" stroke-width="2"/><line x1="150" y1="74" x2="182" y2="52" stroke="#8aa5c4" stroke-width="2"/><text x="188" y="156" text-anchor="middle" font-size="12.5" font-weight="700" fill="#22304d">三角柱</text><circle class="vh-dot" cx="188" cy="174" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="188" y="179" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">2</text></g><g class="vh" data-spot="pi"><path d="M282 92 L282 44 A48 48 0 0 1 311 128 Z" fill="#ffd9a0" stroke="#e08a00" stroke-width="2"/><path d="M282 92 L311 128 A48 48 0 0 1 241 106 Z" fill="#bfe3c8" stroke="#159a6c" stroke-width="2"/><path d="M282 92 L241 106 A48 48 0 0 1 282 44 Z" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/><text x="282" y="156" text-anchor="middle" font-size="12.5" font-weight="700" fill="#22304d">圓形圖</text><circle class="vh-dot" cx="282" cy="174" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="282" y="179" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">3</text></g></svg>'};
 
 </script>
+<!-- ===== 國中 7-9 年級獨立資料檔（data/g{年級}-{科目代碼}.js） ===== -->
+<script src="data/g7-chi.js"></script>
+<script src="data/g7-eng.js"></script>
+<script src="data/g7-math.js"></script>
+<script src="data/g7-bio.js"></script>
+<script src="data/g7-his.js"></script>
+<script src="data/g7-geo.js"></script>
+<script src="data/g7-civ.js"></script>
+<script src="data/g8-chi.js"></script>
+<script src="data/g8-eng.js"></script>
+<script src="data/g8-math.js"></script>
+<script src="data/g8-phy.js"></script>
+<script src="data/g8-his.js"></script>
+<script src="data/g8-geo.js"></script>
+<script src="data/g8-civ.js"></script>
+<script src="data/g9-chi.js"></script>
+<script src="data/g9-eng.js"></script>
+<script src="data/g9-math.js"></script>
+<script src="data/g9-phy.js"></script>
+<script src="data/g9-earth.js"></script>
+<script src="data/g9-his.js"></script>
+<script src="data/g9-geo.js"></script>
+<script src="data/g9-civ.js"></script>
 <script>
 /* ===== 國中 7-9 年級預先架構（建置中） ===== */
 window.UNIT_DATA7 = window.UNIT_DATA7 || {chi:[],eng:[],math:[],bio:[],his:[],geo:[],civ:[]};
