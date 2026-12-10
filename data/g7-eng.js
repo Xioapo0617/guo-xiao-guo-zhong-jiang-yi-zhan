@@ -28,7 +28,7 @@ window.UNIT_DATA7.eng = [
       ["His father _____ a police officer. He is a firefighter.", ["am not", "isn't", "aren't", "not is"], 1, "His father 為第三人稱單數（he），否定用 isn't。"],
       ["_____ your English teacher very nice?", ["Am", "Is", "Are", "Be"], 1, "your English teacher 為單數，疑問句句首用 Is。"],
       ["A: Is Mr. Wang from Taipei? B: No, _____. He is from Kaohsiung.", ["he is", "he's not", "she isn't", "Mr. Wang isn't"], 1, "Mr. Wang 是男性，代名詞用 he，否定簡答可用 he's not 或 he isn't。"],
-      ["下列哪一個句子文法「完全正確」？", ["Yes, she's.", "I amn't tall.", "They are not nurses.", "You is my best friend."], 2, "(A)肯定簡答不可縮寫；(B)不可寫 amn't；(D)you 須配 are。(C)完全正確。"]
+      ["下列哪一個句子文法「完全正確」？", ["Yes, she's.", "I amn't tall.", "They are not nurses.", "You is my best friend."], 2, "「They are not nurses.」完全正確；肯定簡答不可縮寫（Yes, she's. 錯誤），不可寫 amn't，且 you 須配 are。"]
     ],
     Q: [
       ["Look at the boy over there. _____ is my cousin, Leo.", ["I", "He", "She", "They"], 1, "指代「the boy（那位男孩）」用主格代名詞 He。"],
@@ -119,7 +119,7 @@ window.UNIT_DATA7.eng = [
       ["A: _____ can you do? B: I can play the piano.", ["Who", "Where", "What", "How"], 2, "詢問「會做什麼」，疑問詞用 What。"],
       ["Emily _____ speak Japanese, but she can speak English.", ["can", "can't", "doesn't", "isn't"], 1, "由 but 轉折可知不會說日語，can 的否定為 can't。"],
       ["Let's _____ noisy. The baby is sleeping.", ["not be", "don't be", "be not", "not to be"], 0, "Let's 的否定形式為「Let's not ＋ 原形動詞」，故選 not be。"],
-      ["Which sentence is CORRECT?", ["He cans swim fast.", "Can she dances well?", "Sit down, please.", "Don't talking in class."], 2, "(A)can 不加 s；(B)dance 用原形；(D)talk 用原形。(C)為正確祈使句。"],
+      ["Which sentence is CORRECT?", ["He cans swim fast.", "Can she dances well?", "Sit down, please.", "Don't talking in class."], 2, "「Sit down, please.」為正確祈使句；情態助動詞 can 不加 s（不可寫 cans），Can she 後的 dance 與 Don't 後的 talk 皆須用原形動詞。"],
       ["A: Can I use your eraser? B: Sure. _____", ["No, you can't.", "Here you are.", "I don't know.", "Let's go."], 1, "禮貌借東西時，回答 Sure. Here you are.（當然，給你。）最合適。"]
     ]
   },
@@ -157,7 +157,7 @@ window.UNIT_DATA7.eng = [
       ["_____ any water in the bottle?", ["Is there", "Are there", "Does there", "Have there"], 0, "water 為不可數名詞，視為單數，疑問句用 Is there。"],
       ["There _____ five people in my family.", ["is", "are", "have", "has"], 1, "people 本身為複數概念名詞，須搭配 are。"],
       ["Jack sits _____ Tom and Kevin, so he can talk to both of them.", ["under", "between", "in", "on"], 1, "「在 Tom 和 Kevin 之間」用 between ... and ...。"],
-      ["A: Where is the post office? B: It's _____ the bank.", ["next to", "in front", "between", "under to"], 0, "「在銀行旁邊」用 next to。(B) 缺 of。"],
+      ["A: Where is the post office? B: It's _____ the bank.", ["next to", "in front", "between", "under to"], 0, "「在銀行旁邊」用 next to；in front 缺少 of，between 須接兩個對象，under 不加 to。"],
       ["There is _____ milk in the glass. You can drink it.", ["any", "some", "many", "two"], 1, "milk 不可數，且為肯定句，故用 some（不可用 many 或 two）。"],
       ["A: Is there a convenience store near here? B: No, _____.", ["it isn't", "there isn't", "there aren't", "it doesn't"], 1, "Is there 問句的否定簡答為 No, there isn't.。"],
       ["A big tree is _____ our house, so it blocks the sunlight from the front door.", ["behind", "in front of", "under", "inside"], 1, "擋住前門（front door）陽光，表示大樹在屋子前面（in front of）。"],
@@ -242,7 +242,7 @@ window.UNIT_DATA7.eng = [
       ["The sun _____ in the east and sets in the west.", ["rise", "rises", "rising", "is rise"], 1, "自然界真理用現在簡單式，the sun 為單數，動詞加 s。"],
       ["Peter _____ basketball well, and he _____ hard every day.", ["plays; studies", "plaies; studys", "plays; studys", "play; study"], 0, "play（母音＋y）加 s；study（子音＋y）去 y 加 ies。"],
       ["We _____ have class on Sundays.", ["aren't", "doesn't", "don't", "not"], 2, "have 為一般動詞，主詞 we 的否定用 don't。"],
-      ["Which sentence is CORRECT?", ["He isn't like math.", "She doesn't goes to school.", "My mom has a nice watch.", "They plays soccer together."], 2, "(A)須用 doesn't；(B)doesn't 後接原形 go；(D)They 須用原形 play。(C)正確。"],
+      ["Which sentence is CORRECT?", ["He isn't like math.", "She doesn't goes to school.", "My mom has a nice watch.", "They plays soccer together."], 2, "「My mom has a nice watch.」完全正確；like 為一般動詞須用 doesn't 否定，doesn't 後接原形 go，They 須用原形 play。"],
       ["Nobody _____ the answer to this hard question.", ["know", "knows", "knowing", "don't know"], 1, "複合不定代名詞 Nobody（沒有人）文法上視為第三人稱單數，動詞加 s。"]
     ]
   },
@@ -281,7 +281,7 @@ window.UNIT_DATA7.eng = [
       ["A: _____ do you want to buy a new bag? B: Because my old one is broken.", ["What", "How", "Why", "When"], 2, "答句有 Because（因為），問句須用 Why（為什麼）。"],
       ["How _____ Amy _____ to school every day?", ["do; go", "does; goes", "does; go", "is; going"], 2, "詢問每天的習慣且主詞 Amy 為三單，用 does 與原形 go。"],
       ["A: What _____ your parents do? B: They are both teachers.", ["do", "does", "are", "is"], 0, "「What do ... do?」詢問職業，parents 為複數，助動詞用 do。"],
-      ["Which question is CORRECT?", ["Does she likes music?", "Do he have a sister?", "Where does Tom works?", "Why do you study English?"], 3, "(A)like 用原形；(B)he 用 Does；(C)work 用原形。(D)正確。"],
+      ["Which question is CORRECT?", ["Does she likes music?", "Do he have a sister?", "Where does Tom works?", "Why do you study English?"], 3, "「Why do you study English?」完全正確；Does she 後須接原形動詞 like，主詞 he 須用助動詞 Does，does Tom 後須接原形動詞 work。"],
       ["A: Does Peter have a computer? B: Yes, he _____ one in his room.", ["do", "does", "has", "is"], 2, "這題不是簡答而是完整句（後面有 one in his room），故動詞須用三單 has。"],
       ["A: _____ teaches you math? B: Mr. Lin does.", ["What", "Who", "Where", "Whose"], 1, "回答是人名（Mr. Lin），且疑問詞當主詞，用 Who。"],
       ["What kind of movies _____ your brother _____?", ["do; like", "does; likes", "does; like", "is; like"], 2, "your brother 為三單，助動詞用 does，後面動詞用原形 like。"]
@@ -322,7 +322,7 @@ window.UNIT_DATA7.eng = [
       ["A: Is Mrs. Wu always kind to her students? B: Yes, she _____.", ["is always", "always is", "does always", "always does"], 1, "be 動詞簡答句，頻率副詞須放在 be 動詞之前，故選 always is。"],
       ["You can _____ trust a liar.", ["never", "not never", "don't never", "are never"], 0, "情態助動詞 can 後面放頻率副詞 never，不加 not。"],
       ["My sister _____ drinks milk tea; she drinks it only once or twice a month.", ["always", "usually", "seldom", "often"], 2, "一個月只喝一兩次，頻率很低，用 seldom（很少）。"],
-      ["Which sentence is CORRECT?", ["He goes always to bed at ten.", "She is never late for class.", "They don't seldom watch TV.", "Yes, I am always."], 1, "(A)應為 always goes；(C)不可雙重否定；(D)簡答應為 always am。(B)正確。"],
+      ["Which sentence is CORRECT?", ["He goes always to bed at ten.", "She is never late for class.", "They don't seldom watch TV.", "Yes, I am always."], 1, "「She is never late for class.」完全正確；一般動詞句頻率副詞應放在動詞前（always goes），不可與 not 雙重否定（don't seldom 錯誤），簡答句應將頻率副詞放 be 動詞前（always am）。"],
       ["A: How often does your family take a trip? B: _____", ["For three days.", "Three times a year.", "At seven o'clock.", "Last Sunday."], 1, "How often 問頻率，須回答次數／頻率，故選 Three times a year.。"],
       ["_____ my mom cooks dinner, and _____ we eat out.", ["Sometimes; sometimes", "Never; always", "Always; never", "Seldom; never"], 0, "表達「有時……有時……」用 Sometimes ..., and sometimes ...。"],
       ["Kevin brushes his teeth three _____ a day.", ["once", "twice", "time", "times"], 3, "三次以上用「數字＋times」，故選 times。"]
