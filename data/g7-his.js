@@ -411,3 +411,404 @@ window.UNIT_DATA7.his = [
     ]
   }
 ];
+
+window.VISUALS = window.VISUALS || {};
+
+window.VISUALS['g7-his:0'] = {
+  title: '點點看：台灣史前時代演進與南島語族',
+  def: 'paleo',
+  spots: {
+    paleo: ['舊石器時代：長濱文化（打製石器、用火）', '距今約 5 萬～5 千年前，以「敲打」製作石器，採集與漁獵為生，已知用火，無農業與陶器（台東長濱八仙洞）。'],
+    neo: ['新石器時代：大坌坑、圓山、卑南文化', '出現「磨製石器」、燒製「陶器」（繩紋陶）與「農業」定居生活。圓山文化有貝塚，卑南文化有石板棺與玉器。'],
+    metal: ['金屬器時代與南島語族原住民', '十三行文化已知「煉鐵」並與外地交易（玻璃手環、瑪瑙珠）。台灣原住民屬南島語族，依生活區域習慣分平埔族與高山族。']
+  },
+  svg: '<svg viewBox="0 0 340 190" role="img" aria-label="台灣史前時代時間軸圖解">' +
+    '<line x1="22" y1="92" x2="318" y2="92" stroke="#5a6a8a" stroke-width="3"/>' +
+    '<polygon points="316,86 326,92 316,98" fill="#5a6a8a"/>' +
+    '<g class="vh" data-spot="paleo">' +
+      '<rect x="14" y="16" width="96" height="62" rx="8" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="62" y="36" text-anchor="middle" font-size="11.5" font-weight="800" fill="#8a4d00">舊石器時代</text>' +
+      '<text x="62" y="53" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">長濱文化</text>' +
+      '<text x="62" y="68" text-anchor="middle" font-size="10" fill="#5a6a8a">打製石器・用火</text>' +
+      '<circle cx="62" cy="92" r="5" fill="#e08a00"/>' +
+      '<circle class="vh-dot" cx="62" cy="116" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="62" y="120" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="neo">' +
+      '<rect x="120" y="16" width="100" height="62" rx="8" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="170" y="36" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0d5c42">新石器時代</text>' +
+      '<text x="170" y="53" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">大坌坑・圓山・卑南</text>' +
+      '<text x="170" y="68" text-anchor="middle" font-size="10" fill="#5a6a8a">磨製石器・陶・農耕</text>' +
+      '<circle cx="170" cy="92" r="5" fill="#159a6c"/>' +
+      '<circle class="vh-dot" cx="170" cy="116" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="170" y="120" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="metal">' +
+      '<rect x="230" y="16" width="96" height="62" rx="8" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="278" y="36" text-anchor="middle" font-size="11.5" font-weight="800" fill="#20509e">金屬器時代</text>' +
+      '<text x="278" y="53" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">十三行文化</text>' +
+      '<text x="278" y="68" text-anchor="middle" font-size="10" fill="#5a6a8a">煉鐵・貿易交流</text>' +
+      '<circle cx="278" cy="92" r="5" fill="#2d7ff9"/>' +
+      '<circle class="vh-dot" cx="278" cy="116" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="278" y="120" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+    '<rect x="14" y="138" width="312" height="38" rx="8" fill="#ede9fe" stroke="#7c5cd6" stroke-width="1.5"/>' +
+    '<text x="170" y="161" text-anchor="middle" font-size="11.5" font-weight="700" fill="#4b2f8a">南島語族原住民：台灣為南島語族擴散的重要起點</text>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-his:1'] = {
+  title: '點點看：大航海時代荷西據點與轉運貿易',
+  def: 'dutch',
+  spots: {
+    dutch: ['荷蘭據台（1624–1662）：南部大員', '荷蘭聯合東印度公司（VOC）在台南安平建「熱蘭遮城」、赤崁建「普羅民遮城」。招募漢人開墾種稻、甘蔗，引進黃牛、並用新港文向平埔族傳教。'],
+    span: ['西班牙據台（1626–1642）：北部雞籠、淡水', '西班牙佔領基隆（聖薩爾瓦多城）與淡水（聖多明哥城／紅毛城前身），主要目的是對中國、日本傳教與貿易；1642 年被荷蘭人逐出台灣。'],
+    trade: ['東亞轉運貿易網：台灣是黃金中繼站', '荷蘭人以台灣為據點，輸出台灣的「鹿皮」（銷往日本）與「蔗糖」（銷往日本、波斯），轉運中國絲綢瓷器、日本白銀與東南亞香料。']
+  },
+  svg: '<svg viewBox="0 0 340 195" role="img" aria-label="荷西據點與貿易路線圖解">' +
+    '<ellipse cx="86" cy="100" rx="34" ry="74" transform="rotate(14 86 100)" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+    '<g class="vh" data-spot="span">' +
+      '<circle cx="96" cy="42" r="7" fill="#e08a00"/>' +
+      '<rect x="132" y="18" width="194" height="50" rx="8" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="229" y="37" text-anchor="middle" font-size="11.5" font-weight="800" fill="#8a4d00">西班牙（1626-1642）北部</text>' +
+      '<text x="229" y="55" text-anchor="middle" font-size="10.5" fill="#22304d">雞籠(聖薩爾瓦多城)・淡水(紅毛城前身)</text>' +
+      '<line x1="103" y1="42" x2="132" y2="42" stroke="#e08a00" stroke-width="1.8" stroke-dasharray="3 2"/>' +
+      '<circle class="vh-dot" cx="316" cy="26" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="316" y="30" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="dutch">' +
+      '<circle cx="68" cy="134" r="8" fill="#d6455b"/>' +
+      '<rect x="132" y="76" width="194" height="52" rx="8" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="229" y="96" text-anchor="middle" font-size="11.5" font-weight="800" fill="#a32418">荷蘭 VOC（1624-1662）南部</text>' +
+      '<text x="229" y="114" text-anchor="middle" font-size="10.5" fill="#22304d">大員熱蘭遮城・招募漢人・新港文</text>' +
+      '<line x1="76" y1="134" x2="132" y2="104" stroke="#d6455b" stroke-width="1.8" stroke-dasharray="3 2"/>' +
+      '<circle class="vh-dot" cx="316" cy="84" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="316" y="88" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="trade">' +
+      '<rect x="132" y="136" width="194" height="46" rx="8" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="229" y="155" text-anchor="middle" font-size="11.5" font-weight="800" fill="#20509e">東亞轉運貿易</text>' +
+      '<text x="229" y="172" text-anchor="middle" font-size="10.5" fill="#22304d">台灣鹿皮・蔗糖 ↔ 日本白銀 ↔ 中國絲綢</text>' +
+      '<circle class="vh-dot" cx="316" cy="144" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="316" y="148" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-his:2'] = {
+  title: '點點看：鄭氏時期三代經營與漢人文化扎根',
+  def: 'cgg',
+  spots: {
+    cgg: ['鄭成功（1661–1662）：驅荷設府、寓兵於農', '1661 年攻台並於 1662 年迫使荷蘭人投降。設「承天府」與天興、萬年二縣，實施「軍屯」開墾以解決糧食問題。'],
+    jing: ['鄭經與陳永華：建孔廟、設官學', '鄭經重用陳永華，將台灣改稱「東寧」，興建全台首座「台南孔廟」（全台首學），建立儒學教育體制，並與英國東印度公司簽約貿易。'],
+    shuang: ['鄭克塽與清朝海禁、施琅攻台', '清朝為孤立鄭氏實施「海禁」與「遷界令」；鄭氏則與英國、日本及東南亞貿易突破封鎖。1683 年施琅在澎湖大敗劉國軒，鄭克塽降清。']
+  },
+  svg: '<svg viewBox="0 0 340 190" role="img" aria-label="鄭氏政權三代圖解">' +
+    '<g class="vh" data-spot="cgg">' +
+      '<rect x="12" y="18" width="98" height="114" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="61" y="40" text-anchor="middle" font-size="12.5" font-weight="800" fill="#a32418">鄭成功</text>' +
+      '<text x="61" y="58" text-anchor="middle" font-size="10.5" font-weight="700" fill="#5a6a8a">1661-1662</text>' +
+      '<text x="61" y="82" text-anchor="middle" font-size="10.5" fill="#22304d">驅逐荷蘭人</text>' +
+      '<text x="61" y="100" text-anchor="middle" font-size="10.5" fill="#22304d">設承天府</text>' +
+      '<text x="61" y="118" text-anchor="middle" font-size="10.5" font-weight="700" fill="#a32418">軍屯拓墾</text>' +
+      '<circle class="vh-dot" cx="98" cy="26" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="98" y="30" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<text x="115" y="78" font-size="14" font-weight="800" fill="#5a6a8a">→</text>' +
+    '<g class="vh" data-spot="jing">' +
+      '<rect x="126" y="18" width="98" height="114" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="175" y="40" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">鄭經</text>' +
+      '<text x="175" y="58" text-anchor="middle" font-size="10.5" font-weight="700" fill="#5a6a8a">陳永華輔政</text>' +
+      '<text x="175" y="82" text-anchor="middle" font-size="10.5" fill="#22304d">建台南孔廟</text>' +
+      '<text x="175" y="100" text-anchor="middle" font-size="10.5" fill="#22304d">設官學科舉</text>' +
+      '<text x="175" y="118" text-anchor="middle" font-size="10.5" font-weight="700" fill="#20509e">對英日貿易</text>' +
+      '<circle class="vh-dot" cx="212" cy="26" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="212" y="30" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<text x="229" y="78" font-size="14" font-weight="800" fill="#5a6a8a">→</text>' +
+    '<g class="vh" data-spot="shuang">' +
+      '<rect x="240" y="18" width="88" height="114" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="284" y="40" text-anchor="middle" font-size="12.5" font-weight="800" fill="#8a4d00">鄭克塽</text>' +
+      '<text x="284" y="58" text-anchor="middle" font-size="10.5" font-weight="700" fill="#5a6a8a">1683 降清</text>' +
+      '<text x="284" y="82" text-anchor="middle" font-size="10.5" fill="#22304d">清軍施琅</text>' +
+      '<text x="284" y="100" text-anchor="middle" font-size="10.5" fill="#22304d">澎湖海戰勝</text>' +
+      '<text x="284" y="118" text-anchor="middle" font-size="10.5" font-weight="700" fill="#8a4d00">台灣入清版圖</text>' +
+      '<circle class="vh-dot" cx="316" cy="26" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="316" y="30" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+    '<rect x="12" y="144" width="316" height="34" rx="8" fill="#d1fae5" stroke="#159a6c" stroke-width="1.5"/>' +
+    '<text x="170" y="165" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0d5c42">鄭氏時期共 22 年，奠定漢人文化與農業開發基礎</text>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-his:3'] = {
+  title: '點點看：清代前期治台政策、拓墾與三大水圳',
+  def: 'ban',
+  spots: {
+    ban: ['消極治台與渡台禁令（1684–1874）', '清廷採「為防台而治台」消極政策，頒布渡台禁令（須申請渡台證、禁止攜帶家眷），導致早期台灣男多女少，出現許多單身男性「羅漢腳」。'],
+    land: ['土地拓墾：一田二主（大租與小租）', '漢人向官府請領墾照成為「墾首（大租戶）」，再招佃農開墾，佃農轉租給現耕佃人後形成大租戶與小租戶並存的現象；並立「土牛溝／番界」隔離漢番。'],
+    water: ['清代三大水利工程（北瑠公、中八堡、南曹公）', '台北「瑠公圳」（郭錫瑠）、彰化「八堡圳」（施世榜，引濁水溪）、高雄「曹公圳」（曹謹），大幅提升稻米產量，使台灣成為「米倉」。']
+  },
+  svg: '<svg viewBox="0 0 340 190" role="img" aria-label="清代前期治台與水圳圖解">' +
+    '<g class="vh" data-spot="ban">' +
+      '<rect x="12" y="14" width="152" height="82" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#a32418">渡台禁令（消極）</text>' +
+      '<text x="88" y="54" text-anchor="middle" font-size="11" fill="#22304d">禁攜家眷・須渡台證</text>' +
+      '<text x="88" y="72" text-anchor="middle" font-size="11" font-weight="700" fill="#a32418">男多女少 → 羅漢腳</text>' +
+      '<text x="88" y="88" text-anchor="middle" font-size="10" fill="#5a6a8a">畫設土牛界隔離漢原</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="land">' +
+      '<rect x="174" y="14" width="154" height="82" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="251" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">土地拓墾：一田二主</text>' +
+      '<text x="251" y="54" text-anchor="middle" font-size="11" fill="#22304d">官府 → 墾首(大租戶)</text>' +
+      '<text x="251" y="72" text-anchor="middle" font-size="11" fill="#22304d">→ 佃戶(小租戶) → 現耕</text>' +
+      '<text x="251" y="88" text-anchor="middle" font-size="10" fill="#5a6a8a">民間合股開墾（如金廣福）</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="water">' +
+      '<rect x="12" y="106" width="316" height="72" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="170" y="126" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">清代三大水圳（由北到南）</text>' +
+      '<rect x="22" y="136" width="94" height="32" rx="6" fill="#fff"/><text x="69" y="150" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">北：瑠公圳</text><text x="69" y="163" text-anchor="middle" font-size="9.5" fill="#5a6a8a">台北盆地</text>' +
+      '<rect x="123" y="136" width="94" height="32" rx="6" fill="#fff"/><text x="170" y="150" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">中：八堡圳</text><text x="170" y="163" text-anchor="middle" font-size="9.5" fill="#5a6a8a">彰化(濁水溪)</text>' +
+      '<rect x="224" y="136" width="94" height="32" rx="6" fill="#fff"/><text x="271" y="150" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">南：曹公圳</text><text x="271" y="163" text-anchor="middle" font-size="9.5" fill="#5a6a8a">高雄鳳山</text>' +
+      '<circle class="vh-dot" cx="318" cy="114" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="118" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-his:4'] = {
+  title: '點點看：清代前期社會衝突、信仰與郊商',
+  def: 'fight',
+  spots: {
+    fight: ['分類械鬥與三大民變（三年一小反，五年一大亂）', '移民依祖籍（閩粵、泉漳）聚居，因爭奪土地水源常發生「分類械鬥」。反抗官府的民變以「朱一貴、林爽文、戴潮春」三大事件規模最大。'],
+    god: ['原鄉信仰與宗族組織的轉變', '早期以同鄉「開台祖」的「唐山祖」祭祀為主；後來落地生根，轉為以在台祖先為主的「開台祖」。原鄉神明如保生大帝(泉)、開漳聖王(漳)、三山國王(客)、媽祖(共同)。'],
+    jiao: ['行郊（郊商）與兩岸貿易', '同業或同地區商人組成的商業同業公會稱為「郊」，如台南府城三郊（北郊、南郊、糖郊）、鹿港泉郊。台灣出口米、糖，進口布匹、藥材。']
+  },
+  svg: '<svg viewBox="0 0 340 190" role="img" aria-label="清代前期社會文化圖解">' +
+    '<g class="vh" data-spot="fight">' +
+      '<rect x="12" y="14" width="152" height="106" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#a32418">社會動盪兩類型</text>' +
+      '<rect x="22" y="44" width="132" height="30" rx="6" fill="#fff"/><text x="88" y="63" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">分類械鬥：閩粵・泉漳</text>' +
+      '<rect x="22" y="80" width="132" height="32" rx="6" fill="#fecaca"/><text x="88" y="95" text-anchor="middle" font-size="10.5" font-weight="800" fill="#a32418">三大民變（官逼民反）</text><text x="88" y="108" text-anchor="middle" font-size="10" fill="#22304d">朱一貴・林爽文・戴潮春</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="god">' +
+      '<rect x="174" y="14" width="154" height="106" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="251" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">原鄉神明與宗族</text>' +
+      '<text x="251" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">泉州：保生大帝・清水祖師</text>' +
+      '<text x="251" y="75" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">漳州：開漳聖王</text>' +
+      '<text x="251" y="94" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">客家：三山國王・義民爺</text>' +
+      '<text x="251" y="112" text-anchor="middle" font-size="10.5" font-weight="800" fill="#8a4d00">宗族：唐山祖 → 開台祖</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="jiao">' +
+      '<rect x="12" y="130" width="316" height="48" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="170" y="150" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">一府二鹿三艋舺：郊商（行郊）主導兩岸貿易</text>' +
+      '<text x="170" y="168" text-anchor="middle" font-size="11" fill="#5a6a8a">台灣輸出：稻米、蔗糖 ｜ 中國輸入：布匹、藥材、日用品</text>' +
+      '<circle class="vh-dot" cx="318" cy="138" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="142" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-his:5'] = {
+  title: '點點看：開港通商（四大港三寶）與清末現代化',
+  def: 'port',
+  spots: {
+    port: ['1860 年開港通商：四大通商口岸', '英法聯軍簽訂《天津條約》《北京條約》後，台灣開放北部的「淡水、雞籠」與南部的「安平、打狗」，外商洋行（如德記、英商）與西方傳教士（馬雅各、馬偕）紛紛來台。'],
+    crop: ['外銷三寶：茶、糖、樟腦（經濟重心北移）', '茶葉（北部山坡，烏龍茶）與樟腦（中部山區，世界產量第一）出口大增，使台灣政治經濟重心由南部「台南」逐漸移往北部「台北」。'],
+    gov: ['牡丹社事件後的積極建設：沈葆楨與劉銘傳', '1874 年牡丹社事件後，清廷轉為積極治台。沈葆楨廢除渡台禁令、開山撫番、建億載金城；1885 年台灣建省，首任巡撫劉銘傳建鐵路（基隆到新竹）、電報、郵政與電燈。']
+  },
+  svg: '<svg viewBox="0 0 340 195" role="img" aria-label="清代開港通商與現代化圖解">' +
+    '<g class="vh" data-spot="port">' +
+      '<rect x="12" y="14" width="152" height="90" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">四大通商口岸</text>' +
+      '<text x="88" y="55" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">北：淡水、雞籠（基隆）</text>' +
+      '<text x="88" y="75" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">南：安平、打狗（高雄）</text>' +
+      '<text x="88" y="94" text-anchor="middle" font-size="10" fill="#5a6a8a">馬偕(北)・馬雅各(南)傳教醫療</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="crop">' +
+      '<rect x="174" y="14" width="154" height="90" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="251" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">開港外銷三寶</text>' +
+      '<text x="251" y="55" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">茶葉（北部）｜ 蔗糖（南部）</text>' +
+      '<text x="251" y="75" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">樟腦（中北部山區，全球第一）</text>' +
+      '<text x="251" y="94" text-anchor="middle" font-size="10.5" font-weight="800" fill="#a32418">★ 重心由台南移往台北</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="gov">' +
+      '<rect x="12" y="114" width="316" height="68" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="170" y="134" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">清末積極治台（1874 牡丹社事件為轉折）</text>' +
+      '<text x="170" y="153" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">沈葆楨：廢渡台禁令・開山撫番・建億載金城</text>' +
+      '<text x="170" y="171" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">劉銘傳（首任巡撫）：基隆—新竹鐵路・電報・郵政</text>' +
+      '<circle class="vh-dot" cx="318" cy="122" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="126" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-his:6'] = {
+  title: '點點看：日治時期三大統治方針與抗日運動',
+  def: 'phase',
+  spots: {
+    phase: ['日治統治三時期（1895–1945）', '① 無方針主義（1895-1919）：武官總督，鎮壓抗日與穩定秩序；② 內地延長主義（1919-1937）：改文官總督，同化政策；③ 皇民化運動（1937-1945）：二戰爆發，改日本姓名、說日語、拜神社、募志願兵。'],
+    ctrl: ['總督專制、警察政治與保甲制度', '總督依《六三法》集行政、立法、司法權於一身；基層靠「警察大人」配合傳統「保甲制度」（十戶一甲、十甲一保，連坐法）嚴密控制社會。'],
+    res: ['抗日兩階段：武裝抗日 → 非武裝政治社會運動', '前期武裝抗日以 1915 年「噍吧哖事件」（余清芳）規模最大、1930 年「霧社事件」（莫那·魯道）最壯烈；1920 年代後轉向非武裝抗爭，如林獻堂與蔣渭水成立「台灣文化協會」、推動「台灣議會設置請願運動」。']
+  },
+  svg: '<svg viewBox="0 0 340 195" role="img" aria-label="日治時期統治與抗日圖解">' +
+    '<g class="vh" data-spot="phase">' +
+      '<rect x="12" y="14" width="316" height="62" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="170" y="33" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">殖民統治三時期（1895–1945）</text>' +
+      '<rect x="20" y="42" width="94" height="26" rx="5" fill="#fff"/><text x="67" y="59" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">① 無方針(武官)</text>' +
+      '<rect x="123" y="42" width="94" height="26" rx="5" fill="#fff"/><text x="170" y="59" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">② 內地延長(文官)</text>' +
+      '<rect x="226" y="42" width="94" height="26" rx="5" fill="#fecaca"/><text x="273" y="59" text-anchor="middle" font-size="10.5" font-weight="800" fill="#a32418">③ 皇民化(戰爭)</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="ctrl">' +
+      '<rect x="12" y="86" width="146" height="94" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="85" y="106" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">控制體制</text>' +
+      '<text x="85" y="126" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">總督：《六三法》專制</text>' +
+      '<text x="85" y="146" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">基層：警察 ＋ 保甲</text>' +
+      '<text x="85" y="166" text-anchor="middle" font-size="10.5" fill="#5a6a8a">連坐處罰・壯丁團</text>' +
+      '<circle class="vh-dot" cx="148" cy="94" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="148" y="98" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="res">' +
+      '<rect x="166" y="86" width="162" height="94" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="247" y="106" text-anchor="middle" font-size="12" font-weight="800" fill="#a32418">抗日兩階段</text>' +
+      '<text x="247" y="126" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">武裝：噍吧哖、霧社事件</text>' +
+      '<text x="247" y="146" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">非武裝：台灣文化協會</text>' +
+      '<text x="247" y="166" text-anchor="middle" font-size="10.5" fill="#5a6a8a">林獻堂・蔣渭水議會請願</text>' +
+      '<circle class="vh-dot" cx="318" cy="94" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="98" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-his:7'] = {
+  title: '點點看：日治經濟建設、教育差別與社會變遷',
+  def: 'econ',
+  spots: {
+    econ: ['農業台灣、工業日本 → 南進工業化', '前期重點發展糖業與米業，八田與一興建「嘉南大圳」與烏山頭水庫，並改良出「蓬萊米」。1930 年代為配合南進戰爭，建「日月潭水力發電所」發展工業。'],
+    edu: ['差別待遇的三軌教育制度', '日人讀「小學校」、台人讀「公學校」、原住民讀「蕃童教育所」，教材與升學機會不平等；後設台北帝國大學（台大前身）。'],
+    mod: ['現代化建設與新生活觀念', '完成基隆到高雄「縱貫鐵路」，建立標準時間（星期制、守時）、現代衛生醫療與放足斷髮風氣，台灣社會大幅現代化。']
+  },
+  svg: '<svg viewBox="0 0 340 190" role="img" aria-label="日治經濟與社會文化變遷圖解">' +
+    '<g class="vh" data-spot="econ">' +
+      '<rect x="12" y="14" width="152" height="106" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">經濟兩階段建設</text>' +
+      '<rect x="22" y="44" width="132" height="32" rx="6" fill="#fff"/><text x="88" y="58" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0d5c42">前期：農業台灣</text><text x="88" y="71" text-anchor="middle" font-size="10" fill="#22304d">嘉南大圳(八田與一)・蓬萊米</text>' +
+      '<rect x="22" y="82" width="132" height="30" rx="6" fill="#a7f3d0"/><text x="88" y="96" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0d5c42">後期：南進工業化</text><text x="88" y="108" text-anchor="middle" font-size="10" fill="#22304d">日月潭水力發電・化學工業</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="edu">' +
+      '<rect x="174" y="14" width="154" height="106" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="251" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">三軌差別教育</text>' +
+      '<text x="251" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">日人子女 → 小學校</text>' +
+      '<text x="251" y="76" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">台灣漢人 → 公學校</text>' +
+      '<text x="251" y="96" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">原住民 → 蕃童教育所</text>' +
+      '<text x="251" y="112" text-anchor="middle" font-size="10" fill="#a32418">師資與資源明顯不平等</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="mod">' +
+      '<rect x="12" y="130" width="316" height="48" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="170" y="150" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">現代化基礎：縱貫鐵路・標準時間・衛生醫療</text>' +
+      '<text x="170" y="168" text-anchor="middle" font-size="11" fill="#5a6a8a">廢除纏足、剪髮辮，建立守時與公共衛生觀念</text>' +
+      '<circle class="vh-dot" cx="318" cy="138" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="142" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-his:8'] = {
+  title: '點點看：戰後台灣政治變遷與民主化歷程',
+  def: 'martial',
+  spots: {
+    feb: ['1945 戰後接收與 1947 二二八事件', '1945 年國民政府接收台灣設省行政長官公署（陳儀）；因官員貪腐、經濟失調與文化隔閡，1947 年爆發「二二八事件」，造成大量台籍菁英與民眾傷亡。'],
+    martial: ['1949 戒嚴時期與威權統治（白色恐怖）', '1949 年頒布《戒嚴令》與《動員戡亂時期臨時條款》，凍結憲法保障的言論、集會、組黨自由，並限制總統連任次數；雷震《自由中國》與美麗島事件為重要民主抗爭。'],
+    demo: ['1987 解嚴與民主化：1996 總統直選', '1986 年民進黨成立；1987 年蔣經國宣布「解嚴」，解除黨禁與報禁。1991 年終止動員戡亂、國會全面改選；1996 年首次總統直接民選，2000 年首次政黨輪替。']
+  },
+  svg: '<svg viewBox="0 0 340 190" role="img" aria-label="戰後台灣民主化時間軸圖解">' +
+    '<line x1="20" y1="96" x2="320" y2="96" stroke="#5a6a8a" stroke-width="3"/>' +
+    '<polygon points="318,90 328,96 318,102" fill="#5a6a8a"/>' +
+    '<g class="vh" data-spot="feb">' +
+      '<rect x="12" y="16" width="96" height="66" rx="8" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="60" y="36" text-anchor="middle" font-size="11.5" font-weight="800" fill="#a32418">1945–1947</text>' +
+      '<text x="60" y="54" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">接收與二二八</text>' +
+      '<text x="60" y="70" text-anchor="middle" font-size="10" fill="#5a6a8a">長官公署矛盾</text>' +
+      '<circle cx="60" cy="96" r="5" fill="#d6455b"/>' +
+      '<circle class="vh-dot" cx="60" cy="120" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="60" y="124" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="martial">' +
+      '<rect x="118" y="16" width="104" height="66" rx="8" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="170" y="36" text-anchor="middle" font-size="11.5" font-weight="800" fill="#8a4d00">1949–1987</text>' +
+      '<text x="170" y="54" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">戒嚴威權統治</text>' +
+      '<text x="170" y="70" text-anchor="middle" font-size="10" fill="#5a6a8a">黨禁報禁・美麗島</text>' +
+      '<circle cx="170" cy="96" r="5" fill="#e08a00"/>' +
+      '<circle class="vh-dot" cx="170" cy="120" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="170" y="124" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="demo">' +
+      '<rect x="232" y="16" width="96" height="66" rx="8" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="280" y="36" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0d5c42">1987 至今</text>' +
+      '<text x="280" y="54" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">解嚴與民主化</text>' +
+      '<text x="280" y="70" text-anchor="middle" font-size="10" fill="#5a6a8a">96直選・政黨輪替</text>' +
+      '<circle cx="280" cy="96" r="5" fill="#159a6c"/>' +
+      '<circle class="vh-dot" cx="280" cy="120" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="280" y="124" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+    '<rect x="12" y="140" width="316" height="36" rx="8" fill="#dbeafe" stroke="#2d7ff9" stroke-width="1.5"/>' +
+    '<text x="170" y="162" text-anchor="middle" font-size="11.5" font-weight="700" fill="#20509e">台灣從威權走向自由民主，實現「主權在民」</text>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-his:9'] = {
+  title: '點點看：戰後經濟奇蹟四階段與外交轉折',
+  def: 'miracle',
+  spots: {
+    land: ['1950 年代：土地改革與進口替代', '實施「三七五減租 → 公地放領 → 耕者有其田」，提高農民生產意願；並扶植紡織、食品等輕工業取代進口商品。'],
+    miracle: ['1960–1980 年代：出口擴張與十大建設', '1960 年代設立「加工出口區」（高雄、楠梓、台中），帶動經濟起飛；1970 年代推動「十大建設」（中山高、中正機場、中鋼、核電）與「新竹科學園區」，轉向高科技產業，成為「亞洲四小龍」。'],
+    dip: ['外交挑戰與多元社會', '1971 年退出聯合國，1979 年台美斷交（美國通過《台灣關係法》），此後改採「務實外交」並加入 WTO、APEC 等國際經貿組織。']
+  },
+  svg: '<svg viewBox="0 0 340 195" role="img" aria-label="戰後經濟奇蹟與外交圖解">' +
+    '<g class="vh" data-spot="land">' +
+      '<rect x="12" y="14" width="152" height="106" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">1950s 奠基期</text>' +
+      '<text x="88" y="55" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">① 土地改革三步驟</text>' +
+      '<text x="88" y="72" text-anchor="middle" font-size="10" fill="#5a6a8a">三七五減租→公地放領→耕者有其田</text>' +
+      '<text x="88" y="93" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">② 進口替代（輕工業）</text>' +
+      '<text x="88" y="109" text-anchor="middle" font-size="10" fill="#5a6a8a">美援協助・紡織食品</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="miracle">' +
+      '<rect x="174" y="14" width="154" height="106" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="251" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">1960–80s 起飛期</text>' +
+      '<text x="251" y="55" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">出口擴張：加工出口區</text>' +
+      '<text x="251" y="75" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">十大建設：基礎與重工業</text>' +
+      '<text x="251" y="95" text-anchor="middle" font-size="11" font-weight="800" fill="#0d5c42">新竹科學園區（高科技）</text>' +
+      '<text x="251" y="111" text-anchor="middle" font-size="10" fill="#5a6a8a">躍升「亞洲四小龍」</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="dip">' +
+      '<rect x="12" y="130" width="316" height="50" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="170" y="150" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">外交挑戰與務實外交</text>' +
+      '<text x="170" y="168" text-anchor="middle" font-size="11" fill="#22304d">1971 退出聯合國・1979 台美斷交 → 加入 WTO・APEC</text>' +
+      '<circle class="vh-dot" cx="318" cy="138" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="142" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
