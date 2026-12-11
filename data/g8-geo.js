@@ -411,3 +411,380 @@ window.UNIT_DATA8.geo = [
     ]
   }
 ];
+
+
+window.VISUALS = window.VISUALS || {};
+
+window.VISUALS['g8-geo:0'] = {
+  title: '點點看：中國三大階梯地形剖面與氣候分界',
+  def: 'step',
+  spots: {
+    step: ['地勢西高東低，呈「三級階梯」分布', '第一階梯：青藏高原（4000m以上，世界屋脊）；第二階梯：高原盆地（1000–2000m）；第三階梯：東北、華北、長江中下游平原（500m以下）。大河多向東流，階梯交界處水力豐富！'],
+    line: ['重要氣候分界線：秦嶺—淮河（1月 0℃・年雨量 800mm）', '以南為副熱帶季風（濕潤、水稻、水運）；以北為溫帶季風（較乾、小麥、冬季結冰）。'],
+    arid: ['季風區 vs 乾燥區（年雨量 400mm / 大興安嶺—陰山）', '東半部受夏季東南季風帶來水氣，為季風氣候；西半部深居內陸且受山脈阻擋，形成溫帶草原與沙漠。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="中國三大階梯地形剖面圖解">' +
+    '<g class="vh" data-spot="step">' +
+      '<polygon points="16,46 112,46 112,84 216,84 216,118 320,118 320,130 16,130" fill="#fde68a" stroke="#b97e00" stroke-width="2"/>' +
+      '<text x="64" y="38" text-anchor="middle" font-size="10.5" font-weight="800" fill="#8a4d00">一階：青藏高原</text>' +
+      '<text x="64" y="68" text-anchor="middle" font-size="10" fill="#8a4d00">4000m+</text>' +
+      '<text x="164" y="76" text-anchor="middle" font-size="10.5" font-weight="800" fill="#8a4d00">二階：高原盆地</text>' +
+      '<text x="268" y="110" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0d5c42">三階：平原</text>' +
+      '<text x="310" y="144" text-anchor="end" font-size="10" font-weight="700" fill="#20509e">太平洋（東）→</text>' +
+      '<circle class="vh-dot" cx="110" cy="24" r="8" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="110" y="28" text-anchor="middle" font-size="10.5" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="line">' +
+      '<rect x="12" y="148" width="152" height="40" rx="8" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="88" y="166" text-anchor="middle" font-size="11" font-weight="800" fill="#0d5c42">秦嶺—淮河分界</text>' +
+      '<text x="88" y="182" text-anchor="middle" font-size="10" fill="#22304d">1月 0℃・雨量 800mm</text>' +
+      '<circle class="vh-dot" cx="154" cy="154" r="8" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="158" text-anchor="middle" font-size="10.5" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="arid">' +
+      '<rect x="176" y="148" width="152" height="40" rx="8" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="252" y="166" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">季風 vs 乾燥（400mm）</text>' +
+      '<text x="252" y="182" text-anchor="middle" font-size="10" fill="#22304d">東濕潤農耕・西乾燥游牧</text>' +
+      '<circle class="vh-dot" cx="318" cy="154" r="8" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="158" text-anchor="middle" font-size="10.5" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g8-geo:1'] = {
+  title: '點點看：三大外流河與黑河—騰衝人口分布線',
+  def: 'rivers',
+  spots: {
+    rivers: ['三大外流河：黃河・長江・珠江（皆東流）', '黃河：含沙量大、下游「地上懸河」易決堤；長江：水量最大、流域最廣，三峽大壩發電防洪、黃金水道；珠江：汛期最長。'],
+    pop: ['人口分布線：黑河—騰衝線（東南密・西北疏）', '線以東佔國土約 43%，卻集中了 94% 以上的人口！主因是東部地形平坦、氣候溫暖濕潤、交通便利。'],
+    ethnic: ['族群分布：漢族為主，少數民族「大雜居、小聚居」', '少數民族主要分布在西南（雲貴）、西北（新疆寧夏）與東北邊疆，各有獨特語言與生活適應方式。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="中國三大河川與人口分布線圖解">' +
+    '<g class="vh" data-spot="rivers">' +
+      '<rect x="12" y="14" width="168" height="114" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="96" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">三大外流河（向東入海）</text>' +
+      '<path d="M 28,54 Q 70,42 100,56 T 162,52" fill="none" stroke="#d97706" stroke-width="3"/>' +
+      '<text x="96" y="48" text-anchor="middle" font-size="10.5" font-weight="700" fill="#92400e">黃河（地上懸河）</text>' +
+      '<path d="M 28,82 Q 80,92 162,78" fill="none" stroke="#2563eb" stroke-width="3.5"/>' +
+      '<text x="96" y="76" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1e40af">長江（黃金水道・水量最大）</text>' +
+      '<path d="M 48,110 Q 105,116 162,106" fill="none" stroke="#0d9488" stroke-width="2.5"/>' +
+      '<text x="106" y="104" text-anchor="middle" font-size="10.5" font-weight="700" fill="#115e59">珠江（汛期最長）</text>' +
+      '<circle class="vh-dot" cx="170" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="170" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="pop">' +
+      '<rect x="190" y="14" width="138" height="114" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<line x1="296" y1="36" x2="214" y2="114" stroke="#a32418" stroke-width="2.5" stroke-dasharray="5 3"/>' +
+      '<text x="232" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#5a6a8a">西北 6%</text>' +
+      '<text x="286" y="96" text-anchor="middle" font-size="12" font-weight="800" fill="#a32418">東南 94%</text>' +
+      '<text x="259" y="122" text-anchor="middle" font-size="10.5" font-weight="800" fill="#a32418">黑河—騰衝線</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="ethnic">' +
+      '<rect x="12" y="138" width="316" height="48" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="170" y="159" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">族群分布：漢族為主，少數民族「大雜居、小聚居」</text>' +
+      '<text x="170" y="177" text-anchor="middle" font-size="10.5" fill="#22304d">少數民族多居於西南、西北與東北邊疆地帶</text>' +
+      '<circle class="vh-dot" cx="318" cy="146" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="150" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g8-geo:2'] = {
+  title: '點點看：中國農牧業分工與三大沿海經濟區',
+  def: 'agri',
+  spots: {
+    agri: ['南稻北麥，西牧東耕（地形與雨量決定）', '東半部濕潤平原發展農業：秦嶺淮河以南「水田稻作（一年二至三穫）」，以北「旱作小麥（一年一至二穫）」；西部發展游牧或綠洲農業。'],
+    belt: ['三大沿海工業地帶：環渤海・長三角・珠三角', '環渤海（京津唐：重工業、科技）、長江三角洲（上海：金融航運中心）、珠江三角洲（深圳廣州：改革開放先鋒，電子製造）。'],
+    shift: ['經濟轉型：從「世界工廠」走向高科技與內需', '面對工資上漲與環保壓力，勞力密集工廠轉往內陸或東南亞，沿海轉向半導體、AI、電動車與一帶一路貿易。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="中國農牧業與沿海工業地帶圖解">' +
+    '<g class="vh" data-spot="agri">' +
+      '<rect x="12" y="14" width="152" height="98" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0d5c42">農牧業空間分工</text>' +
+      '<text x="88" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">西牧（草原/高山）</text>' +
+      '<text x="88" y="76" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">東耕：北麥南稻</text>' +
+      '<text x="88" y="96" text-anchor="middle" font-size="10.5" fill="#0d5c42">新疆坎兒井（綠洲農業）</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="belt">' +
+      '<rect x="176" y="14" width="152" height="98" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="252" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">三大沿海經濟圈</text>' +
+      '<text x="252" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">1. 環渤海（京津）</text>' +
+      '<text x="252" y="76" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">2. 長三角（上海）</text>' +
+      '<text x="252" y="96" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">3. 珠三角（深圳）</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="shift">' +
+      '<rect x="12" y="124" width="316" height="60" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="170" y="146" text-anchor="middle" font-size="12.5" font-weight="800" fill="#8a4d00">產業升級：世界工廠 → 研發品牌與內需市場</text>' +
+      '<text x="170" y="168" text-anchor="middle" font-size="11" fill="#22304d">勞力密集業外移至內陸或東南亞，沿海發展高新科技</text>' +
+      '<circle class="vh-dot" cx="318" cy="132" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="136" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g8-geo:3'] = {
+  title: '點點看：東北亞（日本與朝鮮半島）地理與產業',
+  def: 'jp',
+  spots: {
+    jp: ['日本：四大島嶼・火山地震多・太平洋側工業帶', '北海道、本州、四國、九州組成，位於板塊交界多火山溫泉；工業集中太平洋沿岸（東京、大阪），便於進口原料、出口精密產品。'],
+    ocean: ['黑潮（暖流）與親潮（寒流）交會 → 北海道漁場', '暖寒流交會帶來豐富浮游生物，使日本成為世界重要漁業國；日本海側冬季受西北季風吹拂多降大雪。'],
+    korea: ['朝鮮半島（38度線分治）：南韓科技 vs 北韓礦產', '地勢東高西低，人口集中西岸平原。南韓以半導體、汽車、K-POP 領先；北韓礦產水力較豐但經濟封閉。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="東北亞日本與朝鮮半島圖解">' +
+    '<g class="vh" data-spot="jp">' +
+      '<rect x="176" y="14" width="152" height="104" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="252" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#a32418">日本（海島型經濟）</text>' +
+      '<text x="252" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">本州・北海道・九州・四國</text>' +
+      '<text x="252" y="76" text-anchor="middle" font-size="10.5" fill="#5a6a8a">板塊交界：地震與溫泉</text>' +
+      '<text x="252" y="96" text-anchor="middle" font-size="10.5" fill="#a32418">太平洋沿岸工業帶</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="korea">' +
+      '<rect x="12" y="14" width="152" height="104" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">朝鮮半島（38°N 分界）</text>' +
+      '<text x="88" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">北韓：重工業・礦產多</text>' +
+      '<line x1="28" y1="68" x2="148" y2="68" stroke="#d6455b" stroke-width="1.5" stroke-dasharray="4 3"/>' +
+      '<text x="88" y="86" text-anchor="middle" font-size="11" font-weight="700" fill="#20509e">南韓：半導體・文創</text>' +
+      '<text x="88" y="104" text-anchor="middle" font-size="10" fill="#5a6a8a">地勢東高西低・西岸平原</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="ocean">' +
+      '<rect x="12" y="128" width="316" height="58" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="170" y="149" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">洋流交會：黑潮（暖）＋ 親潮（寒）＝ 豐富漁場</text>' +
+      '<text x="170" y="170" text-anchor="middle" font-size="11" fill="#22304d">少子高齡化嚴重，日本與南韓積極發展機器人與銀髮產業</text>' +
+      '<circle class="vh-dot" cx="318" cy="136" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="140" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g8-geo:4'] = {
+  title: '點點看：東南亞地形、麻六甲海峽與多元文化',
+  def: 'main',
+  spots: {
+    main: ['中南半島：山河相間、南北縱走（熱帶季風）', '橫斷山脈向南延伸形成昭披耶河、湄公河等三角洲，是重要「稻米產區」（泰國、越南）。'],
+    isl: ['南洋群島：多火山島嶼＋麻六甲海峽交通咽喉', '赤道經過呈熱帶雨林氣候，熱帶栽培業（橡膠、油棕、咖啡）發達；新加坡扼守麻六甲海峽成為轉口貿易金融中心。'],
+    cult: ['文化十字路口：印度教・佛教・伊斯蘭教・華人', '中南半島多信奉佛教；印尼、馬來西亞以伊斯蘭教為主；菲律賓因西班牙殖民以天主教為主；印尼峇里島保留印度教文化。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="東南亞地形海峽與多元文化圖解">' +
+    '<g class="vh" data-spot="main">' +
+      '<rect x="12" y="14" width="152" height="98" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0d5c42">中南半島</text>' +
+      '<text x="88" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">山脈河川南北縱走</text>' +
+      '<text x="88" y="76" text-anchor="middle" font-size="10.5" fill="#5a6a8a">湄公河三角洲：稻米</text>' +
+      '<text x="88" y="96" text-anchor="middle" font-size="10.5" fill="#0d5c42">熱帶季風（乾濕分明）</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="isl">' +
+      '<rect x="176" y="14" width="152" height="98" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="252" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">南洋群島與海峽</text>' +
+      '<text x="252" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">麻六甲海峽（新加坡）</text>' +
+      '<text x="252" y="76" text-anchor="middle" font-size="10.5" fill="#5a6a8a">火山肥沃・油棕與橡膠</text>' +
+      '<text x="252" y="96" text-anchor="middle" font-size="10.5" fill="#20509e">東協（ASEAN）經濟起飛</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="cult">' +
+      '<rect x="12" y="124" width="316" height="60" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="170" y="146" text-anchor="middle" font-size="12.5" font-weight="800" fill="#8a4d00">多元文化融合（歷史貿易與殖民交會）</text>' +
+      '<text x="170" y="168" text-anchor="middle" font-size="11" fill="#22304d">中南半島(佛教) ｜ 印尼馬來(伊斯蘭教) ｜ 菲律賓(天主教)</text>' +
+      '<circle class="vh-dot" cx="318" cy="132" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="136" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g8-geo:5'] = {
+  title: '點點看：南亞（印度）季風氣候、宗教與軟體業',
+  def: 'monsoon',
+  spots: {
+    monsoon: ['南亞三季：涼季（11–2月）、熱季（3–5月）、雨季（6–9月）', '夏季西南季風從印度洋帶來豐沛水氣（撞擊喜馬拉雅山降地形雨）；冬季受高山阻擋冷空氣，氣候溫暖乾燥！'],
+    rel: ['宗教發源地：印度教（種姓制度）與佛教，巴基斯坦為伊斯蘭教', '印度多數信奉印度教（不吃牛）；恆河為聖河。巴基斯坦與孟加拉則以伊斯蘭教為主。'],
+    it: ['印度「世界辦公室」：班加羅爾資訊軟體重鎮', '優勢：英語普及、數學與理工人才眾多、與歐美時差形成 24 小時接力服務，軟體外包業全球頂尖。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="南亞印度季風與產業圖解">' +
+    '<g class="vh" data-spot="monsoon">' +
+      '<rect x="12" y="14" width="152" height="106" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<polygon points="44,44 132,44 88,104" fill="#fde68a" stroke="#b97e00" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">喜馬拉雅山擋寒風</text>' +
+      '<text x="88" y="68" text-anchor="middle" font-size="11" font-weight="800" fill="#8a4d00">印度半島</text>' +
+      '<text x="48" y="106" font-size="10.5" font-weight="800" fill="#20509e">↗ 西南夏雨</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="rel">' +
+      '<rect x="176" y="14" width="152" height="76" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="252" y="36" text-anchor="middle" font-size="12" font-weight="800" fill="#a32418">宗教與文化分區</text>' +
+      '<text x="252" y="58" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">印度：印度教（恆河・牛）</text>' +
+      '<text x="252" y="76" text-anchor="middle" font-size="10.5" fill="#5a6a8a">巴基斯坦／孟加拉：伊斯蘭</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="it">' +
+      '<rect x="176" y="100" width="152" height="84" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="252" y="122" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">世界辦公室：班加羅爾</text>' +
+      '<text x="252" y="144" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">英語能力 ＋ 理工人才</text>' +
+      '<text x="252" y="164" text-anchor="middle" font-size="10.5" fill="#0d5c42">與歐美時差接力開發</text>' +
+      '<circle class="vh-dot" cx="318" cy="108" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="112" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+    '<text x="88" y="152" text-anchor="middle" font-size="11" font-weight="700" fill="#5a6a8a">涼・熱・雨 三季分明</text>' +
+  '</svg>'
+};
+
+window.VISUALS['g8-geo:6'] = {
+  title: '點點看：西亞與北非乾燥成因與波斯灣石油',
+  def: 'dry',
+  spots: {
+    dry: ['乾燥主因：副熱帶高壓籠罩＋地形阻擋水氣', '回歸線附近終年受副熱帶高壓下沉氣流控制，加上高原周圍山脈阻擋海風，形成撒哈拉沙漠與阿拉伯沙漠。'],
+    oil: ['世界油庫：波斯灣沿岸（OPEC 核心產油國）', '沙烏地阿拉伯、伊拉克、伊朗、阿聯等國石油蘊藏豐富；油輪經「荷姆茲海峽」與「蘇伊士運河」運往歐亞美。'],
+    econ: ['產油國轉型：杜拜金融觀光・新能源投資', '為避免石油枯竭危機，阿聯（杜拜）與沙烏地阿拉伯積極發展航空轉運、金融、觀光與太陽能等多元產業。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="西亞北非乾燥氣候與石油資源圖解">' +
+    '<g class="vh" data-spot="dry">' +
+      '<rect x="12" y="14" width="152" height="100" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#8a4d00">熱帶沙漠氣候</text>' +
+      '<text x="88" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">23.5°N 副熱帶高壓</text>' +
+      '<text x="88" y="76" text-anchor="middle" font-size="10.5" fill="#5a6a8a">氣流下沉・終年少雨</text>' +
+      '<text x="88" y="96" text-anchor="middle" font-size="10.5" fill="#8a4d00">撒哈拉・阿拉伯沙漠</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="oil">' +
+      '<rect x="176" y="14" width="152" height="100" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="252" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#a32418">波斯灣石油樞紐</text>' +
+      '<text x="252" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">OPEC 石油輸出組織</text>' +
+      '<text x="252" y="76" text-anchor="middle" font-size="10.5" fill="#5a6a8a">荷姆茲海峽（運油咽喉）</text>' +
+      '<text x="252" y="96" text-anchor="middle" font-size="10.5" fill="#a32418">蘇伊士運河（歐亞捷徑）</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="econ">' +
+      '<rect x="12" y="124" width="316" height="60" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="170" y="146" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">後石油時代轉型：杜拜航空轉運・觀光・再生能源</text>' +
+      '<text x="170" y="168" text-anchor="middle" font-size="11" fill="#22304d">擺脫單一石油依賴，投資主權基金與高科技城市</text>' +
+      '<circle class="vh-dot" cx="318" cy="132" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="136" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g8-geo:7'] = {
+  title: '點點看：西亞北非三大宗教聖地與水資源爭奪',
+  def: 'rel',
+  spots: {
+    rel: ['三大一神教發源地：耶路撒冷同為聖城', '猶太教、基督教、伊斯蘭教皆發源於此。多數居民信奉伊斯蘭教（阿拉伯人為主；土耳其、伊朗非阿拉伯人）。'],
+    water: ['水比油貴：坎兒井・海水淡化・以色列滴灌', '傳統引高山雪水的地下「坎兒井」可減少蒸發；現代產油國用能源行「海水淡化」，以色列以「滴灌技術」精準農業節水。'],
+    geo: ['地緣衝突：領土、教派、水源與外力介入', '以巴衝突、跨國河川（尼羅河、幼發拉底河與底格里斯河）上游建壩搶水，使區域局勢長期緊張。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="西亞北非宗教文化與水資源圖解">' +
+    '<g class="vh" data-spot="rel">' +
+      '<rect x="12" y="14" width="152" height="98" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#5b21b6">耶路撒冷（三教聖城）</text>' +
+      '<text x="88" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">猶太教・基督教・伊斯蘭</text>' +
+      '<text x="88" y="76" text-anchor="middle" font-size="10.5" fill="#5a6a8a">麥加：伊斯蘭教朝聖地</text>' +
+      '<text x="88" y="96" text-anchor="middle" font-size="10.5" fill="#5b21b6">伊朗（波斯）・土耳其</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="water">' +
+      '<rect x="176" y="14" width="152" height="98" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="252" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">抗旱取水智慧</text>' +
+      '<text x="252" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">傳統：地下坎兒井</text>' +
+      '<text x="252" y="76" text-anchor="middle" font-size="10.5" fill="#5a6a8a">產油國：海水淡化</text>' +
+      '<text x="252" y="96" text-anchor="middle" font-size="10.5" fill="#20509e">以色列：精準滴灌</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="geo">' +
+      '<rect x="12" y="124" width="316" height="60" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="170" y="146" text-anchor="middle" font-size="12.5" font-weight="800" fill="#a32418">地緣衝突關鍵：宗教領土 ＋ 跨國河流水資源</text>' +
+      '<text x="170" y="168" text-anchor="middle" font-size="11" fill="#22304d">尼羅河、兩河流域（幼發拉底河、底格里斯河）上游建壩爭議</text>' +
+      '<circle class="vh-dot" cx="318" cy="132" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="136" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g8-geo:8'] = {
+  title: '點點看：亞洲人口結構轉型、都市化與環境挑戰',
+  def: 'pyr',
+  spots: {
+    pyr: ['人口轉型兩極：東亞少子高齡 vs 南亞東南亞年輕', '日本、南韓、台灣出生率低、壽命長（人口金字塔呈彈頭／倒金字塔型，勞動力短缺）；印度與東南亞則享有人口紅利。'],
+    urb: ['快速都市化與「首要型都市」壓力', '大量鄉村人口湧入首都或大城（如曼谷、雅加達、馬尼拉），造成交通壅塞、房價高漲、貧民窟與供水困難。'],
+    env: ['環境挑戰：都市熱島・霧霾・跨國沙塵暴', '工業與汽機車廢氣造成 PM2.5 霧霾；高樓水泥導致都市熱島效應；內陸過度放牧使沙漠化與沙塵暴加劇。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="亞洲人口轉型都市化與環境圖解">' +
+    '<g class="vh" data-spot="pyr">' +
+      '<rect x="12" y="14" width="152" height="100" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">人口結構兩極化</text>' +
+      '<text x="88" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#a32418">東亞：少子高齡化</text>' +
+      '<text x="88" y="74" text-anchor="middle" font-size="10.5" fill="#5a6a8a">（撫養比↑・勞力↓）</text>' +
+      '<text x="88" y="96" text-anchor="middle" font-size="11" font-weight="700" fill="#0d5c42">南亞東南亞：人口紅利</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="urb">' +
+      '<rect x="176" y="14" width="152" height="100" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="252" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#8a4d00">快速都市化問題</text>' +
+      '<text x="252" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">推力(鄉) → 拉力(城)</text>' +
+      '<text x="252" y="76" text-anchor="middle" font-size="10.5" fill="#5a6a8a">塞車・貧民窟・房價高</text>' +
+      '<text x="252" y="96" text-anchor="middle" font-size="10.5" fill="#8a4d00">雅加達地面下陷遷都</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="env">' +
+      '<rect x="12" y="124" width="316" height="60" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="170" y="146" text-anchor="middle" font-size="12.5" font-weight="800" fill="#a32418">環境挑戰：跨國空汙霧霾・沙塵暴・熱島效應</text>' +
+      '<text x="170" y="168" text-anchor="middle" font-size="11" fill="#22304d">須透過跨國合作減碳與綠色能源轉型共同改善</text>' +
+      '<circle class="vh-dot" cx="318" cy="132" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="136" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g8-geo:9'] = {
+  title: '點點看：亞洲區域經濟整合與全球產業分工',
+  def: 'bloc',
+  spots: {
+    bloc: ['區域經濟整合：ASEAN（東協）、RCEP、CPTPP', '成員國之間「減免關稅、消除貿易障礙」，形成共同市場；台灣因外交處境積極爭取加入 CPTPP 並推動新南向政策。'],
+    chain: ['全球產業分工（微笑曲線）：研發 → 製造 → 品牌行銷', '歐美日韓多掌握高毛利的研發設計與品牌；台灣在半導體晶圓代工與關鍵零組件具全球核心地位；東南亞與南亞承接組裝製造。'],
+    risk: ['供應鏈重組：「友岸外包」與分散風險', '歷經美中貿易戰與疫情斷鏈後，跨國企業從集中單一產地改為「China+1」，把部分產線分散到越南、印度與墨西哥。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="亞洲區域經濟整合與全球分工圖解">' +
+    '<g class="vh" data-spot="bloc">' +
+      '<rect x="12" y="14" width="152" height="98" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0d5c42">區域經濟組織</text>' +
+      '<text x="88" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">東協(ASEAN)・RCEP</text>' +
+      '<text x="88" y="76" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">CPTPP（高標準自貿）</text>' +
+      '<text x="88" y="96" text-anchor="middle" font-size="10.5" fill="#0d5c42">目的：降關稅・擴市場</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="chain">' +
+      '<rect x="176" y="14" width="152" height="98" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="252" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">全球供應鏈分工</text>' +
+      '<text x="252" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">研發設計（歐美日台）</text>' +
+      '<text x="252" y="76" text-anchor="middle" font-size="11" font-weight="700" fill="#20509e">關鍵晶片（台灣核心）</text>' +
+      '<text x="252" y="96" text-anchor="middle" font-size="10.5" fill="#5a6a8a">組裝製造（中/越/印）</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="risk">' +
+      '<rect x="12" y="124" width="316" height="60" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="170" y="146" text-anchor="middle" font-size="12.5" font-weight="800" fill="#8a4d00">新趨勢：供應鏈分散（China+1）與新南向政策</text>' +
+      '<text x="170" y="168" text-anchor="middle" font-size="11" fill="#22304d">降低單一市場風險，強化台灣與東南亞、印度的經貿連結</text>' +
+      '<circle class="vh-dot" cx="318" cy="132" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="136" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
