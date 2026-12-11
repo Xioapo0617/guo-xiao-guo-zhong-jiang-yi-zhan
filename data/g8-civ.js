@@ -411,3 +411,386 @@ window.UNIT_DATA8.civ = [
     ]
   }
 ];
+
+
+window.VISUALS = window.VISUALS || {};
+
+window.VISUALS['g8-civ:0'] = {
+  title: '點點看：法律位階金字塔與憲法比例原則',
+  def: 'pyr',
+  spots: {
+    pyr: ['法律位階：憲法 ＞ 法律 ＞ 命令（下位不可牴觸上位）', '憲法是國家根本大法（最高位階）；立法院三讀通過「法律」；行政機關訂定「命令」。命令牴觸法律無效，法律牴觸憲法無效！'],
+    prop: ['限制基本權的界線：憲法第 23 條＋比例原則', '國家要限制人民自由權利，必須符合四大理由（妨害自由/緊急危難/社會秩序/公共利益），且須以「法律」定之並符合「比例原則」（適當性、必要性、衡量性）。'],
+    court: ['違憲審查：憲法法庭（大法官）守護憲法', '人民用盡訴訟救濟後仍認為法律或確定判決違憲，可聲請憲法法庭裁判，宣告違憲法條失效。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="法律位階金字塔與比例原則圖解">' +
+    '<g class="vh" data-spot="pyr">' +
+      '<polygon points="92,18 20,148 164,148" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<line x1="68" y1="62" x2="116" y2="62" stroke="#d6455b" stroke-width="1.5"/>' +
+      '<line x1="44" y1="106" x2="140" y2="106" stroke="#d6455b" stroke-width="1.5"/>' +
+      '<text x="92" y="50" text-anchor="middle" font-size="12" font-weight="800" fill="#a32418">憲法</text>' +
+      '<text x="92" y="90" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">法律(立法院)</text>' +
+      '<text x="92" y="132" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">命令(行政機關)</text>' +
+      '<text x="92" y="170" text-anchor="middle" font-size="10.5" font-weight="800" fill="#a32418">下位階不得牴觸上位階</text>' +
+      '<circle class="vh-dot" cx="144" cy="24" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="144" y="28" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="prop">' +
+      '<rect x="178" y="16" width="150" height="86" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="253" y="38" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">憲法23條・比例原則</text>' +
+      '<text x="253" y="58" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">法律保留 ＋ 目的正當</text>' +
+      '<text x="253" y="76" text-anchor="middle" font-size="10.5" fill="#5a6a8a">適當性・必要性・衡量性</text>' +
+      '<text x="253" y="92" text-anchor="middle" font-size="10" fill="#20509e">不能用大砲打小鳥</text>' +
+      '<circle class="vh-dot" cx="318" cy="24" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="28" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="court">' +
+      '<rect x="178" y="112" width="150" height="72" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="253" y="134" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">憲法法庭（大法官）</text>' +
+      '<text x="253" y="154" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">統一解釋憲法與法令</text>' +
+      '<text x="253" y="172" text-anchor="middle" font-size="10.5" fill="#0d5c42">保障人民基本權利</text>' +
+      '<circle class="vh-dot" cx="318" cy="120" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="124" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g8-civ:1'] = {
+  title: '點點看：民法行為能力分級與契約、侵權責任',
+  def: 'cap',
+  spots: {
+    cap: ['民法行為能力三級（滿 18 歲即完全成年！）', '未滿 7 歲：無行為能力（法定代理人代為）；7～17 歲：限制行為能力（除純獲法律利益或日常生活必需外，須法代同意）；滿 18 歲：完全行為能力。'],
+    cont: ['契約成立：要約 ＋ 承諾（口頭或書面皆可）', '只要雙方意思表示一致，契約就成立（不一定要簽紙本）！例如在超商拿飲料結帳就是買賣契約。'],
+    tort: ['侵權行為損害賠償：故意或過失侵害他人權利', '打破同學眼鏡、騎車撞傷人，都要負起「民事損害賠償責任」（回復原狀或金錢賠償）。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="民法行為能力與契約侵權圖解">' +
+    '<g class="vh" data-spot="cap">' +
+      '<rect x="12" y="14" width="316" height="82" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="170" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">民法行為能力分齡（成年年齡：18 歲）</text>' +
+      '<rect x="22" y="44" width="90" height="40" rx="6" fill="#ffe4e6"/><text x="67" y="61" text-anchor="middle" font-size="11" font-weight="800" fill="#a32418">＜7 歲</text><text x="67" y="77" text-anchor="middle" font-size="10" fill="#22304d">無行為能力</text>' +
+      '<rect x="124" y="44" width="92" height="40" rx="6" fill="#fff3d6"/><text x="170" y="61" text-anchor="middle" font-size="11" font-weight="800" fill="#8a4d00">7–17 歲</text><text x="170" y="77" text-anchor="middle" font-size="10" fill="#22304d">限制(須同意)</text>' +
+      '<rect x="228" y="44" width="90" height="40" rx="6" fill="#d1fae5"/><text x="273" y="61" text-anchor="middle" font-size="11" font-weight="800" fill="#0d5c42">18 歲＋</text><text x="273" y="77" text-anchor="middle" font-size="10" fill="#22304d">完全行為能力</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="cont">' +
+      '<rect x="12" y="106" width="152" height="78" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="88" y="128" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0d5c42">契約自由原則</text>' +
+      '<text x="88" y="150" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">要約 ＋ 承諾 ＝ 成立</text>' +
+      '<text x="88" y="168" text-anchor="middle" font-size="10.5" fill="#5a6a8a">口頭／書面皆有效力</text>' +
+      '<circle class="vh-dot" cx="154" cy="114" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="118" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="tort">' +
+      '<rect x="176" y="106" width="152" height="78" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="252" y="128" text-anchor="middle" font-size="12.5" font-weight="800" fill="#a32418">侵權損害賠償</text>' +
+      '<text x="252" y="150" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">故意或過失傷人損物</text>' +
+      '<text x="252" y="168" text-anchor="middle" font-size="10.5" fill="#5a6a8a">回復原狀或金錢賠償</text>' +
+      '<circle class="vh-dot" cx="318" cy="114" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="118" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g8-civ:2'] = {
+  title: '點點看：刑法罪刑法定、責任年齡與刑罰種類',
+  def: 'leg',
+  spots: {
+    leg: ['罪刑法定主義：法律無明文規定者，不為罪、不處罰', '行為是否構成犯罪與處罰多重，必須以「行為時」已明文規定的刑法為準（不溯及既往、禁止類推適用）。'],
+    age: ['刑事責任年齡：14 歲不罰・14–17 減輕・18 歲完全', '未滿 14 歲不具刑事責任能力（改依少年事件處理法輔導）；14 至未滿 18 歲「得減輕其刑」；滿 18 歲須負完全刑事責任。'],
+    pun: ['刑罰種類：主刑（生命/自由/財產）與從刑（褫奪公權）', '主刑包括死刑、無期徒刑、有期徒刑、拘役、罰金（注意：罰鍰是行政罰，罰金才是刑罰！）。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="刑法基本原則與責任年齡圖解">' +
+    '<g class="vh" data-spot="leg">' +
+      '<rect x="12" y="14" width="316" height="58" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="170" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#a32418">刑法最高原則：罪刑法定主義</text>' +
+      '<text x="170" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">法無明文不處罰 ｜ 不溯及既往 ｜ 禁止類推適用</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="age">' +
+      '<rect x="12" y="84" width="152" height="100" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="88" y="106" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">刑事責任年齡</text>' +
+      '<text x="88" y="128" text-anchor="middle" font-size="11" font-weight="700" fill="#a32418">＜14 歲：不罰</text>' +
+      '<text x="88" y="148" text-anchor="middle" font-size="11" font-weight="700" fill="#8a4d00">14–17 歲：得減輕</text>' +
+      '<text x="88" y="168" text-anchor="middle" font-size="11" font-weight="700" fill="#20509e">18 歲＋：完全責任</text>' +
+      '<circle class="vh-dot" cx="154" cy="92" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="96" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="pun">' +
+      '<rect x="176" y="84" width="152" height="100" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="252" y="106" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">刑罰種類</text>' +
+      '<text x="252" y="128" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">主刑：死刑/徒刑/拘役/罰金</text>' +
+      '<text x="252" y="148" text-anchor="middle" font-size="10.5" fill="#5a6a8a">從刑：褫奪公權</text>' +
+      '<text x="252" y="168" text-anchor="middle" font-size="10.5" fill="#a32418">罰金(刑罰) ≠ 罰鍰(行政)</text>' +
+      '<circle class="vh-dot" cx="318" cy="92" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="96" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g8-civ:3'] = {
+  title: '點點看：少年事件處理法（保護優先、不公開審理）',
+  def: 'juv',
+  spots: {
+    juv: ['適用對象：12 歲以上、未滿 18 歲之少年', '少年觸法或有曝險行為時，依《少年事件處理法》先由「少年法院（庭）」調查，以「教育與保護優先」為原則，非以懲罰為主。'],
+    track: ['雙軌處理：少年保護事件 vs 少年刑事案件', '輕微案件採「保護處分」（訓誡、假日生活輔導、保護管束、感化教育）；若犯最輕本刑 5 年以上重罪或滿 14 歲犯重罪，才移送檢察官行刑事偵審。'],
+    priv: ['兒少隱私權：不公開審理＋禁止媒體揭露姓名', '為保護少年改過自新（標籤理論），審理不公開，媒體不得報導足以辨識身分的資料，且前科紀錄在執行完畢一定期間後塗銷！']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="少年事件處理法與兒少保護圖解">' +
+    '<g class="vh" data-spot="juv">' +
+      '<rect x="12" y="14" width="316" height="58" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="170" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0d5c42">12～17 歲少年事件：保護優先於處罰</text>' +
+      '<text x="170" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">先由少年法院調查（未滿 12 歲移送社福機構輔導）</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="track">' +
+      '<rect x="12" y="84" width="152" height="100" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="88" y="106" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">保護處分（一般）</text>' +
+      '<text x="88" y="128" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">訓誡・假日生活輔導</text>' +
+      '<text x="88" y="148" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">保護管束・感化教育</text>' +
+      '<text x="88" y="168" text-anchor="middle" font-size="10" fill="#a32418">重罪才走少年刑事</text>' +
+      '<circle class="vh-dot" cx="154" cy="92" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="96" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="priv">' +
+      '<rect x="176" y="84" width="152" height="100" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="252" y="106" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">隱私與塗銷紀錄</text>' +
+      '<text x="252" y="128" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">審理一律不公開</text>' +
+      '<text x="252" y="148" text-anchor="middle" font-size="10.5" fill="#5a6a8a">媒體禁揭露姓名照片</text>' +
+      '<text x="252" y="168" text-anchor="middle" font-size="10.5" fill="#8a4d00">執行完畢塗銷前科</text>' +
+      '<circle class="vh-dot" cx="318" cy="92" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="96" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g8-civ:4'] = {
+  title: '點點看：依法行政與「訴願 → 行政訴訟」救濟流程',
+  def: 'appeal',
+  spots: {
+    law: ['依法行政原則（消極依法＋積極法律保留）', '政府機關開罰單、拆違建等「行政處分」，必須有法律依據（不得違法），人民不服才能依法提起行政救濟！'],
+    appeal: ['第一步：訴願（30 日內向「上級機關」提出）', '不服行政處分（如稅單、環境罰單），須在收到處分書次日起 30 日內，先經原處分機關向其「上級機關」提起訴願（行政內部自我反省）。'],
+    lit: ['第二步：行政訴訟（2 個月內向「行政法院」提起）', '不服訴願決定時，在 2 個月內向行政法院提起訴訟（我國採三級二審：地院行政訴訟庭／高等行政法院／最高行政法院）。交通裁決事件可直接提行政訴訟！']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="行政救濟訴願與行政訴訟流程圖解">' +
+    '<g class="vh" data-spot="law">' +
+      '<rect x="12" y="16" width="316" height="46" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="170" y="44" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">行政機關作成「行政處分」（須符合依法行政）</text>' +
+      '<circle class="vh-dot" cx="318" cy="24" r="8" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="28" text-anchor="middle" font-size="10.5" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<line x1="170" y1="62" x2="170" y2="76" stroke="#64748b" stroke-width="2"/>' +
+    '<g class="vh" data-spot="appeal">' +
+      '<rect x="12" y="76" width="316" height="48" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="170" y="96" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">Step 1：訴願（30 日內 → 原處分機關之「上級機關」）</text>' +
+      '<text x="170" y="114" text-anchor="middle" font-size="10.5" fill="#22304d">行政系統內部自我審查（訴願前置主義）</text>' +
+      '<circle class="vh-dot" cx="318" cy="84" r="8" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="88" text-anchor="middle" font-size="10.5" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<line x1="170" y1="124" x2="170" y2="138" stroke="#64748b" stroke-width="2"/>' +
+    '<g class="vh" data-spot="lit">' +
+      '<rect x="12" y="138" width="316" height="48" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="170" y="158" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">Step 2：行政訴訟（2 個月內 → 行政法院）</text>' +
+      '<text x="170" y="176" text-anchor="middle" font-size="10.5" fill="#22304d">三級二審制（交通裁決事件免先訴願，可直接訴訟）</text>' +
+      '<circle class="vh-dot" cx="318" cy="146" r="8" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="150" text-anchor="middle" font-size="10.5" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g8-civ:5'] = {
+  title: '點點看：紛爭解決途徑（和解、調解 vs 訴訟）',
+  def: 'med',
+  spots: {
+    settle: ['和解（訴訟外）：雙方私下協商，具民法契約效力', '車禍小擦撞等民事糾紛，雙方達成賠償共識簽立和解書，省時省錢，但若對方反悔仍需提告強制執行。'],
+    med: ['調解（鄉鎮市區調解委員會）：經法院核定＝確定判決', '由公正第三方協助溝通，適用於民事與「告訴乃論」刑事案件。調解書送法院核定後，與確定判決有相同效力，不得再行起訴！'],
+    suit: ['訴訟（法院審理）：三級三審制・告訴乃論 vs 非告訴乃論', '竊盜、殺人屬「非告訴乃論」（檢察官主動偵辦）；公然侮辱、普通傷害屬「告訴乃論」（須 6 個月內提告）。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="和解調解與訴訟比較圖解">' +
+    '<g class="vh" data-spot="settle">' +
+      '<rect x="12" y="20" width="98" height="122" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="61" y="46" text-anchor="middle" font-size="13" font-weight="800" fill="#0d5c42">和解</text>' +
+      '<text x="61" y="72" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">雙方私下談</text>' +
+      '<text x="61" y="92" text-anchor="middle" font-size="10.5" fill="#5a6a8a">民法契約效力</text>' +
+      '<text x="61" y="114" text-anchor="middle" font-size="10.5" fill="#0d5c42">最快速省成本</text>' +
+      '<circle class="vh-dot" cx="61" cy="164" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="61" y="168" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="med">' +
+      '<rect x="121" y="20" width="98" height="122" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="170" y="46" text-anchor="middle" font-size="13" font-weight="800" fill="#20509e">調解</text>' +
+      '<text x="170" y="72" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">調解委員會</text>' +
+      '<text x="170" y="92" text-anchor="middle" font-size="10.5" fill="#20509e">法院核定後</text>' +
+      '<text x="170" y="114" text-anchor="middle" font-size="10.5" font-weight="800" fill="#20509e">＝確定判決</text>' +
+      '<circle class="vh-dot" cx="170" cy="164" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="170" y="168" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="suit">' +
+      '<rect x="230" y="20" width="98" height="122" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="279" y="46" text-anchor="middle" font-size="13" font-weight="800" fill="#a32418">法院訴訟</text>' +
+      '<text x="279" y="72" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">法官依法裁判</text>' +
+      '<text x="279" y="92" text-anchor="middle" font-size="10.5" fill="#5a6a8a">民／刑事三級三審</text>' +
+      '<text x="279" y="114" text-anchor="middle" font-size="10.5" fill="#a32418">具最高強制力</text>' +
+      '<circle class="vh-dot" cx="279" cy="164" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="279" y="168" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g8-civ:6'] = {
+  title: '點點看：資源稀少性、機會成本與比較利益',
+  def: 'opp',
+  spots: {
+    scarcity: ['經濟問題的起點：資源有限 vs 慾望無窮', '因為時間、金錢、資源具有「稀少性」，我們不可能全都要，必須做出「選擇」。'],
+    opp: ['機會成本 ＝ 被放棄的選項中，價值最高的那一個', '注意：不要把所有放棄的選項加起來！只算「最可惜（最高價值）」的那一個，且包含外顯成本（花掉的錢）與內隱成本（放棄的薪水）。'],
+    comp: ['比較利益法則：選「機會成本較低」的項目去分工', '即使某人在兩件事上能力都比別人強（絕對利益），只要各自專注在「自己機會成本較低」的工作並交換，總產量就會最大！']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="機會成本與比較利益圖解">' +
+    '<g class="vh" data-spot="scarcity">' +
+      '<rect x="12" y="14" width="316" height="54" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="170" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#8a4d00">稀少性：資源有限 ＜ 慾望無窮 → 必須「選擇」</text>' +
+      '<text x="170" y="54" text-anchor="middle" font-size="11" fill="#22304d">天下沒有白吃的午餐：每一次選擇都伴隨放棄</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="opp">' +
+      '<rect x="12" y="78" width="152" height="106" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="88" y="100" text-anchor="middle" font-size="12.5" font-weight="800" fill="#a32418">機會成本</text>' +
+      '<text x="88" y="122" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">選 A，放棄 B(80) 與 C(50)</text>' +
+      '<text x="88" y="144" text-anchor="middle" font-size="11.5" font-weight="800" fill="#a32418">機會成本 ＝ 80（取最高）</text>' +
+      '<text x="88" y="166" text-anchor="middle" font-size="10" fill="#5a6a8a">含外顯成本＋內隱成本</text>' +
+      '<circle class="vh-dot" cx="154" cy="86" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="90" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="comp">' +
+      '<rect x="176" y="78" width="152" height="106" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="252" y="100" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0d5c42">比較利益法則</text>' +
+      '<text x="252" y="122" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">專業分工・互蒙其利</text>' +
+      '<text x="252" y="144" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0d5c42">選「機會成本較低」者</text>' +
+      '<text x="252" y="166" text-anchor="middle" font-size="10" fill="#5a6a8a">國際貿易的理論基礎</text>' +
+      '<circle class="vh-dot" cx="318" cy="86" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="90" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g8-civ:7'] = {
+  title: '點點看：市場供給、需求曲線與均衡價格',
+  def: 'eq',
+  spots: {
+    dem: ['需求法則（D 線）：價格越高，購買量越少（負斜率）', '消費者追求低價：價格（P）上升，需求量（Qd）減少；價格下降，需求量增加。所得、偏好改變會使整條需求線移動！'],
+    sup: ['供給法則（S 線）：價格越高，願意賣出越多（正斜率）', '生產者追求利潤：價格（P）越高，供給量（Qs）越多。原料成本、技術進步會使整條供給線移動！'],
+    eq: ['市場均衡 E（Qs ＝ Qd）：看不見的手決定價格', 'P 高於均衡價會「供過於求（過剩）」迫使降價；P 低於均衡價會「供不應求（短缺）」推升價格，最後自動回到均衡點 E！']
+  },
+  svg: '<svg viewBox="0 0 340 202" role="img" aria-label="供需曲線與市場均衡圖解">' +
+    '<line x1="42" y1="20" x2="42" y2="164" stroke="#64748b" stroke-width="2"/>' +
+    '<line x1="42" y1="164" x2="206" y2="164" stroke="#64748b" stroke-width="2"/>' +
+    '<text x="32" y="28" font-size="11" font-weight="700" fill="#5a6a8a">P</text>' +
+    '<text x="200" y="180" font-size="11" font-weight="700" fill="#5a6a8a">Q</text>' +
+    '<g class="vh" data-spot="dem">' +
+      '<line x1="58" y1="36" x2="186" y2="148" stroke="#2d7ff9" stroke-width="3"/>' +
+      '<text x="190" y="152" font-size="12" font-weight="800" fill="#20509e">D</text>' +
+      '<rect x="218" y="16" width="110" height="50" rx="8" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="273" y="37" text-anchor="middle" font-size="11.5" font-weight="800" fill="#20509e">需求線 D</text>' +
+      '<text x="273" y="55" text-anchor="middle" font-size="10.5" fill="#22304d">P↑ → Qd↓（反比）</text>' +
+      '<circle class="vh-dot" cx="318" cy="24" r="8" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="28" text-anchor="middle" font-size="10.5" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="sup">' +
+      '<line x1="58" y1="148" x2="186" y2="36" stroke="#159a6c" stroke-width="3"/>' +
+      '<text x="190" y="38" font-size="12" font-weight="800" fill="#0d5c42">S</text>' +
+      '<rect x="218" y="76" width="110" height="50" rx="8" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="273" y="97" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0d5c42">供給線 S</text>' +
+      '<text x="273" y="115" text-anchor="middle" font-size="10.5" fill="#22304d">P↑ → Qs↑（正比）</text>' +
+      '<circle class="vh-dot" cx="318" cy="84" r="8" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="88" text-anchor="middle" font-size="10.5" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="eq">' +
+      '<circle cx="122" cy="92" r="6" fill="#d6455b" stroke="#fff" stroke-width="1.5"/>' +
+      '<text x="122" y="80" text-anchor="middle" font-size="11.5" font-weight="800" fill="#a32418">E(均衡)</text>' +
+      '<rect x="218" y="136" width="110" height="50" rx="8" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="273" y="157" text-anchor="middle" font-size="11.5" font-weight="800" fill="#a32418">均衡 E（Qs＝Qd）</text>' +
+      '<text x="273" y="175" text-anchor="middle" font-size="10.5" fill="#22304d">過剩降價・短缺漲價</text>' +
+      '<circle class="vh-dot" cx="318" cy="144" r="8" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="148" text-anchor="middle" font-size="10.5" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g8-civ:8'] = {
+  title: '點點看：貨幣功能、投資風險報酬與理財配置',
+  def: 'inv',
+  spots: {
+    money: ['貨幣四大功能：交易媒介・價值衡量・價值儲存・延期支付', '貨幣克服「以物易物」需雙重巧合的不便；注意：信用卡是「延後付款的信用工具」，本身不是貨幣！'],
+    inv: ['投資鐵律：高報酬往往伴隨高風險（不可只看獲利）', '銀行定存／公債：風險低、報酬低；股票／基金／加密貨幣：價格波動大、風險高但長期潛在報酬高。'],
+    div: ['理財原則：先儲蓄後消費・不要把雞蛋放在同一個籃子', '先預留緊急預備金，再依自身風險承受度做好「資產配置」分散風險，並善用時間的複利效應。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="貨幣功能與投資風險報酬圖解">' +
+    '<g class="vh" data-spot="money">' +
+      '<rect x="12" y="14" width="152" height="100" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#8a4d00">貨幣四大功能</text>' +
+      '<text x="88" y="56" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">交易媒介・價值衡量</text>' +
+      '<text x="88" y="76" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">價值儲存・延期支付</text>' +
+      '<text x="88" y="96" text-anchor="middle" font-size="10" fill="#a32418">信用卡＝信用工具(非貨幣)</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="inv">' +
+      '<rect x="176" y="14" width="152" height="100" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="252" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#a32418">風險 vs 報酬階梯</text>' +
+      '<text x="252" y="56" text-anchor="middle" font-size="10.5" font-weight="700" fill="#a32418">股票：高風險・高報酬</text>' +
+      '<text x="252" y="76" text-anchor="middle" font-size="10.5" font-weight="700" fill="#20509e">基金／ETF：中度分散</text>' +
+      '<text x="252" y="96" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0d5c42">定存／公債：低風險</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="div">' +
+      '<rect x="12" y="124" width="316" height="60" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="170" y="146" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0d5c42">穩健理財：收入 － 儲蓄 ＝ 支出 ＋ 分散風險</text>' +
+      '<text x="170" y="168" text-anchor="middle" font-size="11" fill="#22304d">留足緊急預備金，資產多元配置，慎防高獲利詐騙</text>' +
+      '<circle class="vh-dot" cx="318" cy="132" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="136" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g8-civ:9'] = {
+  title: '點點看：消費者權益、勞動權益與公平交易',
+  def: 'cons',
+  spots: {
+    cons: ['《消費者保護法》：網購 7 天猶豫期無條件退貨', '通訊交易（網購）與訪問交易（推銷）享有收貨後 7 日內免說明理由、無須負擔費用的退貨權！但實體店面買東西不適用 7 天無條件退貨。'],
+    labor: ['《勞動基準法》：基本工資・工時加班費・勞健保', '保障勞工最低工資、每日正常工時 8 小時（每週 40 小時），資遣須給資遣費；工會可爭取團體協約與合法罷工。'],
+    fair: ['《公平交易法》：禁止聯合壟斷與不實廣告', '防止企業「聯合漲價（聯合行為）」或「獨占濫用市場力」，也禁止企業誇大療效或不實廣告欺騙消費者。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="消保法勞基法與公平交易法圖解">' +
+    '<g class="vh" data-spot="cons">' +
+      '<rect x="12" y="20" width="98" height="122" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="61" y="44" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">消保法</text>' +
+      '<text x="61" y="70" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">網購／訪問交易</text>' +
+      '<text x="61" y="92" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">7 天猶豫期</text>' +
+      '<text x="61" y="114" text-anchor="middle" font-size="10" fill="#5a6a8a">實體店不適用</text>' +
+      '<circle class="vh-dot" cx="61" cy="164" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="61" y="168" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="labor">' +
+      '<rect x="121" y="20" width="98" height="122" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="170" y="44" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0d5c42">勞基法</text>' +
+      '<text x="170" y="70" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">基本工資・工時</text>' +
+      '<text x="170" y="92" text-anchor="middle" font-size="11" font-weight="800" fill="#0d5c42">勞保・加班費</text>' +
+      '<text x="170" y="114" text-anchor="middle" font-size="10" fill="#5a6a8a">工會團結協商</text>' +
+      '<circle class="vh-dot" cx="170" cy="164" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="170" y="168" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="fair">' +
+      '<rect x="230" y="20" width="98" height="122" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="279" y="44" text-anchor="middle" font-size="12.5" font-weight="800" fill="#8a4d00">公平交易法</text>' +
+      '<text x="279" y="70" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">禁聯合漲價</text>' +
+      '<text x="279" y="92" text-anchor="middle" font-size="11" font-weight="800" fill="#8a4d00">禁不實廣告</text>' +
+      '<text x="279" y="114" text-anchor="middle" font-size="10" fill="#5a6a8a">維持市場競爭</text>' +
+      '<circle class="vh-dot" cx="279" cy="164" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="279" y="168" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
