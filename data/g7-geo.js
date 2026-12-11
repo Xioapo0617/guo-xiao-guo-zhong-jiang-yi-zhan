@@ -411,3 +411,407 @@ window.UNIT_DATA7.geo = [
     ]
   }
 ];
+
+window.VISUALS = window.VISUALS || {};
+
+window.VISUALS['g7-geo:0'] = {
+  title: '點點看：地圖四要素與大小比例尺比較',
+  def: 'scale',
+  spots: {
+    elem: ['地圖四要素：圖名、圖例、方向標、比例尺', '沒有標示方向標時，預設「上北、下南、左西、右東」。圖例則用來說明地圖上的符號（如學校、鐵路、醫院）。'],
+    scale: ['比例尺三種表示法：1 : 50,000', '比例尺 ＝ 圖上距離 ÷ 實際距離。可寫成文字（五萬分之一）、數字（1:50000）或圖示線段；1:50000 代表圖上 1 公分等於實際 500 公尺。'],
+    cmp: ['大比例尺 vs 小比例尺（分母越小越大）', '分母小（如 1:5,000）為「大比例尺」，涵蓋範圍小但內容詳細（如學校平面圖）；分母大（如 1:10,000,000）為「小比例尺」，範圍大但內容簡略（如世界地圖）。']
+  },
+  svg: '<svg viewBox="0 0 340 190" role="img" aria-label="地圖要素與比例尺圖解">' +
+    '<g class="vh" data-spot="elem">' +
+      '<rect x="12" y="14" width="142" height="106" rx="10" fill="#eef4fd" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="83" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">地圖四要素</text>' +
+      '<polygon points="83,44 76,62 90,62" fill="#d6455b"/>' +
+      '<text x="83" y="74" text-anchor="middle" font-size="10.5" font-weight="800" fill="#a32418">N (預設上北)</text>' +
+      '<text x="83" y="92" text-anchor="middle" font-size="10.5" fill="#22304d">圖名・圖例・比例尺</text>' +
+      '<text x="83" y="109" text-anchor="middle" font-size="10" fill="#5a6a8a">上北下南・左西右東</text>' +
+      '<circle class="vh-dot" cx="144" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="144" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="scale">' +
+      '<rect x="164" y="14" width="164" height="106" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="246" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">比例尺表示法</text>' +
+      '<text x="246" y="56" text-anchor="middle" font-size="12" font-weight="700" fill="#22304d">1 : 50,000（數字）</text>' +
+      '<line x1="196" y1="74" x2="296" y2="74" stroke="#22304d" stroke-width="2.5"/>' +
+      '<line x1="196" y1="68" x2="196" y2="80" stroke="#22304d" stroke-width="2"/>' +
+      '<line x1="246" y1="68" x2="246" y2="80" stroke="#22304d" stroke-width="2"/>' +
+      '<line x1="296" y1="68" x2="296" y2="80" stroke="#22304d" stroke-width="2"/>' +
+      '<text x="196" y="94" text-anchor="middle" font-size="10" fill="#5a6a8a">0</text>' +
+      '<text x="246" y="94" text-anchor="middle" font-size="10" fill="#5a6a8a">500m</text>' +
+      '<text x="296" y="94" text-anchor="middle" font-size="10" fill="#5a6a8a">1km</text>' +
+      '<text x="246" y="111" text-anchor="middle" font-size="10" font-weight="700" fill="#8a4d00">圖上 1cm ＝ 實地 500m</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="cmp">' +
+      '<rect x="12" y="130" width="316" height="48" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="170" y="150" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0d5c42">大比例尺 (1:5,000) → 範圍小、內容極詳細</text>' +
+      '<text x="170" y="168" text-anchor="middle" font-size="11" fill="#22304d">小比例尺 (1:10,000,000) → 範圍大、內容簡略</text>' +
+      '<circle class="vh-dot" cx="318" cy="138" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="142" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-geo:1'] = {
+  title: '點點看：經緯度網格、時區與台灣位置',
+  def: 'tw',
+  spots: {
+    lat: ['緯線（橫線）：赤道 0° 分南北半球', '赤道以北為北緯(N)、以南為南緯(S)，最大 90°。緯度決定「氣候帶」（低中高緯）。北回歸線(23.5°N)經過台灣嘉義與花蓮。'],
+    lon: ['經線（直線）與時區：每 15° 差 1 小時', '通過英國格林威治為本初經線(0°)，向東為東經(E)、向西為西經(W)，各至 180°。地球每 24 小時自轉 360°，每經度 15° 差 1 小時，遵循「東加西減」原則。'],
+    tw: ['台灣經緯度與相對位置（東亞島弧中心）', '台灣位於約 120°E–122°E、22°N–25°N，時區為東八區（+8，與北京、香港相同，比日本 +9 慢 1 小時）。東臨太平洋、西隔台灣海峽與中國相望。']
+  },
+  svg: '<svg viewBox="0 0 340 195" role="img" aria-label="經緯度與時區圖解">' +
+    '<circle cx="92" cy="96" r="72" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2.5"/>' +
+    '<g class="vh" data-spot="lat">' +
+      '<line x1="20" y1="96" x2="164" y2="96" stroke="#d6455b" stroke-width="2.5"/>' +
+      '<line x1="28" y1="68" x2="156" y2="68" stroke="#e08a00" stroke-width="2" stroke-dasharray="4 3"/>' +
+      '<text x="92" y="110" text-anchor="middle" font-size="10.5" font-weight="800" fill="#a32418">赤道 0°</text>' +
+      '<text x="92" y="62" text-anchor="middle" font-size="10" font-weight="700" fill="#8a4d00">北回歸線 23.5°N</text>' +
+      '<circle class="vh-dot" cx="24" cy="40" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="24" y="44" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="lon">' +
+      '<path d="M92 24 Q122 96 92 168" fill="none" stroke="#159a6c" stroke-width="2"/>' +
+      '<line x1="92" y1="24" x2="92" y2="168" stroke="#20509e" stroke-width="2" stroke-dasharray="3 3"/>' +
+      '<rect x="176" y="16" width="152" height="74" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="252" y="36" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">時區計算（東加西減）</text>' +
+      '<text x="252" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">360° ÷ 24hr ＝ 15°/小時</text>' +
+      '<text x="252" y="76" text-anchor="middle" font-size="10.5" fill="#5a6a8a">往東跨時區＋時間｜往西－</text>' +
+      '<circle class="vh-dot" cx="318" cy="24" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="28" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="tw">' +
+      '<circle cx="130" cy="68" r="6" fill="#d6455b"/>' +
+      '<rect x="176" y="100" width="152" height="80" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="252" y="120" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">台灣座標與時區</text>' +
+      '<text x="252" y="140" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">120°E–122°E，22°N–25°N</text>' +
+      '<text x="252" y="158" text-anchor="middle" font-size="11" font-weight="700" fill="#0d5c42">東八區 (UTC+8)</text>' +
+      '<text x="252" y="173" text-anchor="middle" font-size="10" fill="#5a6a8a">西台海・東太平洋・南巴士</text>' +
+      '<circle class="vh-dot" cx="318" cy="108" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="112" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-geo:2'] = {
+  title: '點點看：台灣五大地形剖面與板塊擠壓',
+  def: 'mtn',
+  spots: {
+    plain: ['西部平原、盆地與台地（人口與農業精華）', '嘉南平原是全台最大平原；台北、台中盆地四周高、中間低；桃園、林口、大肚台地為頂部平坦的礫石高地。'],
+    mtn: ['五大山脈與脊梁（西緩東陡、南北縱走）', '由西到東：阿里山山脈、雪山山脈、玉山山脈（最高峰玉山 3952m）、中央山脈（台灣屋脊）、海岸山脈。中央與海岸山脈之間夾「花東縱谷平原」。'],
+    plate: ['板塊擠壓造山：歐亞板塊 × 菲律賓海板塊', '菲律賓海板塊由東南向西北擠壓歐亞大陸板塊，使台灣地勢高聳陡峭、地震頻繁，且山脈多呈北北東–南南西走向。']
+  },
+  svg: '<svg viewBox="0 0 340 190" role="img" aria-label="台灣地形剖面圖解">' +
+    '<rect x="12" y="14" width="316" height="114" rx="10" fill="#eef4fd" stroke="#2d7ff9" stroke-width="1.5"/>' +
+    '<text x="170" y="32" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">台灣東西向地形剖面示意圖（西緩東陡）</text>' +
+    '<g class="vh" data-spot="plain">' +
+      '<polygon points="22,118 22,110 64,110 86,98 118,98 134,118" fill="#a7f3d0" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="68" y="138" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0d5c42">西：平原・台地・盆地</text>' +
+      '<circle class="vh-dot" cx="50" cy="82" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="50" y="86" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="mtn">' +
+      '<polygon points="124,118 164,62 198,84 234,44 268,108 286,76 306,118" fill="#fde68a" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="234" y="38" text-anchor="middle" font-size="10" font-weight="800" fill="#8a4d00">玉山/中央山脈</text>' +
+      '<text x="272" y="138" text-anchor="middle" font-size="10.5" font-weight="800" fill="#8a4d00">花東縱谷・海岸山脈</text>' +
+      '<circle class="vh-dot" cx="234" cy="82" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="234" y="86" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="plate">' +
+      '<rect x="12" y="146" width="316" height="34" rx="8" fill="#ffe4e6" stroke="#d6455b" stroke-width="1.8"/>' +
+      '<text x="170" y="167" text-anchor="middle" font-size="11.5" font-weight="800" fill="#a32418">歐亞板塊 ← 擠壓 ← 菲律賓海板塊（多地震・溫泉）</text>' +
+      '<circle class="vh-dot" cx="318" cy="163" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="167" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-geo:3'] = {
+  title: '點點看：台灣四大海岸與三大類型離島',
+  def: 'coast',
+  spots: {
+    coast: ['四大海岸地形各具特色', '北部「岬灣岩岸」（野柳女王頭、基隆天然良港）；西部「沙岸」（沙洲、潟湖、濕地、鹽田、養蚵）；南部「珊瑚礁岸」（墾丁裙礁）；東部「斷層海岸」（清水斷崖直落太平洋）。'],
+    volc: ['火山島 vs 珊瑚礁島', '火山島：澎湖群島（玄武岩柱狀節理）、綠島、蘭嶼、龜山島，由海底火山噴發形成。珊瑚礁島：小琉球，由珊瑚礁隆起形成。'],
+    cont: ['大陸島：金門與馬祖', '原為中國大陸東南丘陵的一部分，因海平面上升而與大陸分離，地質以「花崗岩」為主，與台灣本島的板塊成因不同。']
+  },
+  svg: '<svg viewBox="0 0 340 195" role="img" aria-label="台灣四大海岸與離島圖解">' +
+    '<g class="vh" data-spot="coast">' +
+      '<rect x="12" y="14" width="176" height="166" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="100" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">四大海岸分布</text>' +
+      '<ellipse cx="100" cy="104" rx="28" ry="52" transform="rotate(14 100 104)" fill="#a7f3d0" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="100" y="50" text-anchor="middle" font-size="10" font-weight="800" fill="#20509e">北：岬灣岩岸(良港)</text>' +
+      '<text x="44" y="106" text-anchor="middle" font-size="10" font-weight="800" fill="#8a4d00">西：沙岸</text>' +
+      '<text x="44" y="119" text-anchor="middle" font-size="9.5" fill="#5a6a8a">(潟湖沙洲)</text>' +
+      '<text x="152" y="106" text-anchor="middle" font-size="10" font-weight="800" fill="#a32418">東：斷層</text>' +
+      '<text x="152" y="119" text-anchor="middle" font-size="9.5" fill="#5a6a8a">(清水斷崖)</text>' +
+      '<text x="100" y="170" text-anchor="middle" font-size="10" font-weight="800" fill="#0d5c42">南：珊瑚礁岸(墾丁)</text>' +
+      '<circle class="vh-dot" cx="178" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="178" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="volc">' +
+      '<rect x="196" y="14" width="132" height="80" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="262" y="34" text-anchor="middle" font-size="11.5" font-weight="800" fill="#8a4d00">火山島 &amp; 珊瑚礁島</text>' +
+      '<text x="262" y="55" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">火山島：澎湖(玄武岩)</text>' +
+      '<text x="262" y="71" text-anchor="middle" font-size="10.5" fill="#5a6a8a">綠島・蘭嶼・龜山島</text>' +
+      '<text x="262" y="87" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0d5c42">珊瑚礁島：小琉球</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="cont">' +
+      '<rect x="196" y="102" width="132" height="78" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="262" y="122" text-anchor="middle" font-size="11.5" font-weight="800" fill="#a32418">大陸島：金門・馬祖</text>' +
+      '<text x="262" y="144" text-anchor="middle" font-size="10.5" fill="#22304d">海平面上升與大陸分離</text>' +
+      '<text x="262" y="164" text-anchor="middle" font-size="10.5" font-weight="700" fill="#a32418">花崗岩地質・戰地風光</text>' +
+      '<circle class="vh-dot" cx="318" cy="110" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="114" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-geo:4'] = {
+  title: '點點看：台灣冬夏兩大季風與降雨類型',
+  def: 'winter',
+  spots: {
+    winter: ['冬季：東北季風（北濕南乾）', '受蒙古高氣壓影響吹東北季風。迎風面的基隆、宜蘭冬雨綿綿（地形雨）；受中央山脈阻擋，背風面的中南部冬季乾旱少雨。'],
+    summer: ['夏季：西南季風（夏雨為主、午後雷陣雨）', '受太平洋高壓與亞洲低壓影響吹西南季風，中南部迎風面降雨大增。高溫使對流旺盛，常有午後雷陣雨（對流雨）。'],
+    dis: ['梅雨滯留鋒與夏秋颱風', '5–6 月冷暖氣團勢均力敵形成「梅雨」（滯留鋒，連日陰雨）；7–9 月「颱風」帶來豐沛雨水（重要水資源），但也易引發土石流與淹水。']
+  },
+  svg: '<svg viewBox="0 0 340 190" role="img" aria-label="台灣季風與降雨圖解">' +
+    '<g class="vh" data-spot="winter">' +
+      '<rect x="12" y="14" width="152" height="106" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">冬季：東北季風</text>' +
+      '<line x1="138" y1="42" x2="104" y2="66" stroke="#2d7ff9" stroke-width="3"/>' +
+      '<polygon points="102,60 100,69 109,68" fill="#2d7ff9"/>' +
+      '<polygon points="56,96 88,58 120,96" fill="#93c5fd" stroke="#20509e" stroke-width="1.5"/>' +
+      '<text x="126" y="84" font-size="10" font-weight="700" fill="#20509e">迎風雨</text>' +
+      '<text x="44" y="84" font-size="10" font-weight="700" fill="#d6455b">背風乾</text>' +
+      '<text x="88" y="112" text-anchor="middle" font-size="10.5" font-weight="700" fill="#20509e">基隆宜蘭多雨・南部乾季</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="summer">' +
+      '<rect x="174" y="14" width="154" height="106" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="251" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">夏季：西南季風</text>' +
+      '<line x1="196" y1="88" x2="230" y2="64" stroke="#159a6c" stroke-width="3"/>' +
+      '<polygon points="225,61 234,61 231,69" fill="#159a6c"/>' +
+      '<polygon points="222,96 254,58 286,96" fill="#6ee7b7" stroke="#0d5c42" stroke-width="1.5"/>' +
+      '<text x="251" y="112" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0d5c42">全台夏雨多・午後雷陣雨</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="dis">' +
+      '<rect x="12" y="130" width="316" height="48" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="170" y="150" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">5-6月梅雨（滯留鋒）｜ 7-9月颱風（氣旋）</text>' +
+      '<text x="170" y="168" text-anchor="middle" font-size="11" fill="#5a6a8a">梅雨與颱風雖易致災，卻是台灣水庫最重要的補水來源</text>' +
+      '<circle class="vh-dot" cx="318" cy="138" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="142" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-geo:5'] = {
+  title: '點點看：台灣河川水文特徵與水資源困境',
+  def: 'river',
+  spots: {
+    river: ['台灣河川兩大特徵：坡陡流急、豐枯懸殊', '因中央山脈偏東且東西窄，河川大多「長度短、坡度陡、流速急」（不利航運，利水力發電）。南部河川受乾濕季影響，「荒溪型」河川夏季洪水、冬季見底。'],
+    res: ['興建水庫蓄水與重要河川', '全台最長河川為「濁水溪」，流域面積最大為「高屏溪」。為解決豐枯懸殊，興建水庫蓄水，如北部翡翠、石門水庫，南部曾文水庫。'],
+    sub: ['超抽地下水導致地層下陷', '西南沿海養殖漁業（如雲林、彰化、屏東）因地面水不足超抽地下水，造成地層下陷、土壤鹽化與海水倒灌。']
+  },
+  svg: '<svg viewBox="0 0 340 190" role="img" aria-label="台灣水文與水資源圖解">' +
+    '<g class="vh" data-spot="river">' +
+      '<rect x="12" y="14" width="166" height="106" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="95" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">河川剖面：坡陡流急</text>' +
+      '<polygon points="26,106 26,48 164,106" fill="#fde68a" stroke="#e08a00" stroke-width="1.5"/>' +
+      '<path d="M32 50 Q80 78 164 104" fill="none" stroke="#2d7ff9" stroke-width="3.5"/>' +
+      '<text x="114" y="64" font-size="10.5" font-weight="700" fill="#20509e">短而急(利發電)</text>' +
+      '<text x="114" y="80" font-size="10" fill="#a32418">南部冬季成荒溪</text>' +
+      '<circle class="vh-dot" cx="168" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="168" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="res">' +
+      '<rect x="186" y="14" width="142" height="106" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="257" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">重要河川與水庫</text>' +
+      '<text x="257" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">最長河川：濁水溪</text>' +
+      '<text x="257" y="75" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">流域最大：高屏溪</text>' +
+      '<text x="257" y="94" text-anchor="middle" font-size="10.5" fill="#0d5c42">北：翡翠・石門水庫</text>' +
+      '<text x="257" y="110" text-anchor="middle" font-size="10.5" fill="#0d5c42">南：曾文水庫</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="sub">' +
+      '<rect x="12" y="130" width="316" height="48" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="170" y="150" text-anchor="middle" font-size="12" font-weight="800" fill="#a32418">隱憂：西南沿海超抽地下水 → 地層下陷</text>' +
+      '<text x="170" y="168" text-anchor="middle" font-size="11" fill="#5a6a8a">應推動節約用水、循環水與合理水價以永續利用</text>' +
+      '<circle class="vh-dot" cx="318" cy="138" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="142" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-geo:6'] = {
+  title: '點點看：人口金字塔演變與人口成長要素',
+  def: 'pyr',
+  spots: {
+    pyr: ['人口金字塔三階段：高齡少子化', '左為男、右為女，縱軸分幼年(0-14)、壯年(15-64)、老年(65+)。台灣已從早期的「金字塔型」（高出生）轉為「彈頭型」，現正邁向底座窄、頂端寬的「高齡少子化」結構。'],
+    grow: ['人口成長 ＝ 自然增加 ＋ 社會增加', '自然增加 ＝ 出生率 － 死亡率；社會增加 ＝ 移入人口 － 移出人口。台灣近年死亡率高於出生率，呈現「生不如死」的自然負成長。'],
+    dist: ['人口分布：西密東疏、平地多山地少', '西部平原工商業發達、交通便利，集中全台超過 90% 人口；東部與山區人口密度低，呈現明顯區域差異。']
+  },
+  svg: '<svg viewBox="0 0 340 190" role="img" aria-label="人口金字塔與人口結構圖解">' +
+    '<g class="vh" data-spot="pyr">' +
+      '<rect x="12" y="14" width="154" height="164" rx="10" fill="#ede9fe" stroke="#7c5cd6" stroke-width="2"/>' +
+      '<text x="89" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#4b2f8a">台灣人口結構轉變</text>' +
+      '<polygon points="48,144 62,144 55,66" fill="#c4b5fd" stroke="#7c5cd6" stroke-width="1.5"/>' +
+      '<text x="55" y="160" text-anchor="middle" font-size="10" font-weight="700" fill="#5a6a8a">早期(金字塔)</text>' +
+      '<polygon points="108,144 134,144 140,104 130,66 112,66 102,104" fill="#a78bfa" stroke="#4b2f8a" stroke-width="1.5"/>' +
+      '<text x="121" y="160" text-anchor="middle" font-size="10" font-weight="800" fill="#4b2f8a">現今(少子高齡)</text>' +
+      '<text x="121" y="58" text-anchor="middle" font-size="9.5" fill="#a32418">65歲+↑</text>' +
+      '<circle class="vh-dot" cx="156" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="156" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="grow">' +
+      '<rect x="174" y="14" width="154" height="80" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="251" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">人口成長兩大指標</text>' +
+      '<text x="251" y="55" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">自然增加 ＝ 出生 － 死亡</text>' +
+      '<text x="251" y="75" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">社會增加 ＝ 移入 － 移出</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="dist">' +
+      '<rect x="174" y="102" width="154" height="76" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="251" y="122" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">人口分布與遷移</text>' +
+      '<text x="251" y="142" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">西密東疏・都市集中</text>' +
+      '<text x="251" y="162" text-anchor="middle" font-size="10.5" fill="#5a6a8a">青壯年往六都求學就業</text>' +
+      '<circle class="vh-dot" cx="318" cy="110" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="114" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-geo:7'] = {
+  title: '點點看：集村與散村、推拉理論與都市化',
+  def: 'vill',
+  spots: {
+    vill: ['鄉村聚落兩型態：集村 vs 散村', '「集村」（房屋集中）：多見於嘉南平原水田區或早年防禦需求；「散村」（房屋分散）：多見於北部丘陵茶園或水源充足處（如桃園、宜蘭）。'],
+    push: ['人口遷移的「推力」與「拉力」', '鄉村推力：就業機會少、醫療教育資源不足；都市拉力：工作機會多、交通便利、文化醫療資源豐富，促使人口向都市集中（都市化）。'],
+    metro: ['都市問題與都會區發展', '都市擴張形成「都會區」（如雙北桃），但也帶來房價高漲、交通壅塞、熱島效應與垃圾污染等問題。']
+  },
+  svg: '<svg viewBox="0 0 340 190" role="img" aria-label="聚落類型與都市化圖解">' +
+    '<g class="vh" data-spot="vill">' +
+      '<rect x="12" y="14" width="152" height="106" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">集村 vs 散村</text>' +
+      '<rect x="22" y="44" width="60" height="44" rx="6" fill="#fff"/>' +
+      '<rect x="34" y="54" width="10" height="10" fill="#159a6c"/><rect x="46" y="54" width="10" height="10" fill="#159a6c"/><rect x="40" y="66" width="10" height="10" fill="#159a6c"/>' +
+      '<text x="52" y="106" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0d5c42">集村(南部平原)</text>' +
+      '<rect x="92" y="44" width="62" height="44" rx="6" fill="#fff"/>' +
+      '<rect x="100" y="50" width="9" height="9" fill="#e08a00"/><rect x="134" y="54" width="9" height="9" fill="#e08a00"/><rect x="114" y="72" width="9" height="9" fill="#e08a00"/>' +
+      '<text x="123" y="106" text-anchor="middle" font-size="10.5" font-weight="700" fill="#8a4d00">散村(北部丘陵)</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="push">' +
+      '<rect x="174" y="14" width="154" height="106" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="251" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">都市化推拉理論</text>' +
+      '<rect x="186" y="44" width="130" height="28" rx="5" fill="#ffe4e6"/><text x="251" y="62" text-anchor="middle" font-size="10.5" font-weight="700" fill="#a32418">推力：鄉村就業少、就學難</text>' +
+      '<text x="251" y="84" text-anchor="middle" font-size="12" font-weight="800" fill="#2d7ff9">↓ 人口移往都市</text>' +
+      '<rect x="186" y="90" width="130" height="24" rx="5" fill="#bfdbfe"/><text x="251" y="106" text-anchor="middle" font-size="10.5" font-weight="800" fill="#20509e">拉力：工作多、醫療交通便</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="metro">' +
+      '<rect x="12" y="130" width="316" height="48" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="170" y="150" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">台灣都市化程度超過 80%（六都都會區）</text>' +
+      '<text x="170" y="168" text-anchor="middle" font-size="11" fill="#5a6a8a">都市問題：房價高、塞車、熱島效應、城鄉差距擴大</text>' +
+      '<circle class="vh-dot" cx="318" cy="138" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="142" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-geo:8'] = {
+  title: '點點看：台灣三級產業結構與轉型趨勢',
+  def: 'ind3',
+  spots: {
+    ind1: ['第一級產業：農、林、漁、牧業', '直接向大自然取得資源。台灣農業面對進口競爭，朝向「精緻農業、休閒農業、有機無毒」與產銷履歷轉型。'],
+    ind2: ['第二級產業：製造業、營造業、水電燃氣', '將原料加工成產品。台灣從 1960 年代勞力密集（紡織、製鞋）→ 1970 年代重工業 → 1980 年代至今「高科技半導體與資通訊」（新竹、中部、南部科學園區）。'],
+    ind3: ['第三級產業：服務業（目前就業與產值最高）', '包含批發零售、餐飲、運輸、金融、資訊、醫療與觀光。隨所得提升與科技進步，第三級產業已占台灣就業人口超過 60%。']
+  },
+  svg: '<svg viewBox="0 0 340 190" role="img" aria-label="台灣三級產業轉型圖解">' +
+    '<g class="vh" data-spot="ind1">' +
+      '<rect x="12" y="18" width="96" height="114" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="60" y="40" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">第一級產業</text>' +
+      '<text x="60" y="60" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">農林漁牧</text>' +
+      '<text x="60" y="84" text-anchor="middle" font-size="10.5" fill="#5a6a8a">小農精耕</text>' +
+      '<text x="60" y="102" text-anchor="middle" font-size="10.5" fill="#5a6a8a">精緻休閒農業</text>' +
+      '<text x="60" y="120" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0d5c42">比例漸降(&lt;5%)</text>' +
+      '<circle class="vh-dot" cx="98" cy="26" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="98" y="30" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<text x="113" y="78" font-size="14" font-weight="800" fill="#5a6a8a">→</text>' +
+    '<g class="vh" data-spot="ind2">' +
+      '<rect x="124" y="18" width="96" height="114" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="172" y="40" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">第二級產業</text>' +
+      '<text x="172" y="60" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">加工製造業</text>' +
+      '<text x="172" y="84" text-anchor="middle" font-size="10.5" fill="#5a6a8a">勞力→重工→</text>' +
+      '<text x="172" y="102" text-anchor="middle" font-size="10.5" font-weight="700" fill="#20509e">半導體科學園區</text>' +
+      '<text x="172" y="120" text-anchor="middle" font-size="10.5" font-weight="700" fill="#20509e">約占 35%</text>' +
+      '<circle class="vh-dot" cx="210" cy="26" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="210" y="30" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<text x="225" y="78" font-size="14" font-weight="800" fill="#5a6a8a">→</text>' +
+    '<g class="vh" data-spot="ind3">' +
+      '<rect x="236" y="18" width="92" height="114" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="282" y="40" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">第三級產業</text>' +
+      '<text x="282" y="60" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">商業服務業</text>' +
+      '<text x="282" y="84" text-anchor="middle" font-size="10.5" fill="#5a6a8a">零售金融觀光</text>' +
+      '<text x="282" y="102" text-anchor="middle" font-size="10.5" fill="#5a6a8a">電商數位服務</text>' +
+      '<text x="282" y="120" text-anchor="middle" font-size="10.5" font-weight="800" fill="#a32418">占比最高(&gt;60%)</text>' +
+      '<circle class="vh-dot" cx="318" cy="26" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="30" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+    '<rect x="12" y="142" width="316" height="36" rx="8" fill="#ede9fe" stroke="#7c5cd6" stroke-width="1.5"/>' +
+    '<text x="170" y="164" text-anchor="middle" font-size="11.5" font-weight="700" fill="#4b2f8a">台灣產業重心：一級(精緻) → 二級(高科技) → 三級(服務主導)</text>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-geo:9'] = {
+  title: '點點看：台灣交通路網與四大區域特色',
+  def: 'trans',
+  spots: {
+    trans: ['台灣交通網：西部一日生活圈與東西連結', '西部有台鐵、高鐵、國道一號與三號串聯，形成「一日生活圈」；東部受山脈阻隔，靠北迴線、南迴線、國道五號（雪山隧道）與蘇花改聯繫。'],
+    west: ['北、中、南三大區域特色', '北部：政治、金融、資通訊與基隆桃園國際門戶；中部：精密機械、花卉蔬果農業基地與台中港；南部：鋼鐵石化重工業、南科高科技與稻米養殖農業。'],
+    east: ['東部（後山）與離島區域特色', '東部（宜花東）：地形景觀壯麗，發展觀光、有機農業與原住民族文化；離島（澎金馬）：戰地古蹟、玄武岩地質與海洋觀光，海空運輸為主。']
+  },
+  svg: '<svg viewBox="0 0 340 195" role="img" aria-label="台灣交通與區域特色圖解">' +
+    '<g class="vh" data-spot="trans">' +
+      '<rect x="12" y="14" width="316" height="58" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="170" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">交通路網：西部高鐵一日生活圈</text>' +
+      '<text x="170" y="55" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">西部：高鐵・國1/國3 ｜ 東部：雪山隧道(國5)・蘇花改・鐵路環島</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="west">' +
+      '<rect x="12" y="82" width="164" height="98" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="94" y="102" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">北・中・南區域特色</text>' +
+      '<text x="94" y="122" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">北：政經・竹科・國際門戶</text>' +
+      '<text x="94" y="142" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">中：精密機械・精緻農業</text>' +
+      '<text x="94" y="162" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">南：重工・南科・米倉養殖</text>' +
+      '<circle class="vh-dot" cx="166" cy="90" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="166" y="94" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="east">' +
+      '<rect x="184" y="82" width="144" height="98" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="256" y="102" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">東部與離島特色</text>' +
+      '<text x="256" y="124" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">東部：峽谷縱谷觀光</text>' +
+      '<text x="256" y="142" text-anchor="middle" font-size="10.5" fill="#5a6a8a">有機農業・原民文化</text>' +
+      '<text x="256" y="162" text-anchor="middle" font-size="11" font-weight="700" fill="#0d5c42">離島：海空交通・地質戰地</text>' +
+      '<circle class="vh-dot" cx="318" cy="90" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="94" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
