@@ -411,3 +411,388 @@ window.UNIT_DATA7.chi = [
     ]
   }
 ];
+
+window.VISUALS = window.VISUALS || {};
+
+window.VISUALS['g7-chi:0'] = {
+  title: '點點看：六書造字四法與字形辨析',
+  def: 'phono',
+  spots: {
+    pic: ['象形與指事：獨體造字（文）', '「象形」描摹實物輪廓（日、月、山、水）；「指事」在象形上加抽象符號或純符號表示意義（上、下、本、末、刃）。'],
+    comb: ['會意：合體表義（人＋木＝休）', '把兩個以上有意義的字合起來產生新意思，如「休」（人靠樹旁）、「信」（人言）、「明」（日月）、「武」（止戈）。'],
+    phono: ['形聲：形符表義 ＋ 聲符表音（占漢字 80% 以上）', '由表示意義類別的「形符（部首）」與表示讀音的「聲符」組成，如「晴、清、請、情」形符不同、聲符皆為青。']
+  },
+  svg: '<svg viewBox="0 0 340 190" role="img" aria-label="六書造字法圖解">' +
+    '<g class="vh" data-spot="pic">' +
+      '<rect x="12" y="14" width="100" height="114" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="62" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">象形・指事</text>' +
+      '<text x="62" y="64" text-anchor="middle" font-size="22" font-weight="800" fill="#22304d">日  刃</text>' +
+      '<text x="62" y="92" text-anchor="middle" font-size="10.5" fill="#5a6a8a">畫實物 / 加符號</text>' +
+      '<text x="62" y="112" text-anchor="middle" font-size="10.5" font-weight="700" fill="#8a4d00">獨體為「文」</text>' +
+      '<circle class="vh-dot" cx="102" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="102" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="comb">' +
+      '<rect x="120" y="14" width="100" height="114" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="170" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">會意字</text>' +
+      '<text x="170" y="64" text-anchor="middle" font-size="20" font-weight="800" fill="#22304d">休＝人＋木</text>' +
+      '<text x="170" y="92" text-anchor="middle" font-size="10.5" fill="#5a6a8a">合義成新意</text>' +
+      '<text x="170" y="112" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0d5c42">明・信・武・森</text>' +
+      '<circle class="vh-dot" cx="210" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="210" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="phono">' +
+      '<rect x="228" y="14" width="100" height="114" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="278" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">形聲字</text>' +
+      '<text x="278" y="64" text-anchor="middle" font-size="20" font-weight="800" fill="#22304d">氵＋青＝清</text>' +
+      '<text x="278" y="92" text-anchor="middle" font-size="10.5" fill="#5a6a8a">形符義＋聲符音</text>' +
+      '<text x="278" y="112" text-anchor="middle" font-size="10.5" font-weight="700" fill="#20509e">占漢字 80%↑</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+    '<rect x="12" y="140" width="316" height="36" rx="8" fill="#ede9fe" stroke="#7c5cd6" stroke-width="1.5"/>' +
+    '<text x="170" y="162" text-anchor="middle" font-size="11.5" font-weight="700" fill="#4b2f8a">造字四法（象形、指事、會意、形聲）＋ 用字二法（轉注、假借）</text>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-chi:1'] = {
+  title: '點點看：實詞與虛詞分類、五大短語結構',
+  def: 'phrase',
+  spots: {
+    real: ['實詞：有實際意義（名、動、形、副、代、數量）', '名詞（人地物）、動詞（動作/心理）、形容詞（修飾名詞，如「美麗的花」）、副詞（修飾動詞或形容詞，如「非常快樂」、「悄悄地走」）。'],
+    func: ['虛詞：無實義，負責連接或表達語氣', '介詞（在、從、把、被）、連詞（因為、而且、雖然）、助詞（的、了、嗎、呢）、嘆詞（哎呀、唉）。'],
+    phrase: ['五大短語結構：並列、偏正、動賓、主謂、補充', '並列（花草樹木，詞性相同）；偏正（雪白的雲，前修飾後）；動賓（吃蘋果，動作＋對象）；主謂（心情愉快，誰＋怎麼樣）；補充（跑得很快，動＋補）。']
+  },
+  svg: '<svg viewBox="0 0 340 190" role="img" aria-label="詞性與短語結構圖解">' +
+    '<g class="vh" data-spot="real">' +
+      '<rect x="12" y="14" width="152" height="82" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">實詞（有實際意義）</text>' +
+      '<text x="88" y="55" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">名・動・代・數量</text>' +
+      '<text x="88" y="75" text-anchor="middle" font-size="10.5" fill="#5a6a8a">形(修飾名) vs 副(修飾動/形)</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="func">' +
+      '<rect x="174" y="14" width="154" height="82" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="251" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">虛詞（語法功能）</text>' +
+      '<text x="251" y="55" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">介詞（在/把）連詞（而且）</text>' +
+      '<text x="251" y="75" text-anchor="middle" font-size="10.5" fill="#5a6a8a">助詞（的/了/嗎）嘆詞（唉）</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="phrase">' +
+      '<rect x="12" y="106" width="316" height="72" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="170" y="126" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">五大短語結構拆解</text>' +
+      '<text x="170" y="146" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">並列(花草樹木) ｜ 偏正(溫暖陽光) ｜ 動賓(閱讀書籍)</text>' +
+      '<text x="170" y="166" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">主謂(心情愉快) ｜ 補充(走得飛快)</text>' +
+      '<circle class="vh-dot" cx="318" cy="114" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="118" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-chi:2'] = {
+  title: '點點看：四大基本句型與複句關聯詞',
+  def: 'sent',
+  spots: {
+    sent: ['四大句型：看「謂語（核心詞）」判斷', '敘事句（主語＋述語＋賓語，如「我讀書」）；表態句（主語＋表語[形容詞]，如「天氣晴朗」）；有無句（有/無/沒有）；判斷句（主語＋是/乃/為＋斷語，解釋是什麼）。'],
+    comp: ['常用複句關係：因果、轉折、遞進、假設', '因果（因為…所以…）；轉折（雖然…但是…，重點在後句）；遞進（不但…而且…）；條件（只要…就… / 只有…才…）。'],
+    mood: ['四大語氣句：直述、疑問、祈使、感嘆', '直述句用「。」；疑問句用「？」；祈使句表請求命令勸阻（請安靜！）；感嘆句抒發強烈情緒用「！」。']
+  },
+  svg: '<svg viewBox="0 0 340 190" role="img" aria-label="句型與複句圖解">' +
+    '<g class="vh" data-spot="sent">' +
+      '<rect x="12" y="14" width="316" height="66" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="170" y="33" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">四大基本句型（看核心動詞/形容詞）</text>' +
+      '<rect x="20" y="42" width="70" height="28" rx="5" fill="#fff"/><text x="55" y="60" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">敘事(動詞)</text>' +
+      '<rect x="96" y="42" width="70" height="28" rx="5" fill="#fff"/><text x="131" y="60" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">表態(形容)</text>' +
+      '<rect x="172" y="42" width="70" height="28" rx="5" fill="#fff"/><text x="207" y="60" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">有無(有/無)</text>' +
+      '<rect x="248" y="42" width="72" height="28" rx="5" fill="#bfdbfe"/><text x="284" y="60" text-anchor="middle" font-size="10.5" font-weight="800" fill="#20509e">判斷(是/乃)</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="comp">' +
+      '<rect x="12" y="90" width="176" height="88" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="100" y="110" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">複句關聯詞</text>' +
+      '<text x="100" y="130" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">因果：因為…所以…</text>' +
+      '<text x="100" y="148" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">轉折：雖然…但是…</text>' +
+      '<text x="100" y="166" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">遞進：不但…而且…</text>' +
+      '<circle class="vh-dot" cx="178" cy="98" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="178" y="102" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="mood">' +
+      '<rect x="196" y="90" width="132" height="88" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="262" y="110" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">四大語氣</text>' +
+      '<text x="262" y="130" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">直述(。)・疑問(?)</text>' +
+      '<text x="262" y="148" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">祈使(請求/命令)</text>' +
+      '<text x="262" y="166" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">感嘆(強烈情感 !)</text>' +
+      '<circle class="vh-dot" cx="318" cy="98" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="102" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-chi:3'] = {
+  title: '點點看：國中必考六大修辭技巧辨析',
+  def: 'meta',
+  spots: {
+    meta: ['譬喻（打比方）：明喻、暗喻、略喻、借喻', '包含「喻體、喻詞、喻依」。明喻用「像、彷彿」；暗喻用「是、為、變成」；略喻省略喻詞；借喻只留喻依（如「歲寒三友」指松竹梅）。'],
+    trans: ['轉化（擬人/擬物）與誇飾', '轉化：把物當人寫叫擬人（風兒在唱歌），把人當物寫或抽象化具體叫擬物（把煩惱鎖進抽屜）。誇飾：超過客觀事實的誇張描寫（白髮三千丈）。'],
+    pair: ['排比、對偶與設問（提問/激問/疑問）', '排比：三句以上結構相似；對偶：兩句字數相等、詞性相同、平仄相對；設問中「自問自答」是提問，「答案在反面」是激問。']
+  },
+  svg: '<svg viewBox="0 0 340 190" role="img" aria-label="常用修辭技巧圖解">' +
+    '<g class="vh" data-spot="meta">' +
+      '<rect x="12" y="14" width="152" height="106" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#a32418">譬喻（喻體＋喻詞＋喻依）</text>' +
+      '<text x="88" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">明喻：彎月「像」小船</text>' +
+      '<text x="88" y="76" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">暗喻：時間「是」金錢</text>' +
+      '<text x="88" y="96" text-anchor="middle" font-size="11" fill="#5a6a8a">略喻(省喻詞)・借喻(只留喻依)</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="trans">' +
+      '<rect x="174" y="14" width="154" height="106" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="251" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">轉化 &amp; 誇飾</text>' +
+      '<text x="251" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">擬人：花朵對我微笑</text>' +
+      '<text x="251" y="76" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">擬物：把思念摺成紙鶴</text>' +
+      '<text x="251" y="96" text-anchor="middle" font-size="11" font-weight="700" fill="#0d5c42">誇飾：一日不見如隔三秋</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="pair">' +
+      '<rect x="12" y="130" width="316" height="48" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="170" y="150" text-anchor="middle" font-size="11.5" font-weight="800" fill="#20509e">排比(三句↑相似) ｜ 對偶(兩句工整) ｜ 映襯(對比)</text>' +
+      '<text x="170" y="168" text-anchor="middle" font-size="11" fill="#5a6a8a">設問：疑問(真問) ・ 提問(自問自答) ・ 激問(反詰)</text>' +
+      '<circle class="vh-dot" cx="318" cy="138" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="142" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-chi:4'] = {
+  title: '點點看：成語典故來源與常見誤用陷阱',
+  def: 'trap',
+  spots: {
+    src: ['成語三大來源：歷史、寓言、詩文', '歷史故事（破釜沉舟、四面楚歌）；寓言神話（刻舟求劍、愚公移山、塞翁失馬）；詩文名句（水落石出、柳暗花明）。'],
+    trap: ['成語三大誤用陷阱：望文生義、褒貶顛倒、對象錯置', '如「炙手可熱」指權勢很大非東西熱；「始作俑者」是貶義（壞事開端）；「美輪美奐」只形容建築高大華麗，不能形容人或文章。'],
+    ctx: ['語境選用技巧：先抓情感色彩與詞性', '判斷句子需要正面（褒）、負面（貶）或中性詞語，並注意成語在句中當動詞、形容詞還是副詞使用。']
+  },
+  svg: '<svg viewBox="0 0 340 190" role="img" aria-label="成語典故與誤用圖解">' +
+    '<g class="vh" data-spot="src">' +
+      '<rect x="12" y="14" width="152" height="106" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">成語三大來源</text>' +
+      '<text x="88" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">歷史：破釜沉舟・臥薪嘗膽</text>' +
+      '<text x="88" y="76" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">寓言：塞翁失馬・守株待兔</text>' +
+      '<text x="88" y="96" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">詩文：水落石出・一鼓作氣</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="trap">' +
+      '<rect x="174" y="14" width="154" height="106" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="251" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#a32418">三大誤用陷阱</text>' +
+      '<text x="251" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">望文生義：萬人空巷(出門看)</text>' +
+      '<text x="251" y="76" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">褒貶誤用：始作俑者(貶義)</text>' +
+      '<text x="251" y="96" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">對象錯置：美輪美奐(建築)</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="ctx">' +
+      '<rect x="12" y="130" width="316" height="48" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="170" y="150" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">解題口訣：查典故本義 → 辨褒貶色彩 → 對適用對象</text>' +
+      '<text x="170" y="168" text-anchor="middle" font-size="11" fill="#5a6a8a">切忌只看字面猜意思（如「不刊之論」＝不可磨滅，非不登載）</text>' +
+      '<circle class="vh-dot" cx="318" cy="138" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="142" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-chi:5'] = {
+  title: '點點看：記敘文要素、敘事順序與人物描寫',
+  def: 'order',
+  spots: {
+    elem: ['記敘文六要素：時、地、人、起因、經過、結果', '寫人或記事的文章都要交代清楚這六個要素，其中「經過」要寫出衝突或轉折，文章才會有波瀾。'],
+    order: ['三種敘事順序：順敘、倒敘、插敘', '順敘（按時間先後，清楚自然）；倒敘（先把結局或最緊張的畫面放開頭，製造懸念）；插敘（在敘事中插入一段過去的回憶補充背景）。'],
+    char: ['人物刻畫四法：外貌、語言、動作、心理', '高明的寫作不只說「他很生氣」，而是用「他眉頭緊鎖、拍桌站起」（動作＋神態）讓讀者自己看見畫面。']
+  },
+  svg: '<svg viewBox="0 0 340 190" role="img" aria-label="記敘文與人物描寫圖解">' +
+    '<g class="vh" data-spot="order">' +
+      '<rect x="12" y="14" width="316" height="68" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="170" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">三種敘事順序</text>' +
+      '<rect x="20" y="42" width="94" height="30" rx="5" fill="#fff"/><text x="67" y="61" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">順敘：起→承→終</text>' +
+      '<rect x="123" y="42" width="94" height="30" rx="5" fill="#bfdbfe"/><text x="170" y="61" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">倒敘：先結局→回溯</text>' +
+      '<rect x="226" y="42" width="94" height="30" rx="5" fill="#fff"/><text x="273" y="61" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">插敘：中段補回憶</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="elem">' +
+      '<rect x="12" y="92" width="148" height="86" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="86" y="112" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">記敘六要素</text>' +
+      '<text x="86" y="134" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">人・時・地</text>' +
+      '<text x="86" y="154" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">起因・經過・結果</text>' +
+      '<text x="86" y="170" text-anchor="middle" font-size="10" fill="#5a6a8a">第一人稱(我) vs 第三人稱</text>' +
+      '<circle class="vh-dot" cx="150" cy="100" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="150" y="104" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="char">' +
+      '<rect x="168" y="92" width="160" height="86" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="248" y="112" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">人物描寫四面向</text>' +
+      '<text x="248" y="134" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">外貌・神態（白描/工筆）</text>' +
+      '<text x="248" y="154" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">語言・動作・心理活動</text>' +
+      '<text x="248" y="170" text-anchor="middle" font-size="10" fill="#5a6a8a">朱自清〈背影〉即動作細節</text>' +
+      '<circle class="vh-dot" cx="318" cy="100" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="104" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-chi:6'] = {
+  title: '點點看：抒情文手法——直接抒情 vs 借景抒情',
+  def: 'ind',
+  spots: {
+    dir: ['直接抒情：直抒胸臆，感染力強', '不透過景物拐彎，直接把喜怒哀樂說出來，常用感嘆句或呼告法，例如「啊！我多麼想念故鄉的夜晚」。'],
+    ind: ['間接抒情：借景抒情、借物抒情、敘事抒情', '把情感寄託在風景或物品上。如「枯藤老樹昏鴉」透過蕭瑟秋景傳達遊子悲愁；「背影」透過買橘子動作傳達父愛。'],
+    mood: ['情景交融與以樂景寫哀情', '情隨景生，心裡高興看花都在笑；有時故意寫春花燦爛卻襯托內心孤單（「以樂景寫哀情」），反差更強烈。']
+  },
+  svg: '<svg viewBox="0 0 340 190" role="img" aria-label="抒情文手法圖解">' +
+    '<g class="vh" data-spot="dir">' +
+      '<rect x="12" y="14" width="144" height="106" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="84" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#a32418">直接抒情</text>' +
+      '<text x="84" y="60" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">直白表達喜怒哀樂</text>' +
+      '<text x="84" y="82" text-anchor="middle" font-size="10.5" fill="#5a6a8a">「我好難過！」</text>' +
+      '<text x="84" y="102" text-anchor="middle" font-size="10.5" fill="#a32418">多用感嘆・呼告</text>' +
+      '<circle class="vh-dot" cx="146" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="146" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="ind">' +
+      '<rect x="164" y="14" width="164" height="106" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="246" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">間接抒情（含蓄餘韻）</text>' +
+      '<text x="246" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">借景抒情：秋風落葉→愁</text>' +
+      '<text x="246" y="76" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">借物抒情：梅蘭竹菊→志</text>' +
+      '<text x="246" y="96" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">敘事抒情：買橘背影→愛</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="mood">' +
+      '<rect x="12" y="130" width="316" height="48" rx="10" fill="#ede9fe" stroke="#7c5cd6" stroke-width="2"/>' +
+      '<text x="170" y="150" text-anchor="middle" font-size="12" font-weight="800" fill="#4b2f8a">高階技巧：情景交融・以樂景寫哀情</text>' +
+      '<text x="170" y="168" text-anchor="middle" font-size="11" fill="#5a6a8a">「感時花濺淚，恨別鳥驚心」：用美好春景反襯亡國悲痛</text>' +
+      '<circle class="vh-dot" cx="318" cy="138" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="142" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-chi:7'] = {
+  title: '點點看：說明文方法 vs 議論文三要素',
+  def: 'arg',
+  spots: {
+    exp: ['說明文：客觀傳遞知識，條理清晰', '常用說明方法：下定義、舉例子、分類別、作比較、列數字、打比方。結構常為「總說 → 分說 → 總結」。'],
+    arg: ['議論文三要素：論點、論據、論證', '「論點」是作者的核心主張（要證明什麼）；「論據」是用來支持論點的理由（事實論據、道理論據）；「論證」是連結兩者的邏輯推理方法。'],
+    diff: ['說明文 vs 議論文的最大差別', '說明文重在「客觀解釋是什麼／怎麼運作」（知性）；議論文重在「提出主張並說服讀者認同」（說服）。']
+  },
+  svg: '<svg viewBox="0 0 340 190" role="img" aria-label="說明文與議論文圖解">' +
+    '<g class="vh" data-spot="exp">' +
+      '<rect x="12" y="14" width="152" height="106" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">說明文（客觀介紹）</text>' +
+      '<text x="88" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">下定義・分類別</text>' +
+      '<text x="88" y="76" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">舉例子・列數字</text>' +
+      '<text x="88" y="96" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">作比較・打比方</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="arg">' +
+      '<rect x="174" y="14" width="154" height="106" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="251" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">議論文三要素</text>' +
+      '<rect x="188" y="42" width="126" height="20" rx="5" fill="#fff"/><text x="251" y="56" text-anchor="middle" font-size="11" font-weight="800" fill="#a32418">論點：主張是什麼</text>' +
+      '<rect x="188" y="66" width="126" height="20" rx="5" fill="#fff"/><text x="251" y="80" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">論據：事實 / 名言道理</text>' +
+      '<rect x="188" y="90" width="126" height="20" rx="5" fill="#ffe1a8"/><text x="251" y="104" text-anchor="middle" font-size="11" font-weight="700" fill="#8a4d00">論證：舉例 / 對比推理</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="diff">' +
+      '<rect x="12" y="130" width="316" height="48" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="170" y="150" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">分辨關鍵：說明文「解釋知識」 vs 議論文「說服立場」</text>' +
+      '<text x="170" y="168" text-anchor="middle" font-size="11" fill="#5a6a8a">閱讀議論文要先找「中心論點」（常在開頭或結尾）</text>' +
+      '<circle class="vh-dot" cx="318" cy="138" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="142" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-chi:8'] = {
+  title: '點點看：近體詩（絕句與律詩）格律拆解',
+  def: 'lu',
+  spots: {
+    jue: ['絕句：共 4 句（五言 20 字 / 七言 28 字）', '每句字數固定（五言或七言），不強制對仗。偶數句（第 2、4 句）必須押韻，第 1 句可押可不押，且一韻到底不換韻。'],
+    lu: ['律詩：共 8 句 4 聯，中間兩聯必須對仗！', '依序為「首聯(1-2)、頷聯(3-4)、頸聯(5-6)、尾聯(7-8)」。其中「頷聯」與「頸聯」必須字數相等、詞性相同、平仄相對（對仗）。'],
+    rhyme: ['押韻與平仄：偶句押韻、一三五不論二四六分明', '偶數句最後一字押平聲韻，不可換韻；第 3 句最後一字必為仄聲（不能押韻）。國語一二聲多為平聲，三四聲多為仄聲（古入聲字已分散至各聲調）。']
+  },
+  svg: '<svg viewBox="0 0 340 195" role="img" aria-label="絕句與律詩格律圖解">' +
+    '<g class="vh" data-spot="jue">' +
+      '<rect x="12" y="14" width="126" height="114" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="75" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">絕句（4 句）</text>' +
+      '<text x="75" y="56" text-anchor="middle" font-size="11" fill="#22304d">① ○○○○○ (可韻)</text>' +
+      '<text x="75" y="75" text-anchor="middle" font-size="11" font-weight="800" fill="#d6455b">② ○○○○韻 (必押)</text>' +
+      '<text x="75" y="94" text-anchor="middle" font-size="11" fill="#22304d">③ ○○○○○ (仄收)</text>' +
+      '<text x="75" y="113" text-anchor="middle" font-size="11" font-weight="800" fill="#d6455b">④ ○○○○韻 (必押)</text>' +
+      '<circle class="vh-dot" cx="128" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="128" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="lu">' +
+      '<rect x="146" y="14" width="182" height="114" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="237" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">律詩（8 句 4 聯）</text>' +
+      '<text x="237" y="54" text-anchor="middle" font-size="11" fill="#22304d">首聯 (1–2句)</text>' +
+      '<rect x="160" y="61" width="154" height="36" rx="5" fill="#ffe1a8" stroke="#e08a00" stroke-width="1.5"/>' +
+      '<text x="237" y="76" text-anchor="middle" font-size="11" font-weight="800" fill="#a32418">頷聯 (3–4句) ★必對仗</text>' +
+      '<text x="237" y="92" text-anchor="middle" font-size="11" font-weight="800" fill="#a32418">頸聯 (5–6句) ★必對仗</text>' +
+      '<text x="237" y="116" text-anchor="middle" font-size="11" fill="#22304d">尾聯 (7–8句)</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="rhyme">' +
+      '<rect x="12" y="136" width="316" height="44" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="170" y="155" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0d5c42">格律口訣：偶句必押平聲韻・一韻到底・不可換韻</text>' +
+      '<text x="170" y="172" text-anchor="middle" font-size="11" fill="#5a6a8a">古體詩(樂府/古詩)則不限句數、不限對仗、可換韻</text>' +
+      '<circle class="vh-dot" cx="318" cy="144" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="148" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-chi:9'] = {
+  title: '點點看：文言文高頻虛詞與詞類活用',
+  def: 'part',
+  spots: {
+    part: ['四大高頻虛詞：之、其、而、以', '「之」可當代詞(他/它)、助詞(的)、動詞(往)；「其」多指代(他的/那)；「而」表並列或轉折(卻)；「以」常解為「用、因為、把」。'],
+    shift: ['詞類活用：看詞在句子裡的位置決定詞性', '名詞當動詞用，如「鞭」數十（拿鞭子打）、「春風又『綠』江南岸」（形容詞作動詞：吹綠）。'],
+    omit: ['文言文讀懂秘訣：補回省略的主語', '古文常省略主語或受詞，閱讀時要根據上下文補回「誰做了這件事」，就不會搞錯主客關係。']
+  },
+  svg: '<svg viewBox="0 0 340 190" role="img" aria-label="文言文虛詞與詞類活用圖解">' +
+    '<g class="vh" data-spot="part">' +
+      '<rect x="12" y="14" width="176" height="106" rx="10" fill="#ede9fe" stroke="#7c5cd6" stroke-width="2"/>' +
+      '<text x="100" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#4b2f8a">文言四大高頻虛詞</text>' +
+      '<text x="100" y="55" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">之：的 / 他(它) / 去往</text>' +
+      '<text x="100" y="74" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">其：他的 / 那個 / 難道</text>' +
+      '<text x="100" y="93" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">而：而且(順) / 卻(轉折)</text>' +
+      '<text x="100" y="111" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">以：用 / 因為 / 拿</text>' +
+      '<circle class="vh-dot" cx="178" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="178" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="shift">' +
+      '<rect x="196" y="14" width="132" height="106" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="262" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">詞類活用</text>' +
+      '<text x="262" y="58" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">「鞭」數十</text>' +
+      '<text x="262" y="74" text-anchor="middle" font-size="10" fill="#5a6a8a">(名詞轉動詞：鞭打)</text>' +
+      '<text x="262" y="96" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">又「綠」江南岸</text>' +
+      '<text x="262" y="112" text-anchor="middle" font-size="10" fill="#5a6a8a">(形容轉動詞：吹綠)</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="omit">' +
+      '<rect x="12" y="130" width="316" height="48" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="170" y="150" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">讀古文三步：補主語 → 查古今異義 → 順語氣</text>' +
+      '<text x="170" y="168" text-anchor="middle" font-size="11" fill="#5a6a8a">古今異義例：「走」＝跑、「妻子」＝妻子和兒女</text>' +
+      '<circle class="vh-dot" cx="318" cy="138" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="142" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
