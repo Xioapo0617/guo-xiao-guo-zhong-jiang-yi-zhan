@@ -411,3 +411,388 @@ window.UNIT_DATA8.his = [
     ]
   }
 ];
+
+
+window.VISUALS = window.VISUALS || {};
+
+window.VISUALS['g8-his:0'] = {
+  title: '點點看：西周封建宗法與春秋戰國百家爭鳴',
+  def: 'feudal',
+  spots: {
+    feudal: ['西周封建與宗法：天子 → 諸侯 → 卿大夫 → 士', '以血緣親疏為核心，「嫡長子繼承制」維繫大宗與小宗秩序；配合禮樂制度規範貴族階層。'],
+    change: ['春秋戰國大變革：鐵器牛耕 → 封建瓦解', '鐵製農具與牛耕普及使生產力大增，貴族沒落、平民崛起；商鞅變法廢井田、獎軍功，走向中央集權。'],
+    think: ['百家爭鳴：儒、道、法、墨四大核心主張', '儒家（孔子仁禮・孟子性善）、道家（老莊順應自然）、法家（韓非依法術勢治國，秦國採用）、墨家（兼愛非攻）。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="西周封建與百家爭鳴圖解">' +
+    '<g class="vh" data-spot="feudal">' +
+      '<polygon points="86,18 22,126 150,126" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<line x1="65" y1="54" x2="107" y2="54" stroke="#e08a00" stroke-width="1.2"/>' +
+      '<line x1="48" y1="82" x2="124" y2="82" stroke="#e08a00" stroke-width="1.2"/>' +
+      '<line x1="34" y1="106" x2="138" y2="106" stroke="#e08a00" stroke-width="1.2"/>' +
+      '<text x="86" y="46" text-anchor="middle" font-size="10.5" font-weight="800" fill="#8a4d00">天子</text>' +
+      '<text x="86" y="74" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">諸侯</text>' +
+      '<text x="86" y="99" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">卿大夫</text>' +
+      '<text x="86" y="121" text-anchor="middle" font-size="10" fill="#5a6a8a">士／庶人</text>' +
+      '<text x="86" y="144" text-anchor="middle" font-size="11" font-weight="800" fill="#8a4d00">宗法嫡長子繼承</text>' +
+      '<circle class="vh-dot" cx="144" cy="24" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="144" y="28" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="change">' +
+      '<rect x="172" y="16" width="156" height="72" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="250" y="38" text-anchor="middle" font-size="12" font-weight="800" fill="#a32418">春秋戰國劇變</text>' +
+      '<text x="250" y="58" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">鐵器牛耕 → 封建瓦解</text>' +
+      '<text x="250" y="76" text-anchor="middle" font-size="10.5" fill="#5a6a8a">商鞅變法：廢井田・設縣</text>' +
+      '<circle class="vh-dot" cx="318" cy="24" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="28" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="think">' +
+      '<rect x="172" y="98" width="156" height="88" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="250" y="120" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">百家爭鳴</text>' +
+      '<text x="250" y="140" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">儒(仁禮) ・ 道(自然)</text>' +
+      '<text x="250" y="158" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">法(嚴刑峻法) ・ 墨(兼愛)</text>' +
+      '<text x="250" y="176" text-anchor="middle" font-size="10" fill="#20509e">秦國採用法家而統一</text>' +
+      '<circle class="vh-dot" cx="318" cy="106" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="110" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g8-his:1'] = {
+  title: '點點看：秦漢大一統與陸上絲路交流路線',
+  def: 'silk',
+  spots: {
+    qin: ['秦始皇大一統：郡縣制・書同文・車同軌', '廢除封建改行「郡縣制」（中央集權開端），統一文字（小篆）、貨幣、度量衡，北築長城禦匈奴。'],
+    han: ['漢武帝盛世：獨尊儒術・鹽鐵專賣・北擊匈奴', '採納董仲舒建議「罷黜百家，獨尊儒術」，設太學培養儒學官吏；以察舉制（舉孝廉）選才。'],
+    silk: ['陸上絲路：長安 → 河西走廊 → 西域 → 大秦（羅馬）', '張騫兩次出使西域打通絲路：中國輸出絲綢、造紙術；西域傳入葡萄、苜蓿、胡蘿蔔與佛教！']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="秦漢大一統與絲路圖解">' +
+    '<g class="vh" data-spot="silk">' +
+      '<rect x="12" y="14" width="316" height="78" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="170" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#8a4d00">絲綢之路（張騫通西域 → 班超經營）</text>' +
+      '<rect x="22" y="48" width="60" height="28" rx="6" fill="#fff"/><text x="52" y="66" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">大秦羅馬</text>' +
+      '<text x="95" y="66" text-anchor="middle" font-size="12" font-weight="800" fill="#e08a00">⇄</text>' +
+      '<rect x="108" y="48" width="54" height="28" rx="6" fill="#fff"/><text x="135" y="66" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">西域</text>' +
+      '<text x="175" y="66" text-anchor="middle" font-size="12" font-weight="800" fill="#e08a00">⇄</text>' +
+      '<rect x="188" y="48" width="62" height="28" rx="6" fill="#fff"/><text x="219" y="66" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">河西走廊</text>' +
+      '<text x="261" y="66" text-anchor="middle" font-size="12" font-weight="800" fill="#e08a00">←</text>' +
+      '<rect x="272" y="48" width="46" height="28" rx="6" fill="#ffe4e6"/><text x="295" y="66" text-anchor="middle" font-size="11" font-weight="800" fill="#a32418">長安</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="qin">' +
+      '<rect x="12" y="102" width="152" height="84" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="88" y="124" text-anchor="middle" font-size="12.5" font-weight="800" fill="#a32418">秦帝國（中央集權）</text>' +
+      '<text x="88" y="146" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">郡縣制・書同文(小篆)</text>' +
+      '<text x="88" y="166" text-anchor="middle" font-size="10.5" fill="#5a6a8a">長城禦匈奴・焚書坑儒</text>' +
+      '<circle class="vh-dot" cx="154" cy="110" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="114" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="han">' +
+      '<rect x="176" y="102" width="152" height="84" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="252" y="124" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">漢武帝盛世</text>' +
+      '<text x="252" y="146" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">獨尊儒術・太學・察舉制</text>' +
+      '<text x="252" y="166" text-anchor="middle" font-size="10.5" fill="#5a6a8a">造紙術(蔡倫)・《史記》</text>' +
+      '<circle class="vh-dot" cx="318" cy="110" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="114" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g8-his:2'] = {
+  title: '點點看：魏晉南北朝族群融合與江南開發',
+  def: 'north',
+  spots: {
+    north: ['北方胡漢融合：北魏孝文帝全面漢化', '五胡亂華後北朝政權並立；北魏孝文帝遷都洛陽，推動穿漢服、說漢語、改漢姓（拓跋→元）、鼓勵胡漢通婚。'],
+    south: ['南方經濟開發：永嘉之禍 → 衣冠南渡', '西晉末年戰亂使大批北方士民南遷，帶來先進農耕技術與勞動力，促進長江流域（六朝建康）經濟繁榮。'],
+    buddha: ['門閥政治與佛教本土化', '九品官人法造成「上品無寒門，下品無世族」的門閥社會；亂世中佛教盛行，留下雲岡、龍門石窟藝術。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="魏晉南北朝族群融合與江南開發圖解">' +
+    '<g class="vh" data-spot="north">' +
+      '<rect x="12" y="14" width="152" height="100" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#8a4d00">北朝：胡漢融合</text>' +
+      '<text x="88" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">北魏孝文帝漢化</text>' +
+      '<text x="88" y="76" text-anchor="middle" font-size="10.5" fill="#5a6a8a">遷都洛陽・改漢姓</text>' +
+      '<text x="88" y="96" text-anchor="middle" font-size="10.5" fill="#8a4d00">穿漢服・胡漢通婚</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="south">' +
+      '<rect x="176" y="14" width="152" height="100" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="252" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0d5c42">南朝：開發江南</text>' +
+      '<text x="252" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">永嘉之禍・衣冠南渡</text>' +
+      '<text x="252" y="76" text-anchor="middle" font-size="10.5" fill="#5a6a8a">北人南遷帶來技術</text>' +
+      '<text x="252" y="96" text-anchor="middle" font-size="10.5" fill="#0d5c42">六朝建康經濟起飛</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="buddha">' +
+      '<rect x="12" y="126" width="316" height="58" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>' +
+      '<text x="170" y="147" text-anchor="middle" font-size="12.5" font-weight="800" fill="#5b21b6">門閥世族（九品官人法）＆ 佛教石窟藝術</text>' +
+      '<text x="170" y="168" text-anchor="middle" font-size="11" fill="#22304d">玄學清談與雲岡、龍門石窟，見證文化交融</text>' +
+      '<circle class="vh-dot" cx="318" cy="134" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="138" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g8-his:3'] = {
+  title: '點點看：隋唐盛世與東亞文化圈輻射圖',
+  def: 'sphere',
+  spots: {
+    sui: ['隋代制度奠基：科舉制與大運河', '隋文帝創「科舉制」打破門閥世族壟斷；隋煬帝開鑿「大運河」貫通南北經濟動脈。'],
+    tang: ['唐代盛世：貞觀之治・開元盛世・安史之亂', '唐太宗被尊為「天可汗」，長安為世界級國際大都會；安史之亂後藩鎮割據，唐朝由盛轉衰。'],
+    sphere: ['東亞文化圈：漢字・儒學・律令・漢傳佛教', '日本派「遣唐使」發動大化革新、新羅效法唐制、越南引入漢字儒學，形成共同的東亞文化圈。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="隋唐盛世與東亞文化圈圖解">' +
+    '<g class="vh" data-spot="sphere">' +
+      '<circle cx="170" cy="68" r="36" fill="#ffe4e6" stroke="#d6455b" stroke-width="2.5"/>' +
+      '<text x="170" y="64" text-anchor="middle" font-size="13" font-weight="800" fill="#a32418">唐・長安</text>' +
+      '<text x="170" y="81" text-anchor="middle" font-size="10" font-weight="700" fill="#22304d">東亞文化核心</text>' +
+      '<line x1="134" y1="68" x2="72" y2="68" stroke="#d6455b" stroke-width="2"/>' +
+      '<rect x="14" y="48" width="58" height="40" rx="8" fill="#fff" stroke="#d6455b" stroke-width="1.5"/>' +
+      '<text x="43" y="66" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">新羅</text>' +
+      '<text x="43" y="81" text-anchor="middle" font-size="9.5" fill="#5a6a8a">朝鮮半島</text>' +
+      '<line x1="206" y1="68" x2="266" y2="68" stroke="#d6455b" stroke-width="2"/>' +
+      '<rect x="266" y="48" width="60" height="40" rx="8" fill="#fff" stroke="#d6455b" stroke-width="1.5"/>' +
+      '<text x="296" y="66" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">日本</text>' +
+      '<text x="296" y="81" text-anchor="middle" font-size="9.5" fill="#5a6a8a">大化革新</text>' +
+      '<text x="170" y="20" text-anchor="middle" font-size="11.5" font-weight="800" fill="#a32418">漢字・儒學・律令・佛教向外輻射</text>' +
+      '<circle class="vh-dot" cx="202" cy="36" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="202" y="40" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="sui">' +
+      '<rect x="12" y="114" width="152" height="72" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="88" y="136" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">隋代兩大遺產</text>' +
+      '<text x="88" y="156" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">科舉制（選才公平）</text>' +
+      '<text x="88" y="174" text-anchor="middle" font-size="11" fill="#5a6a8a">大運河（南北經濟）</text>' +
+      '<circle class="vh-dot" cx="154" cy="122" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="126" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="tang">' +
+      '<rect x="176" y="114" width="152" height="72" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="252" y="136" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">唐代盛衰關鍵</text>' +
+      '<text x="252" y="156" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">貞觀・開元盛世</text>' +
+      '<text x="252" y="174" text-anchor="middle" font-size="11" fill="#a32418">安史之亂 → 藩鎮割據</text>' +
+      '<circle class="vh-dot" cx="318" cy="122" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="126" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g8-his:4'] = {
+  title: '點點看：宋元多元政權、商業革命與海外貿易',
+  def: 'comm',
+  spots: {
+    multi: ['宋與遼、西夏、金並立：重文輕武與和議', '北宋「重文輕武」雖致軍事積弱，但文化昌盛；靖康之禍後南宋偏安江南，經濟重心正式南移（「蘇湖熟，天下足」）。'],
+    comm: ['宋代商業革命：交子・夜市・市舶司', '打破唐代坊市隔離，出現早市、夜市與瓦子（娛樂場所），四川出現世界最早紙幣「交子」，設「市舶司」管理泉州、廣州海貿。'],
+    yuan: ['元代（蒙古帝國）：三大西征與色目人交流', '成吉思汗與忽必烈建立橫跨歐亞的大帝國，打通東西交通（馬可波羅來華），活字印刷、火藥、羅盤西傳歐洲！']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="宋元多元政權與商業革命圖解">' +
+    '<g class="vh" data-spot="multi">' +
+      '<rect x="12" y="14" width="152" height="94" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#8a4d00">宋遼夏金並立</text>' +
+      '<text x="88" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">重文輕武・歲幣和議</text>' +
+      '<text x="88" y="76" text-anchor="middle" font-size="10.5" fill="#5a6a8a">南宋：經濟重心南移</text>' +
+      '<text x="88" y="94" text-anchor="middle" font-size="10.5" fill="#8a4d00">蘇湖熟，天下足</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="comm">' +
+      '<rect x="176" y="14" width="152" height="94" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="252" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0d5c42">宋代商業革命</text>' +
+      '<text x="252" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">交子（最早紙幣）</text>' +
+      '<text x="252" y="76" text-anchor="middle" font-size="10.5" fill="#5a6a8a">夜市・瓦子（娛樂）</text>' +
+      '<text x="252" y="94" text-anchor="middle" font-size="10.5" fill="#0d5c42">市舶司（泉州・廣州）</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="yuan">' +
+      '<rect x="12" y="120" width="316" height="64" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="170" y="142" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">元代歐亞大帝國：三大西征與科技西傳</text>' +
+      '<text x="170" y="164" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">活字印刷、火藥、羅盤傳入歐洲；色目人促成東西交流</text>' +
+      '<circle class="vh-dot" cx="318" cy="128" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="132" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g8-his:5'] = {
+  title: '點點看：明清盛衰與東亞白銀海貿網絡',
+  def: 'silver',
+  spots: {
+    ming: ['明代政治與鄭和下西洋（朝貢貿易）', '明太祖廢宰相強化皇權；明成祖派鄭和七下西洋宣揚國威（遠達東非），後實施「海禁」僅留官方朝貢貿易。'],
+    silver: ['白銀海貿網：美洲與日本白銀大量流入中國', '16世紀大航海時代，歐洲人（葡租澳門、荷據台灣、西據菲律賓）用美洲白銀購買中國絲綢瓷器，促成明代「一條鞭法」改用銀兩收稅！'],
+    qing: ['清代盛世（康雍乾）與鎖國（廣州一口通商）', '清初嚴格海禁對抗鄭氏；收復台灣後開放海禁，但乾隆時期又改為「廣州一口通商（十三行）」，錯失工業革命潮流。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="明清盛衰與東亞海貿網絡圖解">' +
+    '<g class="vh" data-spot="silver">' +
+      '<rect x="12" y="14" width="316" height="72" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="170" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">16–18 世紀全球白銀流向中國</text>' +
+      '<text x="170" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">美洲／日本白銀 ──▶ 買中國絲綢・茶葉・瓷器</text>' +
+      '<text x="170" y="74" text-anchor="middle" font-size="10.5" fill="#20509e">促成明「一條鞭法」、清「攤丁入畝」（銀兩納稅）</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="ming">' +
+      '<rect x="12" y="96" width="152" height="88" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="88" y="118" text-anchor="middle" font-size="12.5" font-weight="800" fill="#8a4d00">明代盛衰</text>' +
+      '<text x="88" y="140" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">廢宰相・鄭和下西洋</text>' +
+      '<text x="88" y="160" text-anchor="middle" font-size="10.5" fill="#5a6a8a">《本草綱目》《天工開物》</text>' +
+      '<circle class="vh-dot" cx="154" cy="104" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="108" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="qing">' +
+      '<rect x="176" y="96" width="152" height="88" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="252" y="118" text-anchor="middle" font-size="12.5" font-weight="800" fill="#a32418">清代盛世與閉關</text>' +
+      '<text x="252" y="140" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">康雍乾盛世・軍機處</text>' +
+      '<text x="252" y="160" text-anchor="middle" font-size="10.5" fill="#a32418">乾隆「廣州一口通商」</text>' +
+      '<circle class="vh-dot" cx="318" cy="104" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="108" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g8-his:6'] = {
+  title: '點點看：清末西力衝擊與三階段救亡圖存',
+  def: 'self',
+  spots: {
+    war: ['列強衝擊：鴉片戰爭 → 英法聯軍 → 甲午戰爭', '1840 鴉片戰爭（南京條約）開五口通商與協定關稅；1895 甲午戰敗（馬關條約）割台灣，宣告器物改革失敗並引發列強瓜分風潮。'],
+    self: ['第一階段（器物）：自強運動（1860s–1890s）', '口號「師夷長技以制夷」，由曾國藩、李鴻章等推動，創設江南機器製造局、北洋艦隊與新式學堂，但未改革政治制度。'],
+    reform: ['第二階段（制度）：戊戌維新與清末立憲', '康有為、梁啟超推動「百日維新」欲行君主立憲，遭慈禧發動政變失敗；八國聯軍後清廷才推動庚子新政與立憲。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="清末西力衝擊與改革進程圖解">' +
+    '<g class="vh" data-spot="war">' +
+      '<rect x="12" y="14" width="316" height="58" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="170" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#a32418">外患刺激時間軸</text>' +
+      '<text x="170" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">1840 鴉片 → 1860 英法聯軍 → 1895 甲午 → 1900 八國聯軍</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="self">' +
+      '<rect x="12" y="86" width="152" height="98" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="88" y="108" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">器物：自強運動</text>' +
+      '<text x="88" y="130" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">師夷長技以制夷</text>' +
+      '<text x="88" y="150" text-anchor="middle" font-size="10.5" fill="#5a6a8a">兵工廠・北洋艦隊</text>' +
+      '<text x="88" y="168" text-anchor="middle" font-size="10.5" fill="#a32418">甲午戰敗宣告破產</text>' +
+      '<circle class="vh-dot" cx="154" cy="94" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="98" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="reform">' +
+      '<rect x="176" y="86" width="152" height="98" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="252" y="108" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0d5c42">制度：維新與立憲</text>' +
+      '<text x="252" y="130" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">康有為・梁啟超</text>' +
+      '<text x="252" y="150" text-anchor="middle" font-size="10.5" fill="#5a6a8a">戊戌變法(百日維新)</text>' +
+      '<text x="252" y="168" text-anchor="middle" font-size="10.5" fill="#0d5c42">推君主立憲 → 失敗</text>' +
+      '<circle class="vh-dot" cx="318" cy="94" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="98" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g8-his:7'] = {
+  title: '點點看：辛亥革命、民初政局與五四新文化運動',
+  def: 'rev',
+  spots: {
+    rev: ['1911 辛亥革命 → 1912 中華民國成立', '孫中山組同盟會；1911 武昌起義推翻清朝，結束兩千多年帝制。1912 民國成立，頒布《中華民國臨時約法》。'],
+    warlord: ['民初亂局：袁世凱稱帝與軍閥割據', '袁世凱逼退宣統帝後改行洪憲帝制，引發蔡鍔護國軍反抗；袁死後北洋軍閥分裂混戰，政局動盪。'],
+    may4: ['1919 五四運動與新文化運動（思想革新）', '巴黎和會山東問題引爆五四愛國遊行；陳獨秀《新青年》、胡適提倡「民主（德先生）、科學（賽先生）」與白話文運動。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="辛亥革命民初與五四運動時間軸">' +
+    '<line x1="22" y1="88" x2="318" y2="88" stroke="#64748b" stroke-width="3"/>' +
+    '<g class="vh" data-spot="rev">' +
+      '<rect x="12" y="20" width="96" height="54" rx="8" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="60" y="42" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">1911 辛亥革命</text>' +
+      '<text x="60" y="61" text-anchor="middle" font-size="10.5" fill="#22304d">終結帝制建民國</text>' +
+      '<circle cx="60" cy="88" r="6" fill="#2d7ff9"/>' +
+      '<circle class="vh-dot" cx="60" cy="116" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="60" y="120" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="warlord">' +
+      '<rect x="122" y="20" width="96" height="54" rx="8" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="170" y="42" text-anchor="middle" font-size="12" font-weight="800" fill="#a32418">軍閥割據</text>' +
+      '<text x="170" y="61" text-anchor="middle" font-size="10.5" fill="#22304d">袁世凱稱帝→混戰</text>' +
+      '<circle cx="170" cy="88" r="6" fill="#d6455b"/>' +
+      '<circle class="vh-dot" cx="170" cy="116" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="170" y="120" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="may4">' +
+      '<rect x="232" y="20" width="96" height="54" rx="8" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="280" y="42" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">1919 五四運動</text>' +
+      '<text x="280" y="61" text-anchor="middle" font-size="10.5" fill="#22304d">民主科學白話文</text>' +
+      '<circle cx="280" cy="88" r="6" fill="#159a6c"/>' +
+      '<circle class="vh-dot" cx="280" cy="116" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="280" y="120" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+    '<text x="170" y="158" text-anchor="middle" font-size="11.5" font-weight="700" fill="#5a6a8a">從政治體制（共和）走向思想文化革新（新文化）</text>' +
+  '</svg>'
+};
+
+window.VISUALS['g8-his:8'] = {
+  title: '點點看：十年建設、八年抗戰與國共內戰',
+  def: 'war',
+  spots: {
+    decade: ['1927–1937 十年建設：北伐統一與黃金十年', '國民政府北伐成功後定都南京，推動廢除不平等條約、法幣政策與交通建設，但同時面臨共黨與日本侵略威脅。'],
+    war: ['1937–1945 八年抗戰：七七事變與以空間換時間', '盧溝橋事變全面抗戰爆發，國軍退守重慶，採「以空間換時間」持久戰略；1941 太平洋戰爭後與同盟國並肩作戰終獲勝利。'],
+    civil: ['1945–1949 國共內戰與兩岸分治', '抗戰後國共談判破裂爆發內戰，1949 年中華人民共和國於北京成立，中華民國政府遷至台北。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="十年建設八年抗戰與國共內戰圖解">' +
+    '<g class="vh" data-spot="decade">' +
+      '<rect x="12" y="16" width="316" height="50" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="170" y="37" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">1927–1937 十年建設（北伐統一・定都南京）</text>' +
+      '<text x="170" y="55" text-anchor="middle" font-size="10.5" fill="#22304d">關稅自主・法幣改革・九一八事變（日本佔東北）</text>' +
+      '<circle class="vh-dot" cx="318" cy="24" r="8" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="28" text-anchor="middle" font-size="10.5" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="war">' +
+      '<rect x="12" y="76" width="316" height="52" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="170" y="97" text-anchor="middle" font-size="12" font-weight="800" fill="#a32418">1937–1945 八年抗戰（七七事變 → 抗戰勝利）</text>' +
+      '<text x="170" y="116" text-anchor="middle" font-size="10.5" fill="#22304d">持久戰略「以空間換時間」・1943 廢除不平等條約</text>' +
+      '<circle class="vh-dot" cx="318" cy="84" r="8" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="88" text-anchor="middle" font-size="10.5" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="civil">' +
+      '<rect x="12" y="138" width="316" height="48" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="170" y="159" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">1945–1949 國共內戰 → 兩岸分治</text>' +
+      '<text x="170" y="177" text-anchor="middle" font-size="10.5" fill="#22304d">1949 中共建政北京・中華民國政府遷台</text>' +
+      '<circle class="vh-dot" cx="318" cy="146" r="8" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="150" text-anchor="middle" font-size="10.5" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g8-his:9'] = {
+  title: '點點看：冷戰下的東亞與現代中國變遷',
+  def: 'cold',
+  spots: {
+    cold: ['冷戰東亞格局：韓戰（1950）與美日安保防線', '1950 韓戰爆發使美國確立亞太圍堵政策，協助日本、台灣與南韓經濟復甦，形成「亞洲四小龍」與日本經濟奇蹟。'],
+    mao: ['中共建政初期：大躍進與文化大革命（1958–1976）', '土地改革後推動「大躍進」與人民公社導致嚴重飢荒；1966–1976「文化大革命」衝擊傳統文化、教育與社會秩序。'],
+    open: ['1978 改革開放：鄧小平設經濟特區（深圳等）', '對內實施家庭聯產承包責任制，對外設經濟特區引進外資技術，使中國經濟快速起飛成為世界工廠。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="冷戰東亞與現代中國變遷圖解">' +
+    '<g class="vh" data-spot="cold">' +
+      '<rect x="12" y="14" width="152" height="100" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">冷戰東亞陣營</text>' +
+      '<text x="88" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">1950 韓戰爆發</text>' +
+      '<text x="88" y="76" text-anchor="middle" font-size="10.5" fill="#5a6a8a">美日安保・協防台海</text>' +
+      '<text x="88" y="96" text-anchor="middle" font-size="10.5" fill="#20509e">日本與亞洲四小龍起飛</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="mao">' +
+      '<rect x="176" y="14" width="152" height="100" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="252" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#a32418">建政初期動盪</text>' +
+      '<text x="252" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">1958 大躍進（公社）</text>' +
+      '<text x="252" y="76" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">1966 文化大革命</text>' +
+      '<text x="252" y="96" text-anchor="middle" font-size="10.5" fill="#a32418">經濟停滯・破壞傳統</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="open">' +
+      '<rect x="12" y="124" width="316" height="60" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="170" y="146" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0d5c42">1978 改革開放（鄧小平）：經濟轉型</text>' +
+      '<text x="170" y="168" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">設立深圳等經濟特區・引進外資 → 世界工廠</text>' +
+      '<circle class="vh-dot" cx="318" cy="132" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="136" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
