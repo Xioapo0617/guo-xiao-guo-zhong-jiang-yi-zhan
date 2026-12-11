@@ -411,3 +411,412 @@ window.UNIT_DATA9.phy = [
     ]
   }
 ];
+
+
+window.VISUALS = window.VISUALS || {};
+
+window.VISUALS['g9-phy:0'] = {
+  title: '點點看：x-t 圖與 v-t 圖的斜率與面積意義',
+  def: 'xt',
+  spots: {
+    xt: ['x-t 圖（位置-時間）：斜率 ＝ 速度 v', '斜直線表示等速度運動；水平線表示靜止；若線往下斜（斜率負）代表往反方向運動；兩線交點代表「相遇」。'],
+    vt: ['v-t 圖（速度-時間）：斜率 ＝ 加速度，面積 ＝ 位移', '水平線代表等速度（加速度為 0）；圖線與時間軸夾的「面積」就是位移（時間軸上方為正位移、下方為負位移）。'],
+    avg: ['平均速率 vs 平均速度：路徑長 vs 位移', '平均速率 ＝ 總路徑長 ÷ 總時間；平均速度 ＝ 位移（起點到終點直線距離）÷ 總時間。繞操場一圈回原點，平均速度為 0！']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="x-t與v-t運動圖形圖解">' +
+    '<g class="vh" data-spot="xt">' +
+      '<rect x="12" y="14" width="152" height="122" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="88" y="32" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">x-t 圖（位置-時間）</text>' +
+      '<line x1="34" y1="114" x2="146" y2="114" stroke="#22304d" stroke-width="1.8"/><text x="148" y="118" font-size="10" fill="#22304d">t</text>' +
+      '<line x1="34" y1="42" x2="34" y2="114" stroke="#22304d" stroke-width="1.8"/><text x="26" y="48" font-size="10" fill="#22304d">x</text>' +
+      '<line x1="34" y1="108" x2="90" y2="62" stroke="#2d7ff9" stroke-width="2.5"/>' +
+      '<line x1="90" y1="62" x2="140" y2="62" stroke="#d63a2f" stroke-width="2.5"/>' +
+      '<text x="60" y="76" font-size="10" font-weight="700" fill="#20509e">等速</text>' +
+      '<text x="115" y="56" font-size="10" font-weight="700" fill="#d63a2f">靜止</text>' +
+      '<text x="88" y="129" text-anchor="middle" font-size="10" font-weight="700" fill="#20509e">斜率 ＝ 速度 v</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="vt">' +
+      '<rect x="176" y="14" width="152" height="122" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="252" y="32" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">v-t 圖（速度-時間）</text>' +
+      '<line x1="198" y1="114" x2="310" y2="114" stroke="#22304d" stroke-width="1.8"/><text x="312" y="118" font-size="10" fill="#22304d">t</text>' +
+      '<line x1="198" y1="42" x2="198" y2="114" stroke="#22304d" stroke-width="1.8"/><text x="190" y="48" font-size="10" fill="#22304d">v</text>' +
+      '<rect x="198" y="68" width="96" height="46" fill="#a7f3d0" opacity="0.8"/>' +
+      '<line x1="198" y1="68" x2="294" y2="68" stroke="#159a6c" stroke-width="2.5"/>' +
+      '<text x="246" y="96" text-anchor="middle" font-size="11" font-weight="800" fill="#0d5c42">面積 ＝ 位移</text>' +
+      '<text x="252" y="129" text-anchor="middle" font-size="10" font-weight="700" fill="#0d5c42">水平線 ＝ 等速度</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="avg">' +
+      '<rect x="12" y="144" width="316" height="42" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="170" y="162" text-anchor="middle" font-size="11.5" font-weight="800" fill="#8a4d00">平均速率 ＝ 路徑長 ÷ 時間 ｜ 平均速度 ＝ 位移 ÷ 時間</text>' +
+      '<text x="170" y="178" text-anchor="middle" font-size="10.5" fill="#22304d">只有「同方向直線運動」時，路徑長才會等於位移大小</text>' +
+      '<circle class="vh-dot" cx="318" cy="152" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="156" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-phy:1'] = {
+  title: '點點看：等加速度運動與自由落體',
+  def: 'acc',
+  spots: {
+    acc: ['等加速度公式與 v-t 斜直線', 'a ＝ (v₂ - v₁) / Δt，在 v-t 圖上是一條斜直線（斜率即加速度 a），圖線下面積（梯形或三角形）就是位移 Δx ＝ v₀t + ½at²。'],
+    free: ['自由落體：g ＝ 9.8 m/s² 向下（與質量無關！）', '忽略空氣阻力時，重球與輕球同時同高落下會「同時著地」。每秒速度向下增加 9.8 m/s，打點計時器點距越來越寬且相鄰間距差相等（ΔS = aT²）。'],
+    up: ['鉛直上拋：最高點速度 v ＝ 0，但加速度仍是 g！', '常考陷阱！球拋到最高點瞬間「速度為 0」，但地球重力仍在，所以加速度依然是 9.8 m/s² 向下，不是 0！']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="等加速度與自由落體圖解">' +
+    '<g class="vh" data-spot="acc">' +
+      '<rect x="12" y="14" width="152" height="118" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="88" y="32" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">等加速度 v-t 圖</text>' +
+      '<line x1="34" y1="112" x2="146" y2="112" stroke="#22304d" stroke-width="1.8"/>' +
+      '<line x1="34" y1="42" x2="34" y2="112" stroke="#22304d" stroke-width="1.8"/>' +
+      '<polygon points="34,96 134,50 134,112 34,112" fill="#bfdbfe" opacity="0.7"/>' +
+      '<line x1="34" y1="96" x2="134" y2="50" stroke="#2d7ff9" stroke-width="3"/>' +
+      '<text x="96" y="96" text-anchor="middle" font-size="10.5" font-weight="700" fill="#20509e">面積=Δx</text>' +
+      '<text x="88" y="126" text-anchor="middle" font-size="10" font-weight="700" fill="#20509e">斜率 a ＝ Δv / Δt</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="free">' +
+      '<rect x="176" y="14" width="152" height="118" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="252" y="32" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">自由落體 (g=9.8)</text>' +
+      '<circle cx="222" cy="48" r="5" fill="#159a6c"/>' +
+      '<circle cx="222" cy="60" r="5" fill="#159a6c"/>' +
+      '<circle cx="222" cy="78" r="5" fill="#159a6c"/>' +
+      '<circle cx="222" cy="102" r="5" fill="#159a6c"/>' +
+      '<text x="275" y="64" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0d5c42">點距漸增</text>' +
+      '<text x="275" y="84" text-anchor="middle" font-size="10.5" fill="#22304d">與質量無關</text>' +
+      '<text x="275" y="104" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0d5c42">同時著地</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="up">' +
+      '<rect x="12" y="140" width="316" height="46" rx="10" fill="#fee2e2" stroke="#d63a2f" stroke-width="2"/>' +
+      '<text x="170" y="160" text-anchor="middle" font-size="11.5" font-weight="800" fill="#a32418">鉛直上拋最高點：瞬時速度 v ＝ 0，但加速度仍是 g 向下！</text>' +
+      '<text x="170" y="177" text-anchor="middle" font-size="10.5" fill="#22304d">上升時間 ＝ 落下時間；回到原高度時速率相等</text>' +
+      '<circle class="vh-dot" cx="318" cy="148" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="152" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-phy:2'] = {
+  title: '點點看：牛頓三大運動定律與圓周向心力',
+  def: 'n1',
+  spots: {
+    n1: ['第一定律（慣性）：合力 F＝0 → 靜者恆靜、動者等速直線', '質量越大，慣性越大（越難改變運動狀態）。公車突然煞車人往前傾、拍打棉被灰塵掉落都是慣性。'],
+    n2: ['第二定律（F ＝ m × a）：合力與加速度同方向', '1 牛頓 (N) ＝ 使 1 kg 物體產生 1 m/s² 加速度的力。注意 F 必須是「合力」（如拉力減摩擦力）。'],
+    n3: ['第三定律（作用與反作用）：大小相等、方向相反、作用在「不同物體」', '兩力同時產生與消失，因為作用在「不同物體」上，所以「絕對不能互相抵銷」！'],
+    cent: ['等速率圓周運動：向心力恆指向圓心', '速度方向沿切線一直改變，故屬於「加速度運動」；萬有引力公式 F ＝ GMm / r²（距離變 2 倍，引力變 1/4）。']
+  },
+  svg: '<svg viewBox="0 0 340 200" role="img" aria-label="牛頓三大定律與圓周運動圖解">' +
+    '<g class="vh" data-spot="n1">' +
+      '<rect x="12" y="12" width="152" height="82" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="88" y="32" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">第一定律：慣性</text>' +
+      '<text x="88" y="54" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">F合 ＝ 0 → a ＝ 0</text>' +
+      '<text x="88" y="76" text-anchor="middle" font-size="10.5" fill="#20509e">靜恆靜、動者等速直線</text>' +
+      '<circle class="vh-dot" cx="154" cy="20" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="24" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="n2">' +
+      '<rect x="176" y="12" width="152" height="82" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="252" y="32" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0d5c42">第二定律：F ＝ ma</text>' +
+      '<text x="252" y="54" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">a 與合力成正比</text>' +
+      '<text x="252" y="76" text-anchor="middle" font-size="10.5" fill="#0d5c42">a 與質量成反比</text>' +
+      '<circle class="vh-dot" cx="318" cy="20" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="24" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="n3">' +
+      '<rect x="12" y="104" width="152" height="84" rx="10" fill="#fee2e2" stroke="#d63a2f" stroke-width="2"/>' +
+      '<text x="88" y="124" text-anchor="middle" font-size="12.5" font-weight="800" fill="#a32418">第三定律：作用力</text>' +
+      '<text x="88" y="146" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">大小相等・方向相反</text>' +
+      '<text x="88" y="168" text-anchor="middle" font-size="10.5" font-weight="700" fill="#a32418">不同物體 → 不可抵銷</text>' +
+      '<circle class="vh-dot" cx="154" cy="112" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="116" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="cent">' +
+      '<rect x="176" y="104" width="152" height="84" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="252" y="124" text-anchor="middle" font-size="12.5" font-weight="800" fill="#8a4d00">圓周與萬有引力</text>' +
+      '<text x="252" y="146" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">向心力指向圓心</text>' +
+      '<text x="252" y="168" text-anchor="middle" font-size="10.5" fill="#8a4d00">F ＝ GMm / r²</text>' +
+      '<circle class="vh-dot" cx="318" cy="112" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="116" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">4</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-phy:3'] = {
+  title: '點點看：功（W＝F·S）、功率與力學能守恆',
+  def: 'work',
+  spots: {
+    work: ['作功三條件：W ＝ F × S（力與位移需平行）', '若「位移為 0」（推牆推不動）或「力與位移垂直」（提書包水平走、圓周運動的向心力），作功皆為 0！'],
+    power: ['功率 P ＝ W / t（單位：瓦特 W ＝ 焦耳/秒）', '功率衡量「作功的快慢」。馬達功率越大，把相同重物吊到相同高度所需的時間越短。'],
+    cons: ['力學能守恆：動能 K（½mv²）＋ 重力位能 U（mgh）＝ 定值', '在無摩擦力的滑軌或單擺中，最高點位能最大（動能=0）；最低點位能最小、動能最大（速率最快），總和維持不變。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="功功率與力學能守恆圖解">' +
+    '<g class="vh" data-spot="cons">' +
+      '<rect x="12" y="14" width="186" height="122" rx="10" fill="#eef4fd" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="105" y="32" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">力學能守恆（K ＋ U ＝ 定值）</text>' +
+      '<path d="M28,50 Q105,134 182,50" fill="none" stroke="#20509e" stroke-width="2.5"/>' +
+      '<circle cx="38" cy="60" r="6" fill="#d63a2f"/><text x="38" y="48" text-anchor="middle" font-size="10" font-weight="700" fill="#d63a2f">U最大</text>' +
+      '<circle cx="105" cy="92" r="6" fill="#159a6c"/><text x="105" y="114" text-anchor="middle" font-size="10" font-weight="700" fill="#0d5c42">最低點 K最大</text>' +
+      '<circle cx="172" cy="60" r="6" fill="#d63a2f"/><text x="172" y="48" text-anchor="middle" font-size="10" font-weight="700" fill="#d63a2f">U最大</text>' +
+      '<circle class="vh-dot" cx="188" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="188" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="work">' +
+      '<rect x="206" y="14" width="122" height="122" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="267" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">作功 W ＝ F·S</text>' +
+      '<text x="267" y="58" text-anchor="middle" font-size="10.5" fill="#22304d">F ⊥ S → W ＝ 0</text>' +
+      '<text x="267" y="78" text-anchor="middle" font-size="10.5" fill="#22304d">S ＝ 0 → W ＝ 0</text>' +
+      '<text x="267" y="102" text-anchor="middle" font-size="10.5" font-weight="700" fill="#d63a2f">水平提物不作功</text>' +
+      '<text x="267" y="120" text-anchor="middle" font-size="10.5" font-weight="700" fill="#8a4d00">單位：焦耳 (J)</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="power">' +
+      '<rect x="12" y="144" width="316" height="42" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="170" y="162" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">功率 P ＝ W / t（瓦特 W ＝ J/s）</text>' +
+      '<text x="170" y="178" text-anchor="middle" font-size="10.5" fill="#22304d">動能 K ＝ ½mv² ｜ 重力位能 U ＝ mgh（g=9.8）</text>' +
+      '<circle class="vh-dot" cx="318" cy="152" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="156" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-phy:4'] = {
+  title: '點點看：槓桿力矩平衡與定滑輪／動滑輪',
+  def: 'lever',
+  spots: {
+    lever: ['槓桿平衡：順時針力矩 ＝ 逆時針力矩（F₁d₁ ＝ F₂d₂）', '力臂 d 是支點到「作用力延伸線」的「垂直距離」。施力臂越長越省力，但必費時（移動距離較長），絕不能省功！'],
+    fixed: ['定滑輪：不省力也不費力（只改變施力方向）', '本質是「等臂槓桿」（施力臂＝抗力臂＝半徑 r）。拉繩 1 公尺，重物上升 1 公尺。'],
+    move: ['動滑輪：省一半力（F ＝ ½ W），但拉繩距離變 2 倍', '本質是「施力臂＝2倍抗力臂」的槓桿。拉力只需物重的一半，但重物上升 h，手要拉 2h 的繩子，總作功仍然相同（W 不變）。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="槓桿力矩與滑輪圖解">' +
+    '<g class="vh" data-spot="lever">' +
+      '<rect x="12" y="14" width="156" height="170" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="90" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#8a4d00">槓桿力矩平衡</text>' +
+      '<line x1="26" y1="88" x2="154" y2="88" stroke="#22304d" stroke-width="4" stroke-linecap="round"/>' +
+      '<polygon points="90,90 80,110 100,110" fill="#e08a00"/>' +
+      '<rect x="34" y="68" width="22" height="18" fill="#d63a2f"/><text x="45" y="62" text-anchor="middle" font-size="10" font-weight="700" fill="#d63a2f">F₁</text>' +
+      '<line x1="142" y1="88" x2="142" y2="118" stroke="#2d7ff9" stroke-width="2.5"/><text x="142" y="130" text-anchor="middle" font-size="10" font-weight="700" fill="#20509e">F₂</text>' +
+      '<text x="90" y="152" text-anchor="middle" font-size="11.5" font-weight="800" fill="#22304d">F₁ × d₁ ＝ F₂ × d₂</text>' +
+      '<text x="90" y="170" text-anchor="middle" font-size="10.5" fill="#8a4d00">省力必費距離（不省功）</text>' +
+      '<circle class="vh-dot" cx="158" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="158" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="fixed">' +
+      '<rect x="176" y="14" width="152" height="80" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="252" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">定滑輪（等臂槓桿）</text>' +
+      '<text x="252" y="56" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">F ＝ W（不省力）</text>' +
+      '<text x="252" y="76" text-anchor="middle" font-size="10.5" fill="#20509e">優點：只改變施力方向</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="move">' +
+      '<rect x="176" y="104" width="152" height="80" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="252" y="124" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">動滑輪（省力機械）</text>' +
+      '<text x="252" y="146" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">F ＝ ½ W（省一半力）</text>' +
+      '<text x="252" y="166" text-anchor="middle" font-size="10.5" fill="#0d5c42">缺點：拉繩距離變 2 倍</text>' +
+      '<circle class="vh-dot" cx="318" cy="112" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="116" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-phy:5'] = {
+  title: '點點看：靜電感應與安培計／伏特計接法',
+  def: 'stat',
+  spots: {
+    stat: ['靜電與電荷移動：只有「電子」能移動，質子不動', '帶電體靠近導體會發生「靜電感應」（近端異性電、遠端同性電）；接地時，電子會流向大地或從大地流入中和遠端電荷。'],
+    amp: ['安培計（A）：測電流，必須與待測電器「串聯」', '安培計內電阻極小，若不小心「並聯」或直接接在電池兩極，會造成短路燒毀！正極接電池正極端。'],
+    volt: ['伏特計（V）：測電壓，必須與待測電器「並聯」', '伏特計內電阻極大，可跨接在電器兩端測電位差，也可直接並聯在電池兩端測總電壓。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="靜電與電流電壓計接法圖解">' +
+    '<g class="vh" data-spot="stat">' +
+      '<rect x="12" y="14" width="316" height="52" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>' +
+      '<text x="26" y="34" font-size="12" font-weight="800" fill="#5b21b6">靜電感應與摩擦起電</text>' +
+      '<text x="26" y="54" font-size="11" fill="#22304d">同性相斥、異性相吸；只有<tspan font-weight="800" fill="#d63a2f">負電荷（電子）</tspan>可自由移動</text>' +
+      '<circle class="vh-dot" cx="316" cy="24" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="316" y="28" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="amp">' +
+      '<rect x="12" y="76" width="152" height="108" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="88" y="96" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">安培計 (A) 串聯</text>' +
+      '<line x1="28" y1="126" x2="148" y2="126" stroke="#22304d" stroke-width="2.5"/>' +
+      '<circle cx="62" cy="126" r="14" fill="#fff" stroke="#2d7ff9" stroke-width="2"/><text x="62" y="131" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">A</text>' +
+      '<rect x="102" y="116" width="28" height="20" rx="3" fill="#fde68a" stroke="#e08a00" stroke-width="1.5"/><text x="116" y="130" text-anchor="middle" font-size="10" font-weight="700" fill="#8a4d00">R</text>' +
+      '<text x="88" y="166" text-anchor="middle" font-size="10.5" font-weight="700" fill="#d63a2f">不可直接接電池（會短路）</text>' +
+      '<circle class="vh-dot" cx="154" cy="84" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="88" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="volt">' +
+      '<rect x="176" y="76" width="152" height="108" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="252" y="96" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0d5c42">伏特計 (V) 並聯</text>' +
+      '<line x1="192" y1="138" x2="312" y2="138" stroke="#22304d" stroke-width="2.5"/>' +
+      '<rect x="236" y="128" width="32" height="20" rx="3" fill="#fde68a" stroke="#e08a00" stroke-width="1.5"/><text x="252" y="142" text-anchor="middle" font-size="10" font-weight="700" fill="#8a4d00">R</text>' +
+      '<polyline points="222,138 222,112 282,112 282,138" fill="none" stroke="#159a6c" stroke-width="2"/>' +
+      '<circle cx="252" cy="112" r="12" fill="#fff" stroke="#159a6c" stroke-width="2"/><text x="252" y="116" text-anchor="middle" font-size="11" font-weight="800" fill="#0d5c42">V</text>' +
+      '<text x="252" y="170" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0d5c42">跨接兩端測電位差</text>' +
+      '<circle class="vh-dot" cx="318" cy="84" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="88" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-phy:6'] = {
+  title: '點點看：歐姆定律與電阻串聯／並聯計算',
+  def: 'ohm',
+  spots: {
+    ohm: ['歐姆定律：V ＝ I × R（電阻 R 與 V、I 無關！）', '同一條歐姆導體在定溫下，V 與 I 成正比，比值 V/I ＝ R 為定值。電阻只與材料、長度（正比）和截面積（反比）有關。'],
+    series: ['電阻串聯：電流處處相等，總電阻越串越大', 'I總 ＝ I₁ ＝ I₂；V總 ＝ V₁ ＋ V₂（電壓按電阻比例分配）；R總 ＝ R₁ ＋ R₂。'],
+    para: ['電阻並聯：各分支電壓相等，總電阻越並越小', 'V總 ＝ V₁ ＝ V₂；I總 ＝ I₁ ＋ I₂（電阻越小，分到電流越大）；1/R總 ＝ 1/R₁ ＋ 1/R₂。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="歐姆定律與串並聯圖解">' +
+    '<g class="vh" data-spot="ohm">' +
+      '<rect x="12" y="14" width="316" height="54" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="28" y="36" font-size="13" font-weight="800" fill="#8a4d00">歐姆定律：V ＝ I × R</text>' +
+      '<text x="28" y="56" font-size="11" fill="#22304d">電阻 R ∝ 長度 L ÷ 截面積 A（與電壓電流大小無關）</text>' +
+      '<circle class="vh-dot" cx="316" cy="24" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="316" y="28" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="series">' +
+      '<rect x="12" y="78" width="152" height="106" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="88" y="98" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">串聯電路</text>' +
+      '<line x1="26" y1="118" x2="150" y2="118" stroke="#22304d" stroke-width="2"/>' +
+      '<rect x="44" y="109" width="30" height="18" fill="#fff" stroke="#20509e" stroke-width="1.5"/><text x="59" y="122" text-anchor="middle" font-size="10" font-weight="700">R₁</text>' +
+      '<rect x="100" y="109" width="30" height="18" fill="#fff" stroke="#20509e" stroke-width="1.5"/><text x="115" y="122" text-anchor="middle" font-size="10" font-weight="700">R₂</text>' +
+      '<text x="88" y="148" text-anchor="middle" font-size="11" font-weight="700" fill="#20509e">I₁ ＝ I₂（電流同）</text>' +
+      '<text x="88" y="168" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">R總 ＝ R₁ ＋ R₂</text>' +
+      '<circle class="vh-dot" cx="154" cy="86" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="90" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="para">' +
+      '<rect x="176" y="78" width="152" height="106" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="252" y="98" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0d5c42">並聯電路</text>' +
+      '<rect x="218" y="108" width="68" height="28" fill="none" stroke="#22304d" stroke-width="1.8"/>' +
+      '<rect x="237" y="101" width="30" height="14" fill="#fff" stroke="#0d5c42" stroke-width="1.5"/><text x="252" y="112" text-anchor="middle" font-size="9.5" font-weight="700">R₁</text>' +
+      '<rect x="237" y="129" width="30" height="14" fill="#fff" stroke="#0d5c42" stroke-width="1.5"/><text x="252" y="140" text-anchor="middle" font-size="9.5" font-weight="700">R₂</text>' +
+      '<text x="252" y="160" text-anchor="middle" font-size="11" font-weight="700" fill="#0d5c42">V₁ ＝ V₂（電壓同）</text>' +
+      '<text x="252" y="176" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">1/R總 ＝ 1/R₁＋1/R₂</text>' +
+      '<circle class="vh-dot" cx="318" cy="86" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="90" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-phy:7'] = {
+  title: '點點看：電功率公式與居家用電安全',
+  def: 'pow',
+  spots: {
+    pow: ['電功率三公式：P ＝ I·V ＝ I²R ＝ V²/R', '串聯比熱效應（I 相同）用 P ＝ I²R（電阻大較亮／較熱）；並聯比熱效應（V 相同）用 P ＝ V²/R（電阻小較亮／較熱）！'],
+    kwh: ['電能計費單位：1 度 ＝ 1 千瓦·小時（kWh）＝ 3.6×10⁶ J', '電費度數 ＝ 功率(kW) × 時間(小時)。例如 1000W 電暖器吹 2 小時，耗電 1 × 2 ＝ 2 度。'],
+    safe: ['居家電路採「並聯」，保險絲與開關「串聯」在火線', '並聯過多高功率電器會使總電流暴增（超過負荷），保險絲（低熔點合金）或無熔絲開關會在電流過大時自動切斷保護。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="電功率與居家用電安全圖解">' +
+    '<g class="vh" data-spot="pow">' +
+      '<rect x="12" y="14" width="316" height="58" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="170" y="34" text-anchor="middle" font-size="13" font-weight="800" fill="#20509e">P ＝ I·V ＝ I²R ＝ V²/R（單位：瓦特 W）</text>' +
+      '<text x="170" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">串聯 I 同看 I²R（R大熱）；並聯 V 同看 V²/R（R小熱）</text>' +
+      '<circle class="vh-dot" cx="316" cy="24" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="316" y="28" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="kwh">' +
+      '<rect x="12" y="82" width="152" height="102" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="88" y="104" text-anchor="middle" font-size="12.5" font-weight="800" fill="#8a4d00">電能與電費計算</text>' +
+      '<text x="88" y="128" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">E ＝ P × t</text>' +
+      '<text x="88" y="150" text-anchor="middle" font-size="11" font-weight="700" fill="#8a4d00">1 度 ＝ 1 kW × 1 hr</text>' +
+      '<text x="88" y="170" text-anchor="middle" font-size="10.5" fill="#5a6a8a">＝ 3.6 × 10⁶ 焦耳</text>' +
+      '<circle class="vh-dot" cx="154" cy="90" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="94" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="safe">' +
+      '<rect x="176" y="82" width="152" height="102" rx="10" fill="#fee2e2" stroke="#d63a2f" stroke-width="2"/>' +
+      '<text x="252" y="104" text-anchor="middle" font-size="12.5" font-weight="800" fill="#a32418">用電安全原則</text>' +
+      '<text x="252" y="128" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">電器彼此「並聯」</text>' +
+      '<text x="252" y="148" text-anchor="middle" font-size="11" font-weight="700" fill="#a32418">保險絲「串聯」於火線</text>' +
+      '<text x="252" y="168" text-anchor="middle" font-size="10.5" fill="#5a6a8a">過載時電流大、熔斷保護</text>' +
+      '<circle class="vh-dot" cx="318" cy="90" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="94" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-phy:8'] = {
+  title: '點點看：鋅銅電池構造與電子／電流方向',
+  def: 'zn',
+  spots: {
+    zn: ['負極（鋅板 Zn）：活性大，失去電子、質量減輕', 'Zn → Zn²⁺ ＋ 2e⁻（氧化反應）。電子從鋅板經外電路導線流向銅板；電流方向則相反（銅 → 鋅）。'],
+    cu: ['正極（銅板 Cu）：溶液中的 Cu²⁺ 獲得電子、質量增加', 'Cu²⁺ ＋ 2e⁻ → Cu（還原反應）。隨著硫酸銅溶液中的銅離子減少，藍色溶液會逐漸變淡！'],
+    bridge: ['鹽橋（KNO₃）：維持電中性與構成通路', '鹽橋中的陽離子（K⁺）移向正極（CuSO₄ 燒杯），陰離子（NO₃⁻）移向負極（ZnSO₄ 燒杯），絕對不是電子通過鹽橋！']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="鋅銅電池構造圖解">' +
+    '<g class="vh" data-spot="zn">' +
+      '<rect x="16" y="72" width="110" height="104" rx="6" fill="#eef4fd" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<rect x="44" y="42" width="18" height="106" fill="#94a3b8" stroke="#334155" stroke-width="1.5"/>' +
+      '<text x="53" y="34" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">Zn (-)</text>' +
+      '<text x="71" y="164" text-anchor="middle" font-size="10.5" font-weight="700" fill="#20509e">ZnSO₄・質量變輕</text>' +
+      '<circle class="vh-dot" cx="26" cy="82" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="26" y="86" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="cu">' +
+      '<rect x="214" y="72" width="110" height="104" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>' +
+      '<rect x="278" y="42" width="18" height="106" fill="#ea580c" stroke="#9a3412" stroke-width="1.5"/>' +
+      '<text x="287" y="34" text-anchor="middle" font-size="11" font-weight="800" fill="#9a3412">Cu (+)</text>' +
+      '<text x="269" y="164" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1e40af">CuSO₄・質量變重</text>' +
+      '<circle class="vh-dot" cx="314" cy="82" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="314" y="86" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<polyline points="53,42 53,16 287,16 287,42" fill="none" stroke="#22304d" stroke-width="2"/>' +
+    '<text x="170" y="12" text-anchor="middle" font-size="10.5" font-weight="800" fill="#d63a2f">e⁻ 電子流向 ➔（導線）</text>' +
+    '<g class="vh" data-spot="bridge">' +
+      '<path d="M96,114 L96,64 L244,64 L244,114" fill="none" stroke="#159a6c" stroke-width="12" stroke-linejoin="round"/>' +
+      '<path d="M96,114 L96,64 L244,64 L244,114" fill="none" stroke="#d1fae5" stroke-width="7" stroke-linejoin="round"/>' +
+      '<text x="170" y="68" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0d5c42">鹽橋（離子移動）</text>' +
+      '<circle class="vh-dot" cx="170" cy="48" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="170" y="52" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-phy:9'] = {
+  title: '點點看：安培右手定則與法拉第電磁感應',
+  def: 'wire',
+  spots: {
+    wire: ['長直導線右手定則：大拇指＝電流 I，四指＝磁場 B', '導線周圍會產生同心圓磁場。注意題目給的是「電流方向（＋→－）」還是「電子流方向（－→＋）」，右手只能比電流！'],
+    coil: ['螺線管右手定則：四指順電流繞向，大拇指指向 N 極', '插入軟鐵棒（電磁鐵）、增加線圈匝數或增大電流，都可以增強磁力。'],
+    ind: ['電磁感應（冷次定律）：磁場有「變化」才會生電流', '磁鐵靜止在線圈中不會生電！只有磁鐵靠近或遠離（磁通量改變）時，線圈才會產生「抵抗該變化」的感應電流（發電機原理）。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="右手定則與電磁感應圖解">' +
+    '<g class="vh" data-spot="wire">' +
+      '<rect x="12" y="14" width="152" height="96" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">長直導線磁場</text>' +
+      '<line x1="88" y1="42" x2="88" y2="96" stroke="#d63a2f" stroke-width="3"/>' +
+      '<ellipse cx="88" cy="70" rx="34" ry="12" fill="none" stroke="#20509e" stroke-width="2" stroke-dasharray="4,2"/>' +
+      '<text x="88" y="102" text-anchor="middle" font-size="10.5" font-weight="700" fill="#20509e">拇指 I ｜ 四指 B</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="coil">' +
+      '<rect x="176" y="14" width="152" height="96" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="252" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">螺線管／電磁鐵</text>' +
+      '<rect x="206" y="54" width="92" height="24" rx="4" fill="#fff" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="218" y="70" font-size="11" font-weight="800" fill="#22304d">S</text>' +
+      '<text x="282" y="70" font-size="11" font-weight="800" fill="#d63a2f">N</text>' +
+      '<text x="252" y="102" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0d5c42">四指 I ｜ 拇指 N 極</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="ind">' +
+      '<rect x="12" y="118" width="316" height="66" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="170" y="138" text-anchor="middle" font-size="12.5" font-weight="800" fill="#8a4d00">電磁感應（發電機）＆ 冷次定律</text>' +
+      '<text x="170" y="157" text-anchor="middle" font-size="11" fill="#22304d">線圈內磁場「發生變化」才生電（靜止不動則 I＝0）</text>' +
+      '<text x="170" y="174" text-anchor="middle" font-size="10.5" font-weight="700" fill="#d63a2f">冷次定律：N極靠近就生N極排斥；N極遠離就生S極挽留</text>' +
+      '<circle class="vh-dot" cx="318" cy="126" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="130" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
