@@ -412,3 +412,376 @@ window.UNIT_DATA7.civ = [
   }
 ];
 
+
+window.VISUALS = window.VISUALS || {};
+
+window.VISUALS['g7-civ:0'] = {
+  title: '點點看：人性尊嚴、基本人權與兒童權利公約',
+  def: 'dig',
+  spots: {
+    dig: ['人性尊嚴：人權的最高核心價值', '每個人生而自由平等，不能被當作達成目的的工具；人權具有「普遍性」與「不可剝奪性」，國家有義務保障而非施捨。'],
+    gen: ['人權的三大類：自由、平等、受益／參政權', '自由權防止國家不當干涉（言論、人身）；平等權保障合理差別待遇；社會權（工作、教育）與參政權（投票）讓公民參與並有尊嚴生活。'],
+    crc: ['《兒童權利公約》(CRC) 四大原則', '禁止歧視、兒童最佳利益、生存及發展權、兒童表意權（尊重兒少意見與參與公共事務的權利）。']
+  },
+  svg: '<svg viewBox="0 0 340 190" role="img" aria-label="人性尊嚴與人權圖解">' +
+    '<g class="vh" data-spot="dig">' +
+      '<rect x="12" y="14" width="316" height="54" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="170" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#a32418">核心基石：人性尊嚴（生而平等・不可剝奪）</text>' +
+      '<text x="170" y="54" text-anchor="middle" font-size="11" fill="#22304d">人人皆為獨立主體，不因性別、種族、年齡或貧富而被歧視</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="gen">' +
+      '<rect x="12" y="78" width="152" height="100" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="88" y="98" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">基本人權內涵</text>' +
+      '<text x="88" y="120" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">自由權・平等權</text>' +
+      '<text x="88" y="140" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">參政權・受益權</text>' +
+      '<text x="88" y="160" text-anchor="middle" font-size="10.5" fill="#5a6a8a">環境權・數位隱私(新興)</text>' +
+      '<circle class="vh-dot" cx="154" cy="86" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="90" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="crc">' +
+      '<rect x="174" y="78" width="154" height="100" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="251" y="98" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">兒童權利公約 (CRC)</text>' +
+      '<text x="251" y="120" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">① 禁止歧視</text>' +
+      '<text x="251" y="138" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">② 兒少最佳利益</text>' +
+      '<text x="251" y="156" text-anchor="middle" font-size="11" font-weight="700" fill="#0d5c42">③ 生存發展 ④ 表意權</text>' +
+      '<circle class="vh-dot" cx="318" cy="86" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="90" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-civ:1'] = {
+  title: '點點看：性別平等與多元家庭型態',
+  def: 'gender',
+  spots: {
+    gender: ['生理性別 vs 社會性別（性別氣質/刻板印象）', '「生理性別」是天生染色體與生理特徵；「社會性別」是社會對男女角色的期待（如男主外女主內），打破性別刻板印象才能落實實質平等。'],
+    law: ['性別平等三大法律與家暴防治', '《性別平等教育法》（校園）、《性別平等工作法》（職場）、《性騷擾防治法》（一般場所）；遇家庭暴力可撥 113 保護專線並聲請「保護令」。'],
+    fam: ['現代多元家庭型態', '小家庭（核心家庭：父母＋未婚子女）成為主流，另有折衷家庭（三代同堂）、單親家庭、重組家庭、跨國婚姻家庭與隔代教養家庭。']
+  },
+  svg: '<svg viewBox="0 0 340 190" role="img" aria-label="性別平等與家庭型態圖解">' +
+    '<g class="vh" data-spot="gender">' +
+      '<rect x="12" y="14" width="152" height="106" rx="10" fill="#ede9fe" stroke="#7c5cd6" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#4b2f8a">性別平權核心觀念</text>' +
+      '<text x="88" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">生理性別 ≠ 性別氣質</text>' +
+      '<text x="88" y="76" text-anchor="middle" font-size="11" fill="#5a6a8a">尊重多元性傾向</text>' +
+      '<text x="88" y="98" text-anchor="middle" font-size="11" font-weight="700" fill="#a32418">打破性別刻板印象</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="fam">' +
+      '<rect x="174" y="14" width="154" height="106" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="251" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">多元家庭型態</text>' +
+      '<text x="251" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">核心(小)家庭：雙親+子女</text>' +
+      '<text x="251" y="76" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">折衷家庭：三代同堂</text>' +
+      '<text x="251" y="98" text-anchor="middle" font-size="10.5" fill="#5a6a8a">單親・重組・隔代・跨國</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="law">' +
+      '<rect x="12" y="130" width="316" height="48" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="170" y="150" text-anchor="middle" font-size="11.5" font-weight="800" fill="#a32418">性平三法：校園(性平教育) ・ 職場(性平工作) ・ 一般(性騷防治)</text>' +
+      '<text x="170" y="168" text-anchor="middle" font-size="11" fill="#22304d">家庭暴力求助：撥打 113 保護專線 ／ 聲請民事保護令</text>' +
+      '<circle class="vh-dot" cx="318" cy="138" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="142" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-civ:2'] = {
+  title: '點點看：友善校園、學生自治與社區營造',
+  def: 'auto',
+  spots: {
+    auto: ['學生自治與班會民主程序', '學生是校園公民，可透過「班會」提案討論、選舉學生會長、參與校規制定，學習「少數服從多數，多數尊重少數」的民主素養。'],
+    safe: ['友善校園與學生申訴權', '禁止校園霸凌（言語、肢體、關係、網路霸凌）與體罰；若學生受到記過等不當懲處影響受教權，可依法提出「學生申訴」。'],
+    comm: ['社區營造：由下而上的公共參與', '社區居民基於共同生活空間與認同感，自主發起改善環境、保存文化或長照關懷，凝聚社區意識。']
+  },
+  svg: '<svg viewBox="0 0 340 190" role="img" aria-label="友善校園與社區營造圖解">' +
+    '<g class="vh" data-spot="auto">' +
+      '<rect x="12" y="14" width="152" height="106" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">學生自治與民主</text>' +
+      '<text x="88" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">班會提案 → 討論表決</text>' +
+      '<text x="88" y="76" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">學生會選舉・校務參與</text>' +
+      '<text x="88" y="98" text-anchor="middle" font-size="10.5" fill="#20509e">多數決＋尊重少數意見</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="safe">' +
+      '<rect x="174" y="14" width="154" height="106" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="251" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#a32418">友善校園與申訴</text>' +
+      '<text x="251" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">反霸凌(含網路霸凌)</text>' +
+      '<text x="251" y="76" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">零體罰・正向管教</text>' +
+      '<text x="251" y="98" text-anchor="middle" font-size="10.5" font-weight="800" fill="#a32418">權利受損可提「申訴」</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="comm">' +
+      '<rect x="12" y="130" width="316" height="48" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="170" y="150" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">社區營造：由下而上、居民自主參與</text>' +
+      '<text x="170" y="168" text-anchor="middle" font-size="11" fill="#5a6a8a">共同解決環境、治安、長照與文化保存等在地議題</text>' +
+      '<circle class="vh-dot" cx="318" cy="138" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="142" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-civ:3'] = {
+  title: '點點看：志願結社與公共事務參與途徑',
+  def: 'ngo',
+  spots: {
+    ngo: ['志願結社（非營利組織 NPO / NGO）三大特徵', '民間發起（非政府）、志願加入（自由參與）、非以營利為目的（盈餘不分配給成員，全數用於公益宗旨，如慈濟、荒野保護協會）。'],
+    type: ['人民團體三大類型', '職業團體（醫師公會、工會）、社會團體（環保、動保、慈善協會）、政治團體（政黨）。'],
+    act: ['公民參與公共事務的管道', '除了投票，還能透過「連署提案」（如公共政策網路參與平台）、出席「公聽會」、投書媒體、加入志工或和平集會遊行監督政府。']
+  },
+  svg: '<svg viewBox="0 0 340 190" role="img" aria-label="志願結社與公共參與圖解">' +
+    '<g class="vh" data-spot="ngo">' +
+      '<rect x="12" y="14" width="154" height="106" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="89" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">志願結社 (NGO/NPO)</text>' +
+      '<text x="89" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">① 民間自主發起</text>' +
+      '<text x="89" y="76" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">② 自由志願加入</text>' +
+      '<text x="89" y="96" text-anchor="middle" font-size="11" font-weight="800" fill="#0d5c42">③ 非營利(盈餘不分配)</text>' +
+      '<circle class="vh-dot" cx="156" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="156" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="type">' +
+      '<rect x="174" y="14" width="154" height="106" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="251" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">人民團體三大類</text>' +
+      '<text x="251" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">職業團體：工會・公會</text>' +
+      '<text x="251" y="76" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">社會團體：環保・慈善</text>' +
+      '<text x="251" y="96" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">政治團體：政黨</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="act">' +
+      '<rect x="12" y="130" width="316" height="48" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="170" y="150" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">多元參與管道：網路連署・公聽會・志工・集會遊行</text>' +
+      '<text x="170" y="168" text-anchor="middle" font-size="11" fill="#5a6a8a">憲法保障人民「集會結社自由」，凝聚公民社會力量</text>' +
+      '<circle class="vh-dot" cx="318" cy="138" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="142" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-civ:4'] = {
+  title: '點點看：四大社會規範比較與法律的強制力',
+  def: 'law',
+  spots: {
+    soft: ['風俗習慣、倫理道德、宗教信仰（無國家強制力）', '風俗（過年、婚喪禮儀）靠輿論評價；倫理道德（孝順、誠實）靠內在良心自我約束；宗教（行善、戒律）靠超自然信仰與因果觀約束。'],
+    law: ['法律：唯一具「國家強制力」的規範', '由國家立法機關制定，違反者會受到國家公權力處罰（罰鍰、拘役、有期徒刑）。法律是「最低限度的道德標準」。'],
+    rel: ['規範之間的衝突與互補', '規範可相輔相成（如不偷竊既是道德也是法律）；若傳統風俗與法律衝突（如放天燈引發火災、性別歧視習俗），應以法律與人權為優先並修正習俗。']
+  },
+  svg: '<svg viewBox="0 0 340 190" role="img" aria-label="四大社會規範比較圖解">' +
+    '<g class="vh" data-spot="soft">' +
+      '<rect x="12" y="14" width="182" height="106" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="103" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">柔性規範（無國家強制力）</text>' +
+      '<text x="103" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">風俗習慣：輿論評價（禮儀）</text>' +
+      '<text x="103" y="76" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">倫理道德：內在良心（高標準）</text>' +
+      '<text x="103" y="96" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">宗教信仰：神明戒律（超自然）</text>' +
+      '<circle class="vh-dot" cx="184" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="184" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="law">' +
+      '<rect x="202" y="14" width="126" height="106" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="265" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#a32418">法律（硬性）</text>' +
+      '<text x="265" y="58" text-anchor="middle" font-size="11" font-weight="800" fill="#a32418">具國家強制力</text>' +
+      '<text x="265" y="78" text-anchor="middle" font-size="10.5" fill="#22304d">處罰：罰鍰・徒刑</text>' +
+      '<text x="265" y="98" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">最低道德標準</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="rel">' +
+      '<rect x="12" y="130" width="316" height="48" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="170" y="150" text-anchor="middle" font-size="11.5" font-weight="800" fill="#20509e">道德「要求高(克己)」 vs 法律「標準低(禁害人)」</text>' +
+      '<text x="170" y="168" text-anchor="middle" font-size="11" fill="#5a6a8a">當習俗與人權、法律衝突時，法律優先於習俗</text>' +
+      '<circle class="vh-dot" cx="318" cy="138" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="142" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-civ:5'] = {
+  title: '點點看：多元文化態度與全球化互動',
+  def: 'rel',
+  spots: {
+    eth: ['我族中心主義（文化偏見）', '以自己文化的標準去評斷其他文化，認為自己的文化最優越、別人的習俗落後或奇怪，容易引發歧視與衝突。'],
+    rel: ['文化相對論與多元文化（欣賞與尊重）', '每一種文化都是在特定歷史與地理環境下發展出的智慧，沒有高低優劣之分；在「不侵害基本人權」的前提下，應彼此理解、尊重與平等對話。'],
+    glob: ['全球化與「全球在地化」', '全球化加速跨國商品、資訊與人口流動（如新住民來台）；「全球在地化」則是把全球品牌融入在地特色（如台灣限定珍奶披薩或米漢堡）。']
+  },
+  svg: '<svg viewBox="0 0 340 190" role="img" aria-label="多元文化與全球化圖解">' +
+    '<g class="vh" data-spot="eth">' +
+      '<rect x="12" y="14" width="152" height="106" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#a32418">我族中心主義 ✕</text>' +
+      '<text x="88" y="58" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">拿自身標準批判他人</text>' +
+      '<text x="88" y="78" text-anchor="middle" font-size="10.5" fill="#5a6a8a">「我們最好，他們落後」</text>' +
+      '<text x="88" y="100" text-anchor="middle" font-size="10.5" font-weight="700" fill="#a32418">易造成偏見與歧視</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="rel">' +
+      '<rect x="174" y="14" width="154" height="106" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="251" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">文化相對論 ✓</text>' +
+      '<text x="251" y="58" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">文化無高低優劣之分</text>' +
+      '<text x="251" y="78" text-anchor="middle" font-size="10.5" fill="#5a6a8a">尊重差異・平等對話</text>' +
+      '<text x="251" y="100" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0d5c42">底線：不可侵害人權</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="glob">' +
+      '<rect x="12" y="130" width="316" height="48" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="170" y="150" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">全球化（跨國流動）＆ 全球在地化（融合在地特色）</text>' +
+      '<text x="170" y="168" text-anchor="middle" font-size="11" fill="#5a6a8a">如台灣美食結合異國料理；也須防範弱勢文化消失</text>' +
+      '<circle class="vh-dot" cx="318" cy="138" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="142" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-civ:6'] = {
+  title: '點點看：國家四要素與民主憲政體制',
+  def: 'elem',
+  spots: {
+    elem: ['國家組成四要素：人民、領土、政府、主權', '缺一不可！「人民」是國籍公民；「領土」含領陸、領海(12浬)、領空；「政府」是行使公權力機構；「主權」對內最高、對外獨立不受他國干涉。'],
+    const: ['憲法是國家的根本大法（人民權利的保障書）', '憲法具有「最高性」（法律、命令牴觸憲法無效）、「固定性」（修憲門檻極高）與「原則性」。'],
+    rule: ['民主憲政兩大原則：主權在民與權力分立', '政府的權力來自人民同意，且必須「依法行政」（法治國），並將權力分散給不同機關以防止專制獨裁。']
+  },
+  svg: '<svg viewBox="0 0 340 190" role="img" aria-label="國家四要素與憲政體制圖解">' +
+    '<g class="vh" data-spot="elem">' +
+      '<rect x="12" y="14" width="316" height="68" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="170" y="33" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">國家組成四要素（缺一不可）</text>' +
+      '<rect x="20" y="42" width="68" height="28" rx="6" fill="#fff"/><text x="54" y="60" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">人民</text>' +
+      '<rect x="96" y="42" width="76" height="28" rx="6" fill="#fff"/><text x="134" y="60" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">領土(陸海空)</text>' +
+      '<rect x="180" y="42" width="68" height="28" rx="6" fill="#fff"/><text x="214" y="60" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">政府</text>' +
+      '<rect x="256" y="42" width="64" height="28" rx="6" fill="#ffc93c"/><text x="288" y="60" text-anchor="middle" font-size="11.5" font-weight="800" fill="#4a3200">主權★</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="const">' +
+      '<rect x="12" y="92" width="152" height="86" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="88" y="112" text-anchor="middle" font-size="12" font-weight="800" fill="#a32418">憲法（最高性）</text>' +
+      '<text x="88" y="134" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">憲法 ＞ 法律 ＞ 命令</text>' +
+      '<text x="88" y="154" text-anchor="middle" font-size="10.5" fill="#5a6a8a">下位法牴觸上位法無效</text>' +
+      '<text x="88" y="170" text-anchor="middle" font-size="10.5" font-weight="700" fill="#a32418">人民權利的保障書</text>' +
+      '<circle class="vh-dot" cx="154" cy="100" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="104" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="rule">' +
+      '<rect x="174" y="92" width="154" height="86" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="251" y="112" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">民主憲政兩原則</text>' +
+      '<text x="251" y="134" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">① 主權在民（民意授權）</text>' +
+      '<text x="251" y="154" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">② 權力分立與制衡</text>' +
+      '<text x="251" y="170" text-anchor="middle" font-size="10.5" fill="#5a6a8a">有限政府・依法行政</text>' +
+      '<circle class="vh-dot" cx="318" cy="100" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="104" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-civ:7'] = {
+  title: '點點看：我國中央政府——總統與五院職權',
+  def: 'leg',
+  spots: {
+    pres: ['總統（國家元首）與行政院（最高行政機關）', '總統由人民直選（4年一任，連選得連任一次），對外代表國家、統率三軍，任命行政院長。行政院負責政策規劃、執行法律與編列預算，對立法院負責。'],
+    leg: ['立法院（最高立法機關）與司法院（最高司法機關）', '立法院由人民直選立法委員，職權：制定法律、審查預算、質詢官員、提出總統彈劾案。司法院負責民刑事/行政審判、懲戒公務員，及「憲法法庭」（解釋憲法）。'],
+    exm: ['考試院與監察院（獨立行使職權）', '考試院主管公務人員考試、任用與退休；監察院行使「彈劾」（違法失職公務員）、糾舉、糾正（對行政院及所屬機關）及「審計權」（審查政府決算）。']
+  },
+  svg: '<svg viewBox="0 0 340 195" role="img" aria-label="中央政府五院職權圖解">' +
+    '<g class="vh" data-spot="pres">' +
+      '<rect x="12" y="14" width="316" height="46" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="170" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#a32418">總統（元首・統率三軍） → 任命 行政院長</text>' +
+      '<text x="170" y="51" text-anchor="middle" font-size="10.5" fill="#22304d">行政院：最高行政機關・執行法律・編列總預算</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="leg">' +
+      '<rect x="12" y="70" width="152" height="110" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="88" y="90" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">立法院 &amp; 司法院</text>' +
+      '<rect x="22" y="98" width="132" height="36" rx="5" fill="#fff"/><text x="88" y="114" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">立法院（民選）</text><text x="88" y="128" text-anchor="middle" font-size="10" fill="#22304d">立法・審預算・質詢</text>' +
+      '<rect x="22" y="138" width="132" height="36" rx="5" fill="#bfdbfe"/><text x="88" y="154" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">司法院（憲法法庭）</text><text x="88" y="168" text-anchor="middle" font-size="10" fill="#22304d">審判・解釋憲法</text>' +
+      '<circle class="vh-dot" cx="154" cy="78" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="82" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="exm">' +
+      '<rect x="174" y="70" width="154" height="110" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="251" y="90" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">考試院 &amp; 監察院</text>' +
+      '<rect x="184" y="98" width="134" height="36" rx="5" fill="#fff"/><text x="251" y="114" text-anchor="middle" font-size="11" font-weight="800" fill="#0d5c42">考試院</text><text x="251" y="128" text-anchor="middle" font-size="10" fill="#22304d">考選公務員・銓敘</text>' +
+      '<rect x="184" y="138" width="134" height="36" rx="5" fill="#a7f3d0"/><text x="251" y="154" text-anchor="middle" font-size="11" font-weight="800" fill="#0d5c42">監察院</text><text x="251" y="168" text-anchor="middle" font-size="10" fill="#22304d">彈劾・糾正・審計決算</text>' +
+      '<circle class="vh-dot" cx="318" cy="78" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="82" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-civ:8'] = {
+  title: '點點看：中央與地方均權及地方自治組織',
+  def: 'org',
+  spots: {
+    div: ['均權制度：事務有全國一致性質歸中央，因地制宜歸地方', '中央專責：國防、外交、幣制、司法制度；地方自治事項：垃圾清運、公園路燈、地方觀光、警政衛生與中小學教育執行。'],
+    org: ['地方自治機關：行政（執行） vs 立法（監督）', '地方採「行政與立法分立」：直轄市/縣市政府（市長/縣長）為行政機關；直轄市/縣市議會（議員）為立法機關，負責制定自治條例、審查地方預算與質詢首長。'],
+    fin: ['地方財政與社區共治', '地方政府經費主要來自「地方稅收」（房屋稅、地價稅）及中央的「統籌分配稅款」與補助款。']
+  },
+  svg: '<svg viewBox="0 0 340 190" role="img" aria-label="地方政府與地方自治圖解">' +
+    '<g class="vh" data-spot="div">' +
+      '<rect x="12" y="14" width="316" height="58" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="170" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">中央與地方權限劃分（均權制度）</text>' +
+      '<text x="170" y="55" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">中央(全國一致)：國防・外交・貨幣 ｜ 地方(因地制宜)：垃圾・公園・觀光</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="org">' +
+      '<rect x="12" y="82" width="186" height="96" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="105" y="102" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">地方政府組織（皆民選）</text>' +
+      '<rect x="22" y="112" width="78" height="54" rx="6" fill="#fff"/><text x="61" y="134" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">行政機關</text><text x="61" y="152" text-anchor="middle" font-size="10" fill="#22304d">縣市政府/公所</text>' +
+      '<text x="105" y="143" text-anchor="middle" font-size="12" font-weight="800" fill="#d6455b">↔</text>' +
+      '<rect x="112" y="112" width="76" height="54" rx="6" fill="#bfdbfe"/><text x="150" y="134" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">立法機關</text><text x="150" y="152" text-anchor="middle" font-size="10" fill="#22304d">議會 / 代表會</text>' +
+      '<circle class="vh-dot" cx="188" cy="90" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="188" y="94" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="fin">' +
+      '<rect x="206" y="82" width="122" height="96" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="267" y="102" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0d5c42">地方財政來源</text>' +
+      '<text x="267" y="125" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">① 地方稅收</text>' +
+      '<text x="267" y="142" text-anchor="middle" font-size="10" fill="#5a6a8a">(房屋稅・地價稅)</text>' +
+      '<text x="267" y="162" text-anchor="middle" font-size="11" font-weight="700" fill="#0d5c42">② 中央補助/統籌</text>' +
+      '<circle class="vh-dot" cx="318" cy="90" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="94" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-civ:9'] = {
+  title: '點點看：政黨 vs 利益團體、選舉四大原則',
+  def: 'elec',
+  spots: {
+    party: ['政黨 vs 利益團體（最大差別：是否提名參選）', '「政黨」透過提名候選人參與選舉、爭取執政權；「利益團體」（如工會、消基會、環團）不推候選人，而是透過遊說、陳情、抗議影響政策。'],
+    elec: ['我國選舉四大原則：普通、平等、直接、無記名', '普通（年滿 20 歲公民無財產性別限制）；平等（一人一票、票票等值）；直接（親自投票不假手他人）；無記名（秘密投票，圈選後不簽名）。'],
+    rights: ['公民四大參政權：選舉、罷免、創制、複決', '選舉選賢與能，罷免不適任民代首長；公民投票（18 歲即可投公投！）則包含「創制」（制定新政策）與「複決」（贊成或否決法案/修憲）。']
+  },
+  svg: '<svg viewBox="0 0 340 190" role="img" aria-label="政黨政治與選舉原則圖解">' +
+    '<g class="vh" data-spot="party">' +
+      '<rect x="12" y="14" width="316" height="58" rx="10" fill="#ede9fe" stroke="#7c5cd6" stroke-width="2"/>' +
+      '<text x="170" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#4b2f8a">政黨（提名候選人・爭取執政） vs 利益團體（遊說影響政策）</text>' +
+      '<text x="170" y="54" text-anchor="middle" font-size="11" fill="#22304d">政黨政治強調良性競爭、政黨輪替；利益團體代表特定群體發聲</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="elec">' +
+      '<rect x="12" y="82" width="166" height="96" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="95" y="102" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">選舉四大原則</text>' +
+      '<text x="95" y="123" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">① 普通（20歲無門檻）</text>' +
+      '<text x="95" y="141" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">② 平等（一人一票等值）</text>' +
+      '<text x="95" y="159" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">③ 直接 ④ 無記名(秘密)</text>' +
+      '<circle class="vh-dot" cx="168" cy="90" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="168" y="94" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="rights">' +
+      '<rect x="186" y="82" width="142" height="96" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="257" y="102" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">公民四大參政權</text>' +
+      '<text x="257" y="124" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">選舉・罷免（對人）</text>' +
+      '<text x="257" y="144" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">創制・複決（對事/公投）</text>' +
+      '<text x="257" y="166" text-anchor="middle" font-size="10.5" font-weight="800" fill="#a32418">★ 滿 18 歲可投公投</text>' +
+      '<circle class="vh-dot" cx="318" cy="90" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="94" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
