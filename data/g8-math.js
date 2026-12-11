@@ -493,3 +493,467 @@ window.UNIT_DATA8.math = [
     ]
   }
 ];
+
+
+window.VISUALS = window.VISUALS || {};
+
+window.VISUALS['g8-math:0'] = {
+  title: '點點看：乘法公式面積幾何圖解',
+  def: 'sumsq',
+  spots: {
+    sumsq: ['和的平方：(a ＋ b)² ＝ a² ＋ 2ab ＋ b²', '邊長 (a＋b) 的大正方形可切成 4 塊：a²（藍）、兩個 ab（綠）與 b²（黃）。千萬別漏掉中間的 2ab！'],
+    diffsq: ['差的平方：(a － b)² ＝ a² － 2ab ＋ b²', '從邊長 a 的正方形扣掉兩條 ab 後，右下角 b² 被多扣了一次，所以最後要「＋ b²」補回來！'],
+    sqdiff: ['平方差：(a ＋ b)(a － b) ＝ a² － b²', '大正方形 a² 挖掉一角 b² 後，把剩餘的長條切開拼成長方形，長為 (a＋b)、寬為 (a－b)。']
+  },
+  svg: '<svg viewBox="0 0 340 205" role="img" aria-label="乘法公式面積圖解">' +
+    '<g class="vh" data-spot="sumsq">' +
+      '<rect x="18" y="20" width="90" height="90" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="63" y="70" text-anchor="middle" font-size="14" font-weight="800" fill="#20509e">a²</text>' +
+      '<rect x="108" y="20" width="42" height="90" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="129" y="70" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">ab</text>' +
+      '<rect x="18" y="110" width="90" height="42" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="63" y="136" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">ab</text>' +
+      '<rect x="108" y="110" width="42" height="42" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="129" y="136" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">b²</text>' +
+      '<text x="84" y="172" text-anchor="middle" font-size="11.5" font-weight="800" fill="#20509e">(a＋b)² 面積切割</text>' +
+      '<circle class="vh-dot" cx="144" cy="26" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="144" y="30" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="diffsq">' +
+      '<rect x="176" y="20" width="152" height="72" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="252" y="44" text-anchor="middle" font-size="12.5" font-weight="800" fill="#a32418">差的平方公式</text>' +
+      '<text x="252" y="64" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">(a－b)² ＝ a² － 2ab ＋ b²</text>' +
+      '<text x="252" y="82" text-anchor="middle" font-size="10.5" fill="#5a6a8a">重疊多扣的 b² 要加回</text>' +
+      '<circle class="vh-dot" cx="318" cy="28" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="32" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="sqdiff">' +
+      '<rect x="176" y="104" width="152" height="82" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>' +
+      '<text x="252" y="128" text-anchor="middle" font-size="12.5" font-weight="800" fill="#5b21b6">平方差公式</text>' +
+      '<text x="252" y="150" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">a² － b² ＝ (a＋b)(a－b)</text>' +
+      '<text x="252" y="170" text-anchor="middle" font-size="10.5" fill="#5a6a8a">挖掉 b² 重拼長方形</text>' +
+      '<circle class="vh-dot" cx="318" cy="112" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="116" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g8-math:1'] = {
+  title: '點點看：多項式加減對齊與除法定理',
+  def: 'add',
+  spots: {
+    add: ['加減法：降冪排列＋同類項對齊（缺項補 0）', '只有「未知數與次方完全相同」的同類項才能合併係數。直式運算先按次方由高到低排列，缺項要補 0 對齊。'],
+    mul: ['乘法：分配律展開，指數相加', '單項式乘多項式時，係數相乘、同底數的次方相加（x² · x³ ＝ x⁵）。展開後記得合併同類項。'],
+    div: ['除法定理：被除式 ＝ 除式 × 商式 ＋ 餘式', '長除法每一步都要消去最高次項，直到「餘式的次方 ＜ 除式的次方」（或餘式為 0）才停止。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="多項式加減乘除圖解">' +
+    '<g class="vh" data-spot="add">' +
+      '<rect x="12" y="14" width="152" height="96" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">加減：同類項對齊</text>' +
+      '<text x="88" y="56" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d" font-family="monospace">  3x² ＋ 0x － 5</text>' +
+      '<text x="88" y="74" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d" font-family="monospace">＋ 2x² ＋ 4x ＋ 1</text>' +
+      '<line x1="28" y1="80" x2="148" y2="80" stroke="#20509e" stroke-width="1.5"/>' +
+      '<text x="88" y="98" text-anchor="middle" font-size="11.5" font-weight="800" fill="#20509e" font-family="monospace">  5x² ＋ 4x － 4</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="mul">' +
+      '<rect x="176" y="14" width="152" height="96" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="252" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0d5c42">乘法：分配律展開</text>' +
+      '<text x="252" y="58" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">2x(3x － 4)</text>' +
+      '<text x="252" y="78" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0d5c42">＝ 6x² － 8x</text>' +
+      '<text x="252" y="98" text-anchor="middle" font-size="10.5" fill="#5a6a8a">係數相乘・次方相加</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="div">' +
+      '<rect x="12" y="122" width="316" height="64" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="170" y="144" text-anchor="middle" font-size="12.5" font-weight="800" fill="#8a4d00">多項式除法定理：被除式 ＝ 除式 × 商式 ＋ 餘式</text>' +
+      '<text x="170" y="168" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">停止條件：餘式次數 ＜ 除式次數（或餘式 ＝ 0）</text>' +
+      '<circle class="vh-dot" cx="318" cy="130" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="134" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g8-math:2'] = {
+  title: '點點看：平方根意義、正負根與數線定位',
+  def: 'geo',
+  spots: {
+    geo: ['幾何意義：正方形面積 2 → 邊長 √2 ≈ 1.414', '若正方形面積為 a（a＞0），則邊長為 √a。√2 介於 1 與 2 之間（因為 1² ＝ 1 ＜ 2 ＜ 4 ＝ 2²），可用十分逼近法求近似值。'],
+    sign: ['必考區別：9 的平方根（±3）vs √9（＝ 3）', '文字問「a 的平方根」有正負兩個（±√a）；符號「√a」本身只代表正的那一個（算術平方根），所以 √9 ＝ 3，不可寫 ±3！'],
+    abs: ['根號去平方：√(a²) ＝ |a|（記得加絕對值）', '平方再開根號結果必為非負數！例如 √((-5)²) ＝ |-5| ＝ 5，而不是 -5。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="平方根與數線近似值圖解">' +
+    '<g class="vh" data-spot="geo">' +
+      '<rect x="18" y="18" width="66" height="66" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="51" y="55" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">面積＝2</text>' +
+      '<text x="51" y="100" text-anchor="middle" font-size="11.5" font-weight="700" fill="#20509e">邊長 √2</text>' +
+      '<line x1="108" y1="74" x2="320" y2="74" stroke="#64748b" stroke-width="2"/>' +
+      '<circle cx="130" cy="74" r="4" fill="#22304d"/><text x="130" y="94" text-anchor="middle" font-size="11" fill="#22304d">1</text>' +
+      '<circle cx="204" cy="74" r="5.5" fill="#d6455b"/><text x="204" y="60" text-anchor="middle" font-size="11.5" font-weight="800" fill="#a32418">√2 ≈ 1.414</text>' +
+      '<circle cx="295" cy="74" r="4" fill="#22304d"/><text x="295" y="94" text-anchor="middle" font-size="11" fill="#22304d">2</text>' +
+      '<circle class="vh-dot" cx="96" cy="24" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="96" y="28" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="sign">' +
+      '<rect x="12" y="114" width="152" height="72" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="88" y="136" text-anchor="middle" font-size="12" font-weight="800" fill="#a32418">平方根 vs 根號值</text>' +
+      '<text x="88" y="156" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">9 的平方根 ＝ ±3</text>' +
+      '<text x="88" y="174" text-anchor="middle" font-size="11" font-weight="800" fill="#a32418">√9 ＝ 3（非 ±3）</text>' +
+      '<circle class="vh-dot" cx="154" cy="122" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="126" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="abs">' +
+      '<rect x="176" y="114" width="152" height="72" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="252" y="136" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">平方開根號</text>' +
+      '<text x="252" y="156" text-anchor="middle" font-size="11.5" font-weight="800" fill="#22304d">√(a²) ＝ |a|</text>' +
+      '<text x="252" y="174" text-anchor="middle" font-size="10.5" fill="#5a6a8a">例：√((-5)²) ＝ 5</text>' +
+      '<circle class="vh-dot" cx="318" cy="122" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="126" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g8-math:3'] = {
+  title: '點點看：最簡根式化簡與分母有理化',
+  def: 'simp',
+  spots: {
+    simp: ['化為最簡根式：成對質因數移出根號外', '先把根號內的數質因數分解，每「2 個相同質因數」就可移出根號外變 1 個。例：√12 ＝ √(2²×3) ＝ 2√3。'],
+    add: ['根式加減：只能合併「同類方根」', '乘除可以直接把根號內數字相乘除；但加減必須化簡成同類方根才能合併係數（如 2√3 ＋ 5√3 ＝ 7√3，√2＋√3 不可相加）。'],
+    rat: ['分母有理化：單項乘自己，兩項乘共軛', '分母是 √a，上下同乘 √a；分母是 (√a － √b)，上下同乘 (√a ＋ √b)，利用平方差公式 (a－b) 把分母根號消掉！']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="根式化簡與分母有理化圖解">' +
+    '<g class="vh" data-spot="simp">' +
+      '<rect x="12" y="14" width="152" height="86" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">最簡根式化簡</text>' +
+      '<text x="88" y="58" text-anchor="middle" font-size="12" font-weight="700" fill="#22304d">√12 ＝ √(2² × 3)</text>' +
+      '<text x="88" y="80" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">＝ 2√3</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="add">' +
+      '<rect x="176" y="14" width="152" height="86" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="252" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0d5c42">同類方根才能加減</text>' +
+      '<text x="252" y="58" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">2√3 ＋ 5√3 ＝ 7√3</text>' +
+      '<text x="252" y="80" text-anchor="middle" font-size="11" fill="#a32418">√2 ＋ √3 ≠ √5（禁！）</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="rat">' +
+      '<rect x="12" y="112" width="316" height="74" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="170" y="134" text-anchor="middle" font-size="12.5" font-weight="800" fill="#8a4d00">分母有理化（利用平方差消去分母根號）</text>' +
+      '<text x="170" y="160" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">1 / (√3－√2) × (√3＋√2) / (√3＋√2) ＝ √3＋√2</text>' +
+      '<circle class="vh-dot" cx="318" cy="120" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="124" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g8-math:4'] = {
+  title: '點點看：畢氏定理直角三角形與兩點距離',
+  def: 'pyth',
+  spots: {
+    pyth: ['畢氏定理：兩股平方和 ＝ 斜邊平方（a² ＋ b² ＝ c²）', '直角三角形最長的邊是「斜邊 c」，夾直角的兩邊是「股 a、b」。以三邊往外作正方形，兩股面積和等於斜邊面積！'],
+    tri: ['必背畢氏數組：3-4-5、5-12-13、7-24-25、8-15-17', '記熟這四組常見整數邊長與其倍數（如 6-8-10），計算速度立刻翻倍！特別注意題目給的兩邊是否包含斜邊。'],
+    dist: ['坐標平面兩點距離：d ＝ √((x₁－x₂)² ＋ (y₁－y₂)²)', '把兩點連線當作直角三角形的斜邊，水平差 Δx 與鉛直差 Δy 當作兩股，直接套用畢氏定理求出距離！']
+  },
+  svg: '<svg viewBox="0 0 340 205" role="img" aria-label="畢氏定理與坐標距離圖解">' +
+    '<g class="vh" data-spot="pyth">' +
+      '<rect x="26" y="42" width="42" height="68" fill="#dbeafe" stroke="#2d7ff9" stroke-width="1.5"/>' +
+      '<text x="47" y="80" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">a²</text>' +
+      '<rect x="68" y="110" width="90" height="40" fill="#d1fae5" stroke="#159a6c" stroke-width="1.5"/>' +
+      '<text x="113" y="135" text-anchor="middle" font-size="11" font-weight="800" fill="#0d5c42">b²</text>' +
+      '<polygon points="68,42 68,110 158,110" fill="#fff3d6" stroke="#b97e00" stroke-width="2.5"/>' +
+      '<rect x="68" y="98" width="12" height="12" fill="none" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="126" y="68" font-size="12" font-weight="800" fill="#a32418">c（斜邊）</text>' +
+      '<text x="95" y="176" text-anchor="middle" font-size="12" font-weight="800" fill="#22304d">a² ＋ b² ＝ c²</text>' +
+      '<circle class="vh-dot" cx="152" cy="36" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="152" y="40" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="tri">' +
+      '<rect x="184" y="16" width="144" height="78" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="256" y="38" text-anchor="middle" font-size="12" font-weight="800" fill="#a32418">常見畢氏數組</text>' +
+      '<text x="256" y="58" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">3-4-5 ｜ 5-12-13</text>' +
+      '<text x="256" y="76" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">7-24-25 ｜ 8-15-17</text>' +
+      '<circle class="vh-dot" cx="318" cy="24" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="28" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="dist">' +
+      '<rect x="184" y="106" width="144" height="82" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="256" y="128" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">坐標兩點距離</text>' +
+      '<text x="256" y="150" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">d ＝ √(Δx² ＋ Δy²)</text>' +
+      '<text x="256" y="170" text-anchor="middle" font-size="10.5" fill="#5a6a8a">橫差與直差當兩股</text>' +
+      '<circle class="vh-dot" cx="318" cy="114" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="118" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g8-math:5'] = {
+  title: '點點看：因式分解第一招——提公因式與公式法',
+  def: 'gcf',
+  spots: {
+    gcf: ['第一步永遠先「提公因式」', '把每一項共有的數字或字母因式（含符號）提出到括號外。若兩項只差一個負號，如 (b－a) ＝ -(a－b)，先變號再提！'],
+    group: ['四項式：分組提公因式', '當四項沒有共同因式時，試著「兩兩分組」或「三一分組（湊完全平方再平方差）」，分組後就會出現新的公因式。'],
+    form: ['逆用乘法公式：平方差與完全平方式', '兩項相減且皆為平方 → 用平方差 a²－b² ＝ (a＋b)(a－b)；三項頭尾為平方且中間是 ±2ab → 用完全平方式 (a±b)²。']
+  },
+  svg: '<svg viewBox="0 0 340 195" role="img" aria-label="提公因式與公式法因式分解圖解">' +
+    '<g class="vh" data-spot="gcf">' +
+      '<rect x="12" y="14" width="316" height="58" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="170" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">Step 1：先提公因式（注意 (b－a) ＝ -(a－b) 變號）</text>' +
+      '<text x="170" y="56" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">x(a－b) ＋ y(b－a) ＝ (a－b)(x－y)</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="group">' +
+      '<rect x="12" y="84" width="152" height="96" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="88" y="106" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0d5c42">四項分組分解</text>' +
+      '<text x="88" y="130" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">ab＋ac ＋ bd＋cd</text>' +
+      '<text x="88" y="150" text-anchor="middle" font-size="11" font-weight="800" fill="#0d5c42">＝ (a＋d)(b＋c)</text>' +
+      '<text x="88" y="168" text-anchor="middle" font-size="10" fill="#5a6a8a">二二分組或三一分組</text>' +
+      '<circle class="vh-dot" cx="154" cy="92" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="96" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="form">' +
+      '<rect x="176" y="84" width="152" height="96" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="252" y="106" text-anchor="middle" font-size="12.5" font-weight="800" fill="#8a4d00">逆用乘法公式</text>' +
+      '<text x="252" y="130" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">a²－b² ＝ (a＋b)(a－b)</text>' +
+      '<text x="252" y="150" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">a²±2ab＋b² ＝ (a±b)²</text>' +
+      '<text x="252" y="168" text-anchor="middle" font-size="10" fill="#5a6a8a">記得分解到不能再分</text>' +
+      '<circle class="vh-dot" cx="318" cy="92" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="96" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g8-math:6'] = {
+  title: '點點看：十字交乘法分解 x² － 5x ＋ 6',
+  def: 'cross',
+  spots: {
+    split: ['拆頭拆尾：左欄乘出二次項，右欄乘出常數項', '二次項係數拆成直排（x × x ＝ x²），常數項拆成直排（(-2) × (-3) ＝ +6）。注意常數為正時，兩數「同正或同負」！'],
+    cross: ['交叉相乘再相加 ＝ 中間一次項', '斜對角相乘：(-3x) ＋ (-2x) ＝ -5x，剛好等於中間的一次項！若不等於，就換另一組因數或交換上下位置再試。'],
+    write: ['橫著寫出答案：(x － 2)(x － 3)', '驗算成功後，記住口訣「交叉相乘、橫著寫」！上排橫寫 (x－2)，下排橫寫 (x－3)。']
+  },
+  svg: '<svg viewBox="0 0 340 200" role="img" aria-label="十字交乘法圖解">' +
+    '<text x="170" y="24" text-anchor="middle" font-size="14" font-weight="800" fill="#22304d">分解：x² － 5x ＋ 6</text>' +
+    '<g class="vh" data-spot="split">' +
+      '<rect x="52" y="42" width="46" height="90" rx="8" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="75" y="70" text-anchor="middle" font-size="16" font-weight="800" fill="#20509e">x</text>' +
+      '<text x="75" y="114" text-anchor="middle" font-size="16" font-weight="800" fill="#20509e">x</text>' +
+      '<rect x="172" y="42" width="54" height="90" rx="8" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="199" y="70" text-anchor="middle" font-size="16" font-weight="800" fill="#0d5c42">－2</text>' +
+      '<text x="199" y="114" text-anchor="middle" font-size="16" font-weight="800" fill="#0d5c42">－3</text>' +
+      '<circle class="vh-dot" cx="56" cy="46" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="56" y="50" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="cross">' +
+      '<line x1="98" y1="66" x2="172" y2="108" stroke="#d6455b" stroke-width="2.5"/>' +
+      '<line x1="98" y1="108" x2="172" y2="66" stroke="#d6455b" stroke-width="2.5"/>' +
+      '<rect x="240" y="54" width="88" height="66" rx="8" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="284" y="76" text-anchor="middle" font-size="11.5" font-weight="700" fill="#a32418">(-3x)+(-2x)</text>' +
+      '<text x="284" y="102" text-anchor="middle" font-size="13" font-weight="800" fill="#a32418">＝ －5x ✓</text>' +
+      '<circle class="vh-dot" cx="320" cy="60" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="320" y="64" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="write">' +
+      '<rect x="42" y="146" width="256" height="40" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="170" y="171" text-anchor="middle" font-size="13" font-weight="800" fill="#8a4d00">橫著寫結果：(x － 2)(x － 3)</text>' +
+      '<circle class="vh-dot" cx="290" cy="152" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="290" y="156" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g8-math:7'] = {
+  title: '點點看：解一元二次方程式（因式分解與配方法）',
+  def: 'comp',
+  spots: {
+    zero: ['因式分解法：先移項使右邊為 0（A · B ＝ 0）', '兩數相乘為 0，則至少有一數為 0（A ＝ 0 或 B ＝ 0）。千萬不可兩邊同時約掉含有 x 的因式，否則會漏掉根！'],
+    comp: ['配方法幾何意義：補上「一次項係數一半的平方」', '把 x² ＋ 6x 分成 x² 與兩個 3x 的長條，右下角缺一塊 3×3 ＝ 9！左右同加 (6/2)² ＝ 9，就能配成 (x＋3)²。'],
+    root: ['開平方法：(x ＋ p)² ＝ k → x ＋ p ＝ ±√k', '配成完全平方後，等號兩邊開平方根，記得右邊要加上「±」兩個正負根！若 k ＜ 0 則無實數解。']
+  },
+  svg: '<svg viewBox="0 0 340 202" role="img" aria-label="配方法幾何拼補與因式分解圖解">' +
+    '<g class="vh" data-spot="comp">' +
+      '<rect x="18" y="20" width="76" height="76" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="56" y="63" text-anchor="middle" font-size="14" font-weight="800" fill="#20509e">x²</text>' +
+      '<rect x="94" y="20" width="38" height="76" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="113" y="63" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">3x</text>' +
+      '<rect x="18" y="96" width="76" height="38" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="56" y="120" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">3x</text>' +
+      '<rect x="94" y="96" width="38" height="38" fill="#fff3d6" stroke="#e08a00" stroke-width="2" stroke-dasharray="4 2"/>' +
+      '<text x="113" y="120" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">＋9</text>' +
+      '<text x="75" y="156" text-anchor="middle" font-size="11.5" font-weight="800" fill="#8a4d00">補 (6÷2)² ＝ 9</text>' +
+      '<circle class="vh-dot" cx="128" cy="24" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="128" y="28" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="zero">' +
+      '<rect x="164" y="18" width="164" height="78" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="246" y="40" text-anchor="middle" font-size="12.5" font-weight="800" fill="#a32418">因式分解法</text>' +
+      '<text x="246" y="62" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">A · B ＝ 0 → A=0 或 B=0</text>' +
+      '<text x="246" y="82" text-anchor="middle" font-size="10.5" fill="#5a6a8a">禁隨意消去含 x 因式</text>' +
+      '<circle class="vh-dot" cx="318" cy="26" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="30" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="root">' +
+      '<rect x="164" y="108" width="164" height="78" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="246" y="130" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0d5c42">開平方求兩根</text>' +
+      '<text x="246" y="152" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">(x＋3)² ＝ 16</text>' +
+      '<text x="246" y="172" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0d5c42">x＋3 ＝ ±4 → x＝1,-7</text>' +
+      '<circle class="vh-dot" cx="318" cy="116" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="120" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g8-math:8'] = {
+  title: '點點看：公式解與判別式 b² － 4ac 三種解',
+  def: 'form',
+  spots: {
+    form: ['萬用公式解：x ＝ (-b ± √(b² － 4ac)) / 2a', '將方程式整理成 ax² ＋ bx ＋ c ＝ 0（a ≠ 0）後直接代入係數 a、b、c，任何一元二次方程式都能解！'],
+    disc: ['判別式 D ＝ b² － 4ac 決定根的個數', 'D ＞ 0：兩相異實根；D ＝ 0：兩相等實根（重根，x ＝ -b/2a）；D ＜ 0：無實數解（根號內為負）。'],
+    app: ['應用問題：算出答案後一定要檢驗「合理性」', '長度、人數、年齡不能為負數；圍牆或道路寬度不能大於原本總長！不合題意的根必須捨去。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="一元二次公式解與判別式圖解">' +
+    '<g class="vh" data-spot="form">' +
+      '<rect x="12" y="14" width="316" height="64" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="170" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">一元二次方程式公式解（ax²＋bx＋c ＝ 0）</text>' +
+      '<text x="170" y="58" text-anchor="middle" font-size="13.5" font-weight="800" fill="#22304d">x ＝ [ －b ± √(b² － 4ac) ] / 2a</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="disc">' +
+      '<rect x="12" y="88" width="316" height="58" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="170" y="108" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">判別式 D ＝ b² － 4ac</text>' +
+      '<text x="64" y="132" text-anchor="middle" font-size="11" font-weight="700" fill="#20509e">D＞0：兩相異根</text>' +
+      '<text x="170" y="132" text-anchor="middle" font-size="11" font-weight="700" fill="#8a4d00">D＝0：重根</text>' +
+      '<text x="276" y="132" text-anchor="middle" font-size="11" font-weight="700" fill="#a32418">D＜0：無實解</text>' +
+      '<circle class="vh-dot" cx="318" cy="96" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="100" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="app">' +
+      '<rect x="12" y="156" width="316" height="32" rx="8" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="170" y="177" text-anchor="middle" font-size="11.5" font-weight="800" fill="#a32418">應用題必做：驗算合理性（邊長／人數不可為負）</text>' +
+      '<circle class="vh-dot" cx="318" cy="162" r="8" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="166" text-anchor="middle" font-size="10.5" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g8-math:9'] = {
+  title: '點點看：等差數列階梯與等差級數梯形公式',
+  def: 'seq',
+  spots: {
+    seq: ['等差數列：aₙ ＝ a₁ ＋ (n － 1)d', '每往後一項就固定加上公差 d（d 可正可負可為 0）。從第 1 項走到第 n 項，總共跨了 (n － 1) 步！'],
+    mid: ['等差中項：若 a, b, c 成等差，則 b ＝ (a ＋ c) / 2', '中間項等於前後兩項的平均數！利用等差中項，對稱相加的兩項和都相等（如 a₁＋aₙ ＝ a₂＋aₙ₋₁）。'],
+    sum: ['等差級數和：Sₙ ＝ n(a₁ ＋ aₙ) / 2', '把階梯倒過來拼成一個長方形（或想成梯形面積）：上底 a₁、下底 aₙ、高 n，乘起來除以 2！']
+  },
+  svg: '<svg viewBox="0 0 340 202" role="img" aria-label="等差數列與等差級數圖解">' +
+    '<g class="vh" data-spot="seq">' +
+      '<rect x="20" y="96" width="34" height="22" fill="#dbeafe" stroke="#2d7ff9" stroke-width="1.5"/>' +
+      '<rect x="58" y="76" width="34" height="42" fill="#dbeafe" stroke="#2d7ff9" stroke-width="1.5"/>' +
+      '<rect x="96" y="56" width="34" height="62" fill="#dbeafe" stroke="#2d7ff9" stroke-width="1.5"/>' +
+      '<rect x="134" y="36" width="34" height="82" fill="#dbeafe" stroke="#2d7ff9" stroke-width="1.5"/>' +
+      '<text x="37" y="134" text-anchor="middle" font-size="11" font-weight="700" fill="#20509e">a₁</text>' +
+      '<text x="75" y="134" text-anchor="middle" font-size="11" font-weight="700" fill="#20509e">a₂</text>' +
+      '<text x="113" y="134" text-anchor="middle" font-size="11" font-weight="700" fill="#20509e">a₃</text>' +
+      '<text x="151" y="134" text-anchor="middle" font-size="11" font-weight="700" fill="#20509e">a₄</text>' +
+      '<text x="94" y="24" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">每階固定 ＋d</text>' +
+      '<circle class="vh-dot" cx="158" cy="24" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="158" y="28" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="mid">' +
+      '<rect x="184" y="16" width="144" height="72" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="256" y="38" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">等差中項</text>' +
+      '<text x="256" y="60" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">b ＝ (a ＋ c) / 2</text>' +
+      '<text x="256" y="78" text-anchor="middle" font-size="10.5" fill="#5a6a8a">頭尾對稱和相等</text>' +
+      '<circle class="vh-dot" cx="318" cy="24" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="28" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="sum">' +
+      '<rect x="184" y="98" width="144" height="88" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="256" y="120" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">等差級數和</text>' +
+      '<text x="256" y="142" text-anchor="middle" font-size="11.5" font-weight="800" fill="#22304d">Sₙ ＝ n(a₁＋aₙ) / 2</text>' +
+      '<text x="256" y="164" text-anchor="middle" font-size="10.5" fill="#5a6a8a">＝ n × 中間項(奇數項)</text>' +
+      '<circle class="vh-dot" cx="318" cy="106" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="110" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g8-math:10'] = {
+  title: '點點看：線型函數 y ＝ ax ＋ b 與斜率方向',
+  def: 'pos',
+  spots: {
+    pos: ['a ＞ 0：直線由左下往右上爬升', 'x 每增加 1，y 就增加 a。b 是與 y 軸的交點 (0, b)；若 b ＝ 0，直線通過原點 (0, 0)。'],
+    neg: ['a ＜ 0：直線由左上往右下下降', 'a 為負數時，x 越大、y 反而越小（遞減）。將兩組已知點代入 y ＝ ax ＋ b 解聯立，即可求直線方程式。'],
+    constf: ['a ＝ 0：常數函數 y ＝ b（水平線）', '不論 x 是多少，y 永遠等於 b，圖形是一條平行 x 軸的水平線。']
+  },
+  svg: '<svg viewBox="0 0 340 200" role="img" aria-label="線型函數圖形斜率方向圖解">' +
+    '<line x1="28" y1="100" x2="176" y2="100" stroke="#94a3b8" stroke-width="1.5"/>' +
+    '<line x1="102" y1="20" x2="102" y2="180" stroke="#94a3b8" stroke-width="1.5"/>' +
+    '<text x="172" y="114" font-size="11" fill="#64748b">x</text><text x="108" y="28" font-size="11" fill="#64748b">y</text>' +
+    '<g class="vh" data-spot="pos">' +
+      '<line x1="42" y1="158" x2="162" y2="38" stroke="#2d7ff9" stroke-width="3"/>' +
+      '<rect x="190" y="16" width="138" height="50" rx="8" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="259" y="37" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">a ＞ 0（右上斜）</text>' +
+      '<text x="259" y="55" text-anchor="middle" font-size="10.5" fill="#22304d">x 增 y 增・交 y 軸 (0,b)</text>' +
+      '<circle class="vh-dot" cx="318" cy="24" r="8" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="28" text-anchor="middle" font-size="10.5" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="neg">' +
+      '<line x1="42" y1="42" x2="162" y2="162" stroke="#d6455b" stroke-width="3"/>' +
+      '<rect x="190" y="76" width="138" height="50" rx="8" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="259" y="97" text-anchor="middle" font-size="12" font-weight="800" fill="#a32418">a ＜ 0（右下斜）</text>' +
+      '<text x="259" y="115" text-anchor="middle" font-size="10.5" fill="#22304d">x 增 y 減・兩點定一直線</text>' +
+      '<circle class="vh-dot" cx="318" cy="84" r="8" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="88" text-anchor="middle" font-size="10.5" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="constf">' +
+      '<line x1="36" y1="68" x2="168" y2="68" stroke="#159a6c" stroke-width="2.5" stroke-dasharray="6 3"/>' +
+      '<rect x="190" y="136" width="138" height="50" rx="8" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="259" y="157" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">a ＝ 0（水平線）</text>' +
+      '<text x="259" y="175" text-anchor="middle" font-size="10.5" fill="#22304d">常數函數 y ＝ b</text>' +
+      '<circle class="vh-dot" cx="318" cy="144" r="8" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="148" text-anchor="middle" font-size="10.5" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g8-math:11'] = {
+  title: '點點看：三角形全等性質與平行四邊形',
+  def: 'cong',
+  spots: {
+    cong: ['五大三角形全等性質：SSS、SAS、ASA、AAS、RHS', '注意：「SSA」與「AAA」不能保證全等！RHS 專指直角三角形的「斜邊(H)與一股(S)相等」。'],
+    ineq: ['三角形邊角關係：兩邊和大於第三邊・大邊對大角', '任意兩邊長之和必大於第三邊（|a－b| ＜ c ＜ a＋b）；同一三角形內，較大的邊對著較大的角。'],
+    para: ['平行四邊形四大性質：對邊、對角、對角線', '對邊平行且等長；對角相等、鄰角互補；兩條對角線「互相平分」（但不一定相等或垂直！）。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="三角形全等與平行四邊形圖解">' +
+    '<g class="vh" data-spot="cong">' +
+      '<polygon points="30,86 78,24 126,86" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="78" y="72" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">全等</text>' +
+      '<text x="78" y="104" text-anchor="middle" font-size="10.5" font-weight="800" fill="#20509e">SSS/SAS/ASA/AAS/RHS</text>' +
+      '<text x="78" y="120" text-anchor="middle" font-size="10" fill="#a32418">禁 SSA・AAA</text>' +
+      '<circle class="vh-dot" cx="122" cy="28" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="122" y="32" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="ineq">' +
+      '<rect x="12" y="132" width="152" height="54" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="88" y="153" text-anchor="middle" font-size="11.5" font-weight="800" fill="#8a4d00">邊角關係</text>' +
+      '<text x="88" y="172" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">兩邊和＞第三邊・大邊對大角</text>' +
+      '<circle class="vh-dot" cx="154" cy="140" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="144" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="para">' +
+      '<rect x="176" y="16" width="152" height="170" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<polygon points="212,48 308,48 290,98 194,98" fill="#fff" stroke="#159a6c" stroke-width="2"/>' +
+      '<line x1="212" y1="48" x2="290" y2="98" stroke="#159a6c" stroke-width="1.2" stroke-dasharray="4 2"/>' +
+      '<line x1="308" y1="48" x2="194" y2="98" stroke="#159a6c" stroke-width="1.2" stroke-dasharray="4 2"/>' +
+      '<text x="252" y="122" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">平行四邊形</text>' +
+      '<text x="252" y="142" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">對邊等長平行・對角相等</text>' +
+      '<text x="252" y="160" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0d5c42">對角線互相平分</text>' +
+      '<circle class="vh-dot" cx="318" cy="24" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="28" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
