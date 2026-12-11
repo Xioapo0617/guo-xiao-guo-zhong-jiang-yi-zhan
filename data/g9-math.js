@@ -411,3 +411,404 @@ window.UNIT_DATA9.math = [
     ]
   }
 ];
+
+
+window.VISUALS = window.VISUALS || {};
+
+window.VISUALS['g9-math:0'] = {
+  title: '點點看：平行線截比例線段與連比例',
+  def: 'side',
+  spots: {
+    side: ['兩腰截線段成比例：AD : DB ＝ AE : EC', '在 △ABC 中，若 DE // BC，則左右兩邊被截出的線段成比例（上段比下段 ＝ 上段比下段，或上段比全段 ＝ 上段比全段）。'],
+    base: ['底邊平行線比例（A 字型）：AD : AB ＝ DE : BC', '算中間平行線 DE 長度時，必須用「小三角形的腰 : 大三角形的腰 ＝ DE : BC」，千萬不能用 AD : DB！'],
+    chain: ['連比例化簡：a : b 與 b : c 合併為 a : b : c', '找出共同項 b 的最小公倍數，將兩組比同時擴分對齊後再合併（例如 2:3 與 4:5 → 8:12:15）。']
+  },
+  svg: '<svg viewBox="0 0 340 200" role="img" aria-label="平行線截比例線段圖解">' +
+    '<g class="vh" data-spot="side">' +
+      '<polygon points="95,22 26,162 164,162" fill="#eef4fd" stroke="#2d7ff9" stroke-width="2.2"/>' +
+      '<line x1="56" y1="100" x2="134" y2="100" stroke="#d63a2f" stroke-width="2.5"/>' +
+      '<text x="95" y="16" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">A</text>' +
+      '<text x="16" y="170" font-size="12" font-weight="800" fill="#20509e">B</text>' +
+      '<text x="168" y="170" font-size="12" font-weight="800" fill="#20509e">C</text>' +
+      '<text x="42" y="102" font-size="12" font-weight="800" fill="#d63a2f">D</text>' +
+      '<text x="140" y="102" font-size="12" font-weight="800" fill="#d63a2f">E</text>' +
+      '<text x="95" y="184" text-anchor="middle" font-size="11" font-weight="700" fill="#20509e">AD:DB = AE:EC</text>' +
+      '<circle class="vh-dot" cx="152" cy="30" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="152" y="34" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="base">' +
+      '<rect x="184" y="14" width="144" height="82" rx="10" fill="#fee2e2" stroke="#d63a2f" stroke-width="2"/>' +
+      '<text x="256" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#a32418">求平行底邊 DE</text>' +
+      '<text x="256" y="56" text-anchor="middle" font-size="12" font-weight="700" fill="#22304d">AD : AB ＝ DE : BC</text>' +
+      '<text x="256" y="78" text-anchor="middle" font-size="10.5" fill="#a32418">要用「上段：全腰」</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="chain">' +
+      '<rect x="184" y="106" width="144" height="82" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="256" y="126" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">連比例合併</text>' +
+      '<text x="256" y="148" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">a:b=2:3, b:c=4:5</text>' +
+      '<text x="256" y="170" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0d5c42">→ a:b:c = 8:12:15</text>' +
+      '<circle class="vh-dot" cx="318" cy="114" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="118" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-math:1'] = {
+  title: '點點看：相似三角形三大判定（AA、SAS、SSS）',
+  def: 'aa',
+  spots: {
+    aa: ['AA 相似：兩組對應角相等（最常考！）', '只要兩個三角形有兩組內角分別相等，第三角必相等，即構成相似（如平行線內錯角、對頂角＋共用角）。'],
+    sas: ['SAS 相似：兩組對應邊成比例，且「夾角」相等', '注意！相等的角必須夾在成比例的兩邊中間（如 AB:DE = AC:DF 且 ∠A = ∠D），SSA 不一定相似。'],
+    sss: ['SSS 相似：三組對應邊皆成比例', '若 AB:DE = BC:EF = AC:DF = k，則兩三角形相似，對應角亦相等。']
+  },
+  svg: '<svg viewBox="0 0 340 195" role="img" aria-label="相似三角形AA SAS SSS判定圖解">' +
+    '<g class="vh" data-spot="aa">' +
+      '<rect x="12" y="14" width="98" height="166" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="61" y="34" text-anchor="middle" font-size="13" font-weight="800" fill="#20509e">AA 相似</text>' +
+      '<polygon points="61,50 28,95 94,95" fill="#fff" stroke="#2d7ff9" stroke-width="1.8"/>' +
+      '<path d="M36,95 A8,8 0 0,0 32,88" fill="none" stroke="#d63a2f" stroke-width="2"/>' +
+      '<path d="M86,95 A8,8 0 0,1 90,88" fill="none" stroke="#159a6c" stroke-width="2"/>' +
+      '<polygon points="61,110 38,142 84,142" fill="#fff" stroke="#2d7ff9" stroke-width="1.8"/>' +
+      '<text x="61" y="166" text-anchor="middle" font-size="11" font-weight="700" fill="#20509e">兩組角相等</text>' +
+      '<circle class="vh-dot" cx="98" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="98" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="sas">' +
+      '<rect x="121" y="14" width="98" height="166" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="170" y="34" text-anchor="middle" font-size="13" font-weight="800" fill="#0d5c42">SAS 相似</text>' +
+      '<polygon points="170,50 138,95 202,95" fill="#fff" stroke="#159a6c" stroke-width="1.8"/>' +
+      '<line x1="170" y1="50" x2="138" y2="95" stroke="#d63a2f" stroke-width="2.5"/>' +
+      '<line x1="138" y1="95" x2="202" y2="95" stroke="#d63a2f" stroke-width="2.5"/>' +
+      '<polygon points="170,110 148,142 192,142" fill="#fff" stroke="#159a6c" stroke-width="1.8"/>' +
+      '<text x="170" y="166" text-anchor="middle" font-size="11" font-weight="700" fill="#0d5c42">兩邊成比例+夾角</text>' +
+      '<circle class="vh-dot" cx="207" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="207" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="sss">' +
+      '<rect x="230" y="14" width="98" height="166" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="279" y="34" text-anchor="middle" font-size="13" font-weight="800" fill="#8a4d00">SSS 相似</text>' +
+      '<polygon points="279,50 246,95 312,95" fill="#fff" stroke="#e08a00" stroke-width="2.2"/>' +
+      '<text x="279" y="84" text-anchor="middle" font-size="10.5" font-weight="700" fill="#8a4d00">邊長×k</text>' +
+      '<polygon points="279,110 256,142 302,142" fill="#fff" stroke="#e08a00" stroke-width="2.2"/>' +
+      '<text x="279" y="166" text-anchor="middle" font-size="11" font-weight="700" fill="#8a4d00">三邊皆成比例</text>' +
+      '<circle class="vh-dot" cx="316" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="316" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-math:2'] = {
+  title: '點點看：相似三角形面積比與測量應用',
+  def: 'area',
+  spots: {
+    area: ['面積比 ＝ 對應邊長的「平方比」（k²）', '若兩個相似三角形對應邊長比為 1 : 2，則周長比與對應高比皆為 1 : 2，但面積比為 1² : 2² ＝ 1 : 4！'],
+    shadow: ['日光測高：物高比 ＝ 影長比（AA 相似）', '同一時間陽光平行照射，人與影子構成的直角三角形，和樹與影子構成的直角三角形相似，故「人高 : 樹高 ＝ 人影 : 樹影」。'],
+    diff: ['同高不同底的三角形：面積比 ＝ 底邊比', '注意區分！若兩個三角形「不是相似」，而是共頂點、底在同一直線上（同高），則面積比直接等於「底邊比」，不是平方比。']
+  },
+  svg: '<svg viewBox="0 0 340 195" role="img" aria-label="相似三角形面積比與測高圖解">' +
+    '<g class="vh" data-spot="area">' +
+      '<rect x="12" y="14" width="152" height="114" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">相似：面積比 ＝ 邊長平方比</text>' +
+      '<polygon points="44,82 28,112 60,112" fill="#93c5fd" stroke="#20509e" stroke-width="1.5"/>' +
+      '<text x="44" y="106" text-anchor="middle" font-size="10" font-weight="700" fill="#20509e">1</text>' +
+      '<polygon points="116,52 84,112 148,112" fill="#60a5fa" stroke="#20509e" stroke-width="1.5"/>' +
+      '<text x="116" y="96" text-anchor="middle" font-size="11" font-weight="800" fill="#fff">面積 4</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="shadow">' +
+      '<rect x="176" y="14" width="152" height="114" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="252" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">日影測高（AA 相似）</text>' +
+      '<line x1="196" y1="112" x2="314" y2="112" stroke="#0d5c42" stroke-width="2"/>' +
+      '<line x1="204" y1="54" x2="204" y2="112" stroke="#159a6c" stroke-width="4"/>' +
+      '<line x1="204" y1="54" x2="254" y2="112" stroke="#e08a00" stroke-width="1.5" stroke-dasharray="3,2"/>' +
+      '<line x1="274" y1="84" x2="274" y2="112" stroke="#2d7ff9" stroke-width="3"/>' +
+      '<line x1="274" y1="84" x2="300" y2="112" stroke="#e08a00" stroke-width="1.5" stroke-dasharray="3,2"/>' +
+      '<text x="252" y="50" font-size="10" fill="#8a4d00">陽光平行</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="diff">' +
+      '<rect x="12" y="138" width="316" height="46" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="170" y="158" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">易錯區分：同高不同底三角形 → 面積比 ＝ 底邊比（非平方比）</text>' +
+      '<text x="170" y="175" text-anchor="middle" font-size="10.5" fill="#22304d">相似形面積看「邊長平方比」；共頂點同高看「底邊比」</text>' +
+      '<circle class="vh-dot" cx="318" cy="146" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="150" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-math:3'] = {
+  title: '點點看：圓的切線性質與兩圓位置關係',
+  def: 'tan',
+  spots: {
+    tan: ['切線必垂直過切點的半徑（OP ⊥ L）', '圓心到切線的距離 d 剛好等於半徑 r。在幾何題中，看到切點就先連接圓心與切點，標上直角記號！'],
+    two: ['圓外一點兩切線等長（PA ＝ PB）', '從圓外一點 P 向圓做兩條切線，切點分別為 A、B，則切線段長 PA ＝ PB，且 OP 平分 ∠APB 與 ∠AOB。'],
+    circles: ['兩圓連心線長 d 與半徑 R、r 的關係', '外離：d > R+r；外切：d = R+r（3條公切線）；相交兩點：|R-r| < d < R+r；內切：d = |R-r|；內離：d < |R-r|。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="圓的切線性質與兩圓位置關係圖解">' +
+    '<g class="vh" data-spot="tan">' +
+      '<circle cx="78" cy="94" r="46" fill="#eef4fd" stroke="#2d7ff9" stroke-width="2.2"/>' +
+      '<circle cx="78" cy="94" r="3" fill="#20509e"/><text x="64" y="98" font-size="11" font-weight="800" fill="#20509e">O</text>' +
+      '<line x1="78" y1="94" x2="112" y2="62" stroke="#20509e" stroke-width="2"/>' +
+      '<line x1="86" y1="36" x2="144" y2="94" stroke="#d63a2f" stroke-width="2.5"/>' +
+      '<circle cx="112" cy="62" r="3.5" fill="#d63a2f"/><text x="118" y="56" font-size="11" font-weight="800" fill="#d63a2f">T</text>' +
+      '<text x="78" y="162" text-anchor="middle" font-size="11" font-weight="700" fill="#20509e">OT ⊥ 切線</text>' +
+      '<circle class="vh-dot" cx="136" cy="24" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="136" y="28" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="two">' +
+      '<rect x="164" y="14" width="164" height="84" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="246" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">圓外一點兩切線</text>' +
+      '<text x="246" y="56" text-anchor="middle" font-size="12" font-weight="800" fill="#22304d">PA ＝ PB</text>' +
+      '<text x="246" y="76" text-anchor="middle" font-size="10.5" fill="#0d5c42">且 ∠PAO = ∠PBO = 90°</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="circles">' +
+      '<rect x="164" y="106" width="164" height="80" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="246" y="126" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">兩圓位置（連心線 d）</text>' +
+      '<text x="246" y="146" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">外切 d = R+r（3公切線）</text>' +
+      '<text x="246" y="164" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">內切 d = |R-r|（1公切線）</text>' +
+      '<circle class="vh-dot" cx="318" cy="114" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="118" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-math:4'] = {
+  title: '點點看：圓心角、圓周角與圓內接四邊形',
+  def: 'inscribed',
+  spots: {
+    inscribed: ['圓周角 ＝ 所對弧度數的「一半」（＝ ½ 圓心角）', '若同弧對應圓心角為 100°，則圓周角為 50°；特別地，半圓所對的圓周角必為 90°（直角三角形斜邊即直徑）。'],
+    chord: ['弦切角 ＝ 所夾弧度數的「一半」', '切線與過切點的弦所夾的角叫弦切角，度數同樣等於所夾弧的一半，也等於該弧所對的圓周角。'],
+    quad: ['圓內接四邊形：對角互補（∠A + ∠C ＝ 180°）', '四個頂點都在圓周上時，兩組對角相加都等於 180°，且任一外角等於其內對角！']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="圓心角圓周角與圓內接四邊形圖解">' +
+    '<g class="vh" data-spot="inscribed">' +
+      '<circle cx="88" cy="98" r="64" fill="#eef4fd" stroke="#2d7ff9" stroke-width="2.2"/>' +
+      '<circle cx="88" cy="98" r="3" fill="#20509e"/><text x="74" y="102" font-size="11" font-weight="800" fill="#20509e">O</text>' +
+      '<polygon points="88,34 42,142 134,142" fill="none" stroke="#159a6c" stroke-width="2"/>' +
+      '<polyline points="42,142 88,98 134,142" fill="none" stroke="#d63a2f" stroke-width="2"/>' +
+      '<text x="88" y="64" text-anchor="middle" font-size="11" font-weight="800" fill="#159a6c">θ</text>' +
+      '<text x="88" y="122" text-anchor="middle" font-size="11" font-weight="800" fill="#d63a2f">2θ</text>' +
+      '<text x="88" y="180" text-anchor="middle" font-size="11" font-weight="700" fill="#20509e">圓周角 ＝ ½ 圓心角</text>' +
+      '<circle class="vh-dot" cx="148" cy="30" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="148" y="34" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="chord">' +
+      '<rect x="172" y="14" width="156" height="80" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="250" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">弦切角 &amp; 半圓圓周角</text>' +
+      '<text x="250" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">弦切角 ＝ ½ 所夾弧</text>' +
+      '<text x="250" y="76" text-anchor="middle" font-size="11" font-weight="700" fill="#d63a2f">半圓對的圓周角 ＝ 90°</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="quad">' +
+      '<rect x="172" y="104" width="156" height="80" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="250" y="124" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">圓內接四邊形</text>' +
+      '<text x="250" y="146" text-anchor="middle" font-size="11.5" font-weight="800" fill="#22304d">對角互補：∠A＋∠C＝180°</text>' +
+      '<text x="250" y="166" text-anchor="middle" font-size="10.5" fill="#0d5c42">外角 ＝ 內對角</text>' +
+      '<circle class="vh-dot" cx="318" cy="112" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="116" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-math:5'] = {
+  title: '點點看：三角形的外心（三邊中垂線交點）',
+  def: 'def',
+  spots: {
+    def: ['外心 O：三邊「中垂線」交點，外接圓圓心', '中垂線上任一點到兩端點等距，故外心到三頂點等距：OA ＝ OB ＝ OC ＝ 外接圓半徑 R。'],
+    pos: ['外心位置隨三角形形狀改變', '銳角三角形外心在「內部」；直角三角形外心在「斜邊中點」（R ＝ ½斜邊）；鈍角三角形外心在「外部」。'],
+    ang: ['外心夾角公式：∠BOC ＝ 2∠A（銳角時）', '因為圓心角是圓周角的兩倍！若為鈍角三角形且 ∠A 為鈍角，則 ∠BOC ＝ 360° － 2∠A。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="三角形外心與外接圓圖解">' +
+    '<g class="vh" data-spot="def">' +
+      '<circle cx="92" cy="96" r="64" fill="#eef4fd" stroke="#2d7ff9" stroke-width="2" stroke-dasharray="4,3"/>' +
+      '<polygon points="92,32 34,124 148,128" fill="#dbeafe" fill-opacity="0.6" stroke="#20509e" stroke-width="2"/>' +
+      '<line x1="92" y1="96" x2="92" y2="32" stroke="#d63a2f" stroke-width="1.8"/>' +
+      '<line x1="92" y1="96" x2="34" y2="124" stroke="#d63a2f" stroke-width="1.8"/>' +
+      '<line x1="92" y1="96" x2="148" y2="128" stroke="#d63a2f" stroke-width="1.8"/>' +
+      '<circle cx="92" cy="96" r="4.5" fill="#d63a2f"/><text x="98" y="92" font-size="11" font-weight="800" fill="#d63a2f">O</text>' +
+      '<text x="92" y="180" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">OA = OB = OC = R</text>' +
+      '<circle class="vh-dot" cx="152" cy="28" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="152" y="32" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="pos">' +
+      '<rect x="174" y="14" width="154" height="84" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="251" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">外心位置口訣</text>' +
+      '<text x="251" y="54" text-anchor="middle" font-size="11" fill="#22304d">銳角：內部 ｜ 鈍角：外部</text>' +
+      '<text x="251" y="74" text-anchor="middle" font-size="11" font-weight="800" fill="#0d5c42">直角：斜邊中點 (R=½c)</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="ang">' +
+      '<rect x="174" y="106" width="154" height="80" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="251" y="126" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">外心夾角公式</text>' +
+      '<text x="251" y="148" text-anchor="middle" font-size="11.5" font-weight="800" fill="#22304d">∠BOC ＝ 2∠A</text>' +
+      '<text x="251" y="168" text-anchor="middle" font-size="10.5" fill="#8a4d00">（鈍角時：360°－2∠A）</text>' +
+      '<circle class="vh-dot" cx="318" cy="114" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="118" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-math:6'] = {
+  title: '點點看：三角形的內心（I）與重心（G）比較',
+  def: 'incenter',
+  spots: {
+    incenter: ['內心 I：三角「角平分線」交點（內切圓圓心）', 'I 到三邊等距（＝內切圓半徑 r）。面積公式：△ABC ＝ ½ r(a+b+c)；直角三角形 r ＝ (兩股和－斜邊)/2；夾角 ∠BIC ＝ 90° + ½∠A。'],
+    centroid: ['重心 G：三「中線」交點（頂點連對邊中點）', '重心將每條中線分成「頂點 : 重心 : 中點 ＝ 2 : 1」（AG = 2GD）；三中線把三角形平分成 6 塊面積完全相等的小三角形！']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="三角形內心與重心比較圖解">' +
+    '<g class="vh" data-spot="incenter">' +
+      '<rect x="12" y="14" width="152" height="170" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="13" font-weight="800" fill="#20509e">內心 I（角平分線）</text>' +
+      '<polygon points="88,46 32,126 144,126" fill="#fff" stroke="#20509e" stroke-width="2"/>' +
+      '<circle cx="88" cy="100" r="26" fill="#bfdbfe" fill-opacity="0.6" stroke="#d63a2f" stroke-width="1.8"/>' +
+      '<circle cx="88" cy="100" r="3.5" fill="#d63a2f"/><text x="95" y="104" font-size="10.5" font-weight="800" fill="#d63a2f">I</text>' +
+      '<text x="88" y="148" text-anchor="middle" font-size="10.5" font-weight="700" fill="#20509e">面積 ＝ ½ r s（s為周長）</text>' +
+      '<text x="88" y="168" text-anchor="middle" font-size="10.5" font-weight="700" fill="#d63a2f">∠BIC ＝ 90° ＋ ½∠A</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="centroid">' +
+      '<rect x="176" y="14" width="152" height="170" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="252" y="34" text-anchor="middle" font-size="13" font-weight="800" fill="#0d5c42">重心 G（中線交點）</text>' +
+      '<polygon points="252,46 196,126 308,126" fill="#fff" stroke="#0d5c42" stroke-width="2"/>' +
+      '<line x1="252" y1="46" x2="252" y2="126" stroke="#159a6c" stroke-width="1.5"/>' +
+      '<line x1="196" y1="126" x2="280" y2="86" stroke="#159a6c" stroke-width="1.5"/>' +
+      '<line x1="308" y1="126" x2="224" y2="86" stroke="#159a6c" stroke-width="1.5"/>' +
+      '<circle cx="252" cy="99" r="3.5" fill="#e08a00"/><text x="259" y="96" font-size="10.5" font-weight="800" fill="#8a4d00">G</text>' +
+      '<text x="252" y="148" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0d5c42">頂點:G:中點 ＝ 2 : 1</text>' +
+      '<text x="252" y="168" text-anchor="middle" font-size="10.5" font-weight="700" fill="#8a4d00">三中線平分 6 等分面積</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-math:7'] = {
+  title: '點點看：二次函數拋物線頂點與平移 y = a(x-h)² + k',
+  def: 'vertex',
+  spots: {
+    vertex: ['頂點坐標 (h, k) 與對稱軸 x = h', '配方法化為 y = a(x - h)² + k 後，頂點就是 (h, k)（注意括號內變號、外面不變號！），對稱軸為鉛直線 x = h。'],
+    open: ['係數 a 決定開口方向與寬窄', 'a > 0 開口向上，頂點為「最小值」；a < 0 開口向下，頂點為「最大值」。|a| 越大，拋物線開口越窄（越陡峭）。'],
+    shift: ['圖形平移口訣：左加右減 x，上加下減常數', '把 y = ax² 往右移 h、往上移 k，得到 y = a(x - h)² + k。平移不會改變開口大小與方向（a 值不變）。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="二次函數拋物線圖解">' +
+    '<line x1="20" y1="150" x2="180" y2="150" stroke="#94a3b8" stroke-width="1.5"/>' +
+    '<line x1="50" y1="18" x2="50" y2="176" stroke="#94a3b8" stroke-width="1.5"/>' +
+    '<g class="vh" data-spot="vertex">' +
+      '<line x1="115" y1="24" x2="115" y2="168" stroke="#d63a2f" stroke-width="1.5" stroke-dasharray="4,3"/>' +
+      '<path d="M62,36 Q115,204 168,36" fill="none" stroke="#2d7ff9" stroke-width="3"/>' +
+      '<circle cx="115" cy="120" r="5" fill="#d63a2f"/>' +
+      '<text x="115" y="138" text-anchor="middle" font-size="11" font-weight="800" fill="#d63a2f">頂點 (h, k)</text>' +
+      '<text x="115" y="182" text-anchor="middle" font-size="10.5" font-weight="700" fill="#20509e">對稱軸 x = h</text>' +
+      '<circle class="vh-dot" cx="164" cy="28" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="164" y="32" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="open">' +
+      '<rect x="188" y="14" width="140" height="80" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="258" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">係數 a 與極值</text>' +
+      '<text x="258" y="54" text-anchor="middle" font-size="11" fill="#22304d">a &gt; 0 向上 → 最小值 k</text>' +
+      '<text x="258" y="72" text-anchor="middle" font-size="11" fill="#22304d">a &lt; 0 向下 → 最大值 k</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="shift">' +
+      '<rect x="188" y="104" width="140" height="80" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="258" y="124" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">圖形平移（a 不變）</text>' +
+      '<text x="258" y="146" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">x：左加、右減</text>' +
+      '<text x="258" y="166" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">常數：上加、下減</text>' +
+      '<circle class="vh-dot" cx="318" cy="112" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="116" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-math:8'] = {
+  title: '點點看：盒狀圖、四分位數與四分位距（IQR）',
+  def: 'box',
+  spots: {
+    box: ['盒狀圖五數：Min、Q₁、Q₂、Q₃、Max', '將資料由小到大排序後切成四等分：箱子左緣是 Q₁（第 25 百分位）、中間粗線是中位數 Q₂（第 50 百分位）、右緣是 Q₃（第 75 百分位）。'],
+    iqr: ['四分位距 IQR ＝ Q₃ － Q₁（中間 50% 資料的寬度）', '箱子的長度就是四分位距 IQR，代表中間一半資料的分散程度，不受極端值（最大值、最小值）影響！'],
+    range: ['全距 ＝ Max － Min（全部資料的跨度）', '兩端鬚線的距離代表全距。注意：箱子寬度只代表「分布集中或分散」，不代表該區間人數較多（每段都約占 25% 人數）！']
+  },
+  svg: '<svg viewBox="0 0 340 190" role="img" aria-label="盒狀圖與四分位距圖解">' +
+    '<line x1="20" y1="138" x2="320" y2="138" stroke="#94a3b8" stroke-width="2"/>' +
+    '<g class="vh" data-spot="box">' +
+      '<line x1="42" y1="84" x2="104" y2="84" stroke="#22304d" stroke-width="2.5"/>' +
+      '<line x1="42" y1="70" x2="42" y2="98" stroke="#22304d" stroke-width="2.5"/>' +
+      '<rect x="104" y="60" width="128" height="48" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2.5"/>' +
+      '<line x1="162" y1="60" x2="162" y2="108" stroke="#d63a2f" stroke-width="3.5"/>' +
+      '<line x1="232" y1="84" x2="296" y2="84" stroke="#22304d" stroke-width="2.5"/>' +
+      '<line x1="296" y1="70" x2="296" y2="98" stroke="#22304d" stroke-width="2.5"/>' +
+      '<text x="42" y="156" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">Min</text>' +
+      '<text x="104" y="156" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">Q₁</text>' +
+      '<text x="162" y="156" text-anchor="middle" font-size="11" font-weight="800" fill="#d63a2f">Q₂</text>' +
+      '<text x="232" y="156" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">Q₃</text>' +
+      '<text x="296" y="156" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">Max</text>' +
+      '<circle class="vh-dot" cx="162" cy="48" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="162" y="52" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="iqr">' +
+      '<path d="M104 34 L232 34" stroke="#159a6c" stroke-width="3"/>' +
+      '<rect x="116" y="12" width="104" height="20" rx="5" fill="#d1fae5" stroke="#159a6c"/>' +
+      '<text x="168" y="26" text-anchor="middle" font-size="11" font-weight="800" fill="#0d5c42">IQR ＝ Q₃ － Q₁</text>' +
+      '<circle class="vh-dot" cx="232" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="232" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="range">' +
+      '<rect x="42" y="166" width="254" height="18" rx="4" fill="#fff3d6" stroke="#e08a00"/>' +
+      '<text x="169" y="179" text-anchor="middle" font-size="10.5" font-weight="700" fill="#8a4d00">全距 ＝ Max － Min（每段佔 25% 資料數）</text>' +
+      '<circle class="vh-dot" cx="312" cy="174" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="312" y="178" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-math:9'] = {
+  title: '點點看：樹狀圖機率與柱體／錐體體積比較',
+  def: 'tree',
+  spots: {
+    tree: ['樹狀圖求機率：列出所有「等可能」結果', '例：丟兩枚硬幣，樹狀圖分支出 (正,正)、(正,反)、(反,正)、(反,反) 共 4 種等可能情形，一正一反機率為 2/4 ＝ 1/2（不可當成 1/3！）。'],
+    prism: ['柱體體積 ＝ 底面積 × 高', '無論角柱或圓柱，只要上下底面全等且平行，體積都是「底面積 × 柱高」；表面積則是「2 個底面積 ＋ 底周長 × 柱高」。'],
+    pyr: ['錐體體積 ＝ ⅓ × 底面積 × 高', '同底同高的錐體體積剛好是柱體的 1/3！圓錐側面展開是一個扇形，其弧長等於底圓周長。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="樹狀圖機率與柱錐體積圖解">' +
+    '<g class="vh" data-spot="tree">' +
+      '<rect x="12" y="14" width="152" height="170" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">樹狀圖（兩枚硬幣）</text>' +
+      '<circle cx="32" cy="100" r="6" fill="#20509e"/>' +
+      '<line x1="38" y1="100" x2="72" y2="70" stroke="#2d7ff9" stroke-width="2"/><text x="78" y="74" font-size="11" font-weight="700" fill="#20509e">正</text>' +
+      '<line x1="38" y1="100" x2="72" y2="130" stroke="#2d7ff9" stroke-width="2"/><text x="78" y="134" font-size="11" font-weight="700" fill="#20509e">反</text>' +
+      '<line x1="94" y1="70" x2="120" y2="56" stroke="#159a6c" stroke-width="1.8"/><text x="124" y="60" font-size="10.5" fill="#22304d">正(正正)</text>' +
+      '<line x1="94" y1="70" x2="120" y2="84" stroke="#159a6c" stroke-width="1.8"/><text x="124" y="88" font-size="10.5" fill="#22304d">反(正反)</text>' +
+      '<line x1="94" y1="130" x2="120" y2="116" stroke="#159a6c" stroke-width="1.8"/><text x="124" y="120" font-size="10.5" fill="#22304d">正(反正)</text>' +
+      '<line x1="94" y1="130" x2="120" y2="144" stroke="#159a6c" stroke-width="1.8"/><text x="124" y="148" font-size="10.5" fill="#22304d">反(反反)</text>' +
+      '<text x="88" y="172" text-anchor="middle" font-size="10.5" font-weight="700" fill="#20509e">共 4 種等可能結果</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="prism">' +
+      '<rect x="176" y="14" width="152" height="80" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="252" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">柱體（角柱／圓柱）</text>' +
+      '<text x="252" y="56" text-anchor="middle" font-size="12" font-weight="800" fill="#22304d">V ＝ 底面積 × 高</text>' +
+      '<text x="252" y="76" text-anchor="middle" font-size="10.5" fill="#0d5c42">側面積 ＝ 底周長 × 高</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="pyr">' +
+      '<rect x="176" y="104" width="152" height="80" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="252" y="124" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">錐體（角錐／圓錐）</text>' +
+      '<text x="252" y="146" text-anchor="middle" font-size="12" font-weight="800" fill="#22304d">V ＝ ⅓ 底面積 × 高</text>' +
+      '<text x="252" y="166" text-anchor="middle" font-size="10.5" fill="#8a4d00">圓錐側面展開為「扇形」</text>' +
+      '<circle class="vh-dot" cx="318" cy="112" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="116" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
