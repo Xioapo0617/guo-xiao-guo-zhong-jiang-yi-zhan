@@ -500,14 +500,14 @@ window.VISUALS['g9-civ:2'] = {
   def: 'eq',
   spots: {
     eq: ['市場均衡 (P*, Q*)：供給量 ＝ 需求量', '買方願意買的價格與賣方願意賣的價格剛好一致，市場出清，沒有剩餘也沒有短缺。'],
-    surplus: ['P &gt; P*（價格過高）：供給量 &gt; 需求量（供過於求）', '商品賣不出去產生「超額供給」（剩餘），賣方只好降價促銷，價格會跌回 P*。'],
-    short: ['P &lt; P*（價格過低）：需求量 &gt; 供給量（供不應求）', '大家搶著買導致缺貨，產生「超額需求」（短缺），買方願意加價購買，價格會漲回 P*。']
+    surplus: ['P > P*（價格過高）：供給量 > 需求量（供過於求）', '商品賣不出去產生「超額供給」（剩餘），賣方只好降價促銷，價格會跌回 P*。'],
+    short: ['P < P*（價格過低）：需求量 > 供給量（供不應求）', '大家搶著買導致缺貨，產生「超額需求」（短缺），買方願意加價購買，價格會漲回 P*。']
   },
   svg: '<svg viewBox="0 0 340 198" role="img" aria-label="供需曲線與市場均衡圖解">' +
     '<line x1="36" y1="158" x2="176" y2="158" stroke="#22304d" stroke-width="2"/><text x="180" y="162" font-size="11" font-weight="700">Q</text>' +
     '<line x1="36" y1="22" x2="36" y2="158" stroke="#22304d" stroke-width="2"/><text x="28" y="20" font-size="11" font-weight="700">P</text>' +
-    '<line x1="48" y1="36" x2="164" y2="146" stroke="#2d7ff9" stroke-width="3"/><text x="164" y="138" font-size="11" font-weight="800" fill="#20509e">D(需求)</text>' +
-    '<line x1="48" y1="146" x2="164" y2="36" stroke="#159a6c" stroke-width="3"/><text x="156" y="34" font-size="11" font-weight="800" fill="#0d5c42">S(供給)</text>' +
+    '<line x1="48" y1="36" x2="160" y2="146" stroke="#2d7ff9" stroke-width="3"/><text x="148" y="142" font-size="10.5" font-weight="800" fill="#20509e">D(需求)</text>' +
+    '<line x1="48" y1="146" x2="160" y2="36" stroke="#159a6c" stroke-width="3"/><text x="146" y="32" font-size="10.5" font-weight="800" fill="#0d5c42">S(供給)</text>' +
     '<g class="vh" data-spot="eq">' +
       '<circle cx="106" cy="91" r="6" fill="#d63a2f"/>' +
       '<line x1="36" y1="91" x2="106" y2="91" stroke="#94a3b8" stroke-dasharray="3,2"/>' +
