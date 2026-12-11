@@ -411,3 +411,390 @@ window.UNIT_DATA9.geo = [
     ]
   }
 ];
+
+
+window.VISUALS = window.VISUALS || {};
+
+window.VISUALS['g9-geo:0'] = {
+  title: '點點看：歐洲三大氣候帶與北大西洋暖流',
+  def: 'west',
+  spots: {
+    west: ['西歐・北歐：溫帶海洋性氣候（全年有雨、冬暖夏涼）', '受「盛行西風」與「北大西洋暖流」雙重調節，高緯度的北歐港口終年不凍！北歐海岸受冰河侵蝕形成深邃的「峽灣」（U型谷）。'],
+    east: ['東歐：溫帶大陸性氣候（年溫差大、夏雨冬乾）', '距海遙遠，水氣難以深入，越往東邊年溫差越大，冬季嚴寒乾燥，適合耐寒作物。'],
+    south: ['南歐：溫帶地中海型氣候（夏乾冬雨）', '夏季受副熱帶高壓籠罩乾燥炎熱，冬季西風帶南移帶來降雨。代表作物為抗旱的「橄欖、葡萄、柑橘」（地中海三寶）。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="歐洲三大氣候與地形簡圖">' +
+    '<g class="vh" data-spot="west">' +
+      '<rect x="12" y="14" width="152" height="106" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">西歐／北歐（海洋性）</text>' +
+      '<path d="M24,78 Q56,56 88,62" fill="none" stroke="#d63a2f" stroke-width="3"/>' +
+      '<text x="88" y="56" text-anchor="middle" font-size="10" font-weight="700" fill="#d63a2f">北大西洋暖流＋西風</text>' +
+      '<text x="88" y="88" text-anchor="middle" font-size="10.5" fill="#22304d">終年有雨・冬暖夏涼</text>' +
+      '<text x="88" y="106" text-anchor="middle" font-size="10.5" font-weight="700" fill="#20509e">北歐：冰河「峽灣」海岸</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="east">' +
+      '<rect x="176" y="14" width="152" height="106" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="252" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">東歐（大陸性氣候）</text>' +
+      '<text x="252" y="64" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">距海遙遠・年溫差大</text>' +
+      '<text x="252" y="88" text-anchor="middle" font-size="10.5" fill="#0d5c42">夏雨冬乾・冬季嚴寒</text>' +
+      '<text x="252" y="106" text-anchor="middle" font-size="10" fill="#5a6a8a">阿爾卑斯山阻擋南北</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="south">' +
+      '<rect x="12" y="130" width="316" height="56" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="170" y="150" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">南歐：溫帶地中海型氣候（夏乾冬雨）</text>' +
+      '<text x="170" y="170" text-anchor="middle" font-size="10.5" fill="#22304d">耐旱灌木：橄欖、葡萄、柑橘（觀光與葡萄酒業發達）</text>' +
+      '<circle class="vh-dot" cx="318" cy="138" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="142" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-geo:1'] = {
+  title: '點點看：歐洲聯盟（EU）整合與歐洲區域差異',
+  def: 'eu',
+  spots: {
+    eu: ['歐洲聯盟（EU）：單一市場與申根區、歐元區', '會員國間取消關稅，資金、商品與人員自由流通；多數會員國使用單一貨幣「歐元（€）」（注意：英國已脫歐、瑞士與挪威非歐盟成員）。'],
+    pop: ['人口問題：少子化與高齡化（高社會福利負擔）', '歐洲多數國家自然增加率極低甚至負成長，須透過延後退休年齡與引進外來移民來補充勞動力。'],
+    east: ['東南歐巴爾幹半島：族群與宗教最複雜', '歷經鄂圖曼帝國統治與南斯拉夫解體，境內交織天主教、東正教與伊斯蘭教，曾被稱為「歐洲火藥庫」。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="歐洲聯盟與區域差異圖解">' +
+    '<g class="vh" data-spot="eu">' +
+      '<rect x="12" y="14" width="316" height="68" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<circle cx="48" cy="48" r="20" fill="#20509e"/><text x="48" y="54" text-anchor="middle" font-size="16" font-weight="900" fill="#fde047">€</text>' +
+      '<text x="194" y="36" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">歐洲聯盟（EU）區域整合</text>' +
+      '<text x="194" y="54" text-anchor="middle" font-size="11" fill="#22304d">單一市場（免關稅・人員自由流動）</text>' +
+      '<text x="194" y="70" text-anchor="middle" font-size="10" font-weight="700" fill="#d63a2f">英國已脫歐；瑞士、挪威未加入歐盟</text>' +
+      '<circle class="vh-dot" cx="316" cy="24" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="316" y="28" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="pop">' +
+      '<rect x="12" y="92" width="152" height="92" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="88" y="114" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">西歐・北歐人口挑戰</text>' +
+      '<text x="88" y="136" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">少子化 ＋ 高齡化</text>' +
+      '<text x="88" y="156" text-anchor="middle" font-size="10.5" fill="#8a4d00">高福利財政壓力大</text>' +
+      '<text x="88" y="172" text-anchor="middle" font-size="10" fill="#5a6a8a">延後退休・引進移民</text>' +
+      '<circle class="vh-dot" cx="154" cy="100" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="104" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="east">' +
+      '<rect x="176" y="92" width="152" height="92" rx="10" fill="#fee2e2" stroke="#d63a2f" stroke-width="2"/>' +
+      '<text x="252" y="114" text-anchor="middle" font-size="12" font-weight="800" fill="#a32418">東歐與巴爾幹差異</text>' +
+      '<text x="252" y="136" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">宗教／民族高度多元</text>' +
+      '<text x="252" y="156" text-anchor="middle" font-size="10.5" fill="#a32418">天主・東正・伊斯蘭</text>' +
+      '<text x="252" y="172" text-anchor="middle" font-size="10" fill="#5a6a8a">東歐轉型加入歐盟分工</text>' +
+      '<circle class="vh-dot" cx="318" cy="100" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="104" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-geo:2'] = {
+  title: '點點看：俄羅斯跨歐亞地形剖面與能源經濟',
+  def: 'euro',
+  spots: {
+    euro: ['歐俄平原（烏拉山以西）：俄羅斯人口與經濟核心', '莫斯科、聖彼得堡皆位於此，受大西洋暖濕氣流影響較多，為全國精華區；伏爾加河向南注入裡海。'],
+    sib: ['西伯利亞（烏拉山以東）：副極地針葉林與永凍土', '面積廣大但冬季極度嚴寒（奧伊米亞康為北半球寒極），河川多由南向北流入北極海，春初易發生「凌汛」氾濫。'],
+    oil: ['能源經濟與交通：西伯利亞大鐵路與油氣管線', '俄羅斯富含石油、天然氣與煤鐵，過去高度依賴向歐洲出口能源，近年面臨國際制裁與轉型挑戰。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="俄羅斯跨歐亞地形與經濟圖解">' +
+    '<g class="vh" data-spot="euro">' +
+      '<rect x="12" y="14" width="130" height="114" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="77" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">歐俄平原（西）</text>' +
+      '<text x="77" y="58" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">莫斯科・聖彼得堡</text>' +
+      '<text x="77" y="80" text-anchor="middle" font-size="10.5" fill="#20509e">人口・工業集中</text>' +
+      '<text x="77" y="100" text-anchor="middle" font-size="10.5" fill="#5a6a8a">信仰東正教為主</text>' +
+      '<circle class="vh-dot" cx="132" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="132" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<polygon points="146,126 164,46 182,126" fill="#94a3b8" stroke="#475569" stroke-width="1.5"/>' +
+    '<text x="164" y="40" text-anchor="middle" font-size="10" font-weight="800" fill="#475569">烏拉山</text>' +
+    '<g class="vh" data-spot="sib">' +
+      '<rect x="186" y="14" width="142" height="114" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="257" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">西伯利亞（東）</text>' +
+      '<text x="257" y="58" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">針葉林(泰加林)・凍土</text>' +
+      '<text x="257" y="80" text-anchor="middle" font-size="10.5" fill="#0d5c42">人口稀疏・冬季酷寒</text>' +
+      '<text x="257" y="100" text-anchor="middle" font-size="10.5" fill="#5a6a8a">油氣・礦產資源豐富</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="oil">' +
+      '<rect x="12" y="138" width="316" height="48" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="170" y="158" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">經濟命脈：石油、天然氣輸出 ＋ 西伯利亞大鐵路</text>' +
+      '<text x="170" y="175" text-anchor="middle" font-size="10.5" fill="#22304d">港口受高緯度結冰限制，重視不凍港與北極航道</text>' +
+      '<circle class="vh-dot" cx="318" cy="146" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="150" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-geo:3'] = {
+  title: '點點看：北美洲東西地形剖面與美國專業化農業帶',
+  def: 'west',
+  spots: {
+    west: ['西部科迪勒拉山系（洛磯山脈）：阻擋太平洋水氣', '南北縱貫的高大山脈使西風水氣無法深入內陸，造成山脈東側與高原區乾燥；但太平洋岸呈現狹長海洋性與地中海型氣候。'],
+    mid: ['中央大平原：南北貫通無阻＋商業化專業農業帶', '因缺乏東西向山脈阻擋，冬季極地冷氣團可直衝墨西哥灣（暴風雪），夏季暖濕氣流北上形成龍捲風。農業機械化程度高，依氣候呈「專業帶狀分工」（玉米帶、小麥帶、酪農帶）。'],
+    east: ['東部阿帕拉契山脈與大西洋沿岸', '古老山脈地勢較平緩，富含煤鐵資源，加上五大湖水運便利，促成美東早期的工業與大都市帶（紐約、華盛頓）。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="北美洲東西地形剖面圖解">' +
+    '<g class="vh" data-spot="west">' +
+      '<polygon points="16,132 54,46 92,132" fill="#94a3b8" stroke="#334155" stroke-width="2"/>' +
+      '<text x="54" y="36" text-anchor="middle" font-size="11.5" font-weight="800" fill="#334155">洛磯山脈</text>' +
+      '<text x="54" y="148" text-anchor="middle" font-size="10.5" font-weight="700" fill="#20509e">阻擋西風水氣</text>' +
+      '<circle class="vh-dot" cx="54" cy="84" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="54" y="88" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="mid">' +
+      '<rect x="96" y="106" width="146" height="26" fill="#d1fae5" stroke="#159a6c" stroke-width="1.8"/>' +
+      '<text x="169" y="123" text-anchor="middle" font-size="11" font-weight="800" fill="#0d5c42">中央大平原（密西西比河）</text>' +
+      '<text x="169" y="76" text-anchor="middle" font-size="11" font-weight="700" fill="#d63a2f">南北氣流無阻 → 龍捲風</text>' +
+      '<text x="169" y="150" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0d5c42">專業化農業帶：玉米／小麥／酪農</text>' +
+      '<circle class="vh-dot" cx="169" cy="96" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="169" y="100" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="east">' +
+      '<polygon points="246,132 276,82 306,132" fill="#fde68a" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="276" y="72" text-anchor="middle" font-size="11" font-weight="800" fill="#8a4d00">阿帕拉契山</text>' +
+      '<text x="276" y="148" text-anchor="middle" font-size="10.5" font-weight="700" fill="#8a4d00">煤鐵・早期工業</text>' +
+      '<circle class="vh-dot" cx="276" cy="108" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="276" y="112" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+    '<rect x="12" y="164" width="316" height="22" rx="6" fill="#eef4fd"/>' +
+    '<text x="170" y="179" text-anchor="middle" font-size="10.5" font-weight="700" fill="#20509e">加拿大：高緯寒冷，人口集中在美加邊界與五大湖區</text>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-geo:4'] = {
+  title: '點點看：北美洲工業轉型（鐵鏽帶→陽光帶）與多元文化',
+  def: 'rust',
+  spots: {
+    rust: ['東北五大湖「鐵鏽帶」：傳統重工業衰退與轉型', '底特律（汽車工業）、匹茲堡（鋼鐵）因產業外移與全球競爭而沒落，近年積極轉向醫療、金融與高科技服務業。'],
+    sun: ['南部與西部「陽光帶」：高科技與航太中心', '加州「矽谷」（資訊半導體）、西雅圖（波音飛機與軟體）、德州休士頓（航太與石化），因氣候溫暖、稅負與土地成本較低而吸引人口南移／西移。'],
+    cult: ['多元文化社會：大熔爐 vs 沙拉碗', '美加皆為移民社會，早期強調同化（大熔爐），現代轉向尊重各族群保留自身文化特色（沙拉碗／馬賽克文化），西班牙語裔人口快速成長。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="北美洲工業轉型與多元文化圖解">' +
+    '<g class="vh" data-spot="rust">' +
+      '<rect x="12" y="14" width="152" height="104" rx="10" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#334155">東北「鐵鏽帶」</text>' +
+      '<text x="88" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">五大湖區傳統重工業</text>' +
+      '<text x="88" y="76" text-anchor="middle" font-size="10.5" fill="#475569">底特律(汽車)・匹茲堡</text>' +
+      '<text x="88" y="96" text-anchor="middle" font-size="10.5" font-weight="700" fill="#d63a2f">產業外移 → 轉型服務業</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="sun">' +
+      '<rect x="176" y="14" width="152" height="104" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="252" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#8a4d00">南／西「陽光帶」</text>' +
+      '<text x="252" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">高科技與新興產業</text>' +
+      '<text x="252" y="76" text-anchor="middle" font-size="10.5" fill="#8a4d00">矽谷(IT)・休士頓(航太)</text>' +
+      '<text x="252" y="96" text-anchor="middle" font-size="10.5" font-weight="700" fill="#159a6c">人口與資金持續移入</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="cult">' +
+      '<rect x="12" y="128" width="316" height="58" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="170" y="148" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">多元文化：從「大熔爐」走向「沙拉碗」</text>' +
+      '<text x="170" y="168" text-anchor="middle" font-size="10.5" fill="#22304d">尊重各族裔文化差異；加拿大英語、法語(魁北克)雙語並行</text>' +
+      '<circle class="vh-dot" cx="318" cy="136" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="140" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-geo:5'] = {
+  title: '點點看：中南美洲垂直氣候帶與殖民經濟影響',
+  def: 'vert',
+  spots: {
+    vert: ['安地斯山與墨西哥高原：高度改變氣候（垂直氣候帶）', '低地高溫濕熱（亞馬遜熱帶雨林）；海拔 1000～2500 公尺的高原盆地氣候涼爽宜人，成為印加古文明與現代大都市（如墨西哥城、波哥大）集中地！'],
+    col: ['殖民遺緒：拉丁文化與「單一熱帶栽培業」', '曾受西班牙、葡萄牙殖民（巴西講葡語，其餘多講西語，天主教為主）。經濟偏重出口咖啡、甘蔗、香蕉與礦產，易受國際價格波動衝擊。'],
+    forest: ['亞馬遜雨林開發與「地球之肺」危機', '巴西為擴大農牧（大豆、養牛）與採礦而大量砍伐雨林，引發全球暖化與物種滅絕隱憂。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="中南美洲垂直氣候帶與殖民經濟圖解">' +
+    '<g class="vh" data-spot="vert">' +
+      '<rect x="12" y="14" width="166" height="170" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="95" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">安地斯山垂直氣候帶</text>' +
+      '<polygon points="24,154 95,50 166,154" fill="#a7f3d0" stroke="#0d5c42" stroke-width="1.8"/>' +
+      '<line x1="68" y1="90" x2="122" y2="90" stroke="#0d5c42" stroke-dasharray="3,2"/>' +
+      '<line x1="48" y1="120" x2="142" y2="120" stroke="#0d5c42" stroke-dasharray="3,2"/>' +
+      '<text x="95" y="82" text-anchor="middle" font-size="10" font-weight="700" fill="#20509e">高寒(放牧)</text>' +
+      '<text x="95" y="110" text-anchor="middle" font-size="10.5" font-weight="800" fill="#d63a2f">涼爽(人口集中)</text>' +
+      '<text x="95" y="142" text-anchor="middle" font-size="10" font-weight="700" fill="#0d5c42">低地濕熱(雨林)</text>' +
+      '<text x="95" y="172" text-anchor="middle" font-size="10" fill="#0d5c42">墨西哥城、基多皆在高地</text>' +
+      '<circle class="vh-dot" cx="168" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="168" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="col">' +
+      '<rect x="186" y="14" width="142" height="82" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="257" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">殖民與單一經濟</text>' +
+      '<text x="257" y="54" text-anchor="middle" font-size="10.5" fill="#22304d">西/葡殖民・混血族群多</text>' +
+      '<text x="257" y="74" text-anchor="middle" font-size="10.5" font-weight="700" fill="#8a4d00">熱帶栽培業(咖啡/甘蔗)</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="forest">' +
+      '<rect x="186" y="104" width="142" height="80" rx="10" fill="#fee2e2" stroke="#d63a2f" stroke-width="2"/>' +
+      '<text x="257" y="124" text-anchor="middle" font-size="12" font-weight="800" fill="#a32418">亞馬遜雨林危機</text>' +
+      '<text x="257" y="146" text-anchor="middle" font-size="10.5" fill="#22304d">地球之肺遭濫伐開墾</text>' +
+      '<text x="257" y="166" text-anchor="middle" font-size="10.5" font-weight="700" fill="#a32418">衝擊全球氣候與多樣性</text>' +
+      '<circle class="vh-dot" cx="318" cy="112" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="116" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-geo:6'] = {
+  title: '點點看：撒哈拉以南非洲地形、沙赫爾與殖民遺緒',
+  def: 'plat',
+  spots: {
+    plat: ['高原大陸：平均海拔高，東非大裂谷貫穿', '地形以古老高原為主，海岸線平直缺少良港；河川多急流瀑布（水力豐富但航運不便）；東部板塊張裂形成「東非大裂谷」。'],
+    sahel: ['氣候對稱分布與「沙赫爾（Sahel）」沙漠化', '赤道橫貫中部，向南北對稱依序為「熱帶雨林 → 熱帶莽原 → 熱帶沙漠」。撒哈拉南緣的沙赫爾地區因過度放牧與乾旱，面臨嚴重沙漠化與饑荒。'],
+    col: ['殖民遺緒：筆直國界線與單一初級出口經濟', '歐洲列強瓜分非洲時直接以經緯線畫出國界，割裂原本部落分布，埋下獨立後內戰衝突；經濟偏重出口可可、咖啡或鑽石石油等初級原料。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="撒哈拉以南非洲地理特徵圖解">' +
+    '<g class="vh" data-spot="plat">' +
+      '<rect x="12" y="14" width="152" height="104" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#8a4d00">高原大陸與裂谷</text>' +
+      '<text x="88" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">古老高原・海岸平直</text>' +
+      '<text x="88" y="78" text-anchor="middle" font-size="10.5" fill="#8a4d00">河川多瀑布（利水力）</text>' +
+      '<text x="88" y="98" text-anchor="middle" font-size="10.5" font-weight="700" fill="#d63a2f">東非大裂谷（板塊張裂）</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="sahel">' +
+      '<rect x="176" y="14" width="152" height="104" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="252" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0d5c42">氣候對稱＆沙赫爾</text>' +
+      '<text x="252" y="56" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">赤道雨林 → 莽原 → 沙漠</text>' +
+      '<text x="252" y="78" text-anchor="middle" font-size="10.5" fill="#0d5c42">沙赫爾：過度放牧＋乾旱</text>' +
+      '<text x="252" y="98" text-anchor="middle" font-size="10.5" font-weight="700" fill="#d63a2f">沙漠化南移 → 饑荒危機</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="col">' +
+      '<rect x="12" y="128" width="316" height="58" rx="10" fill="#fee2e2" stroke="#d63a2f" stroke-width="2"/>' +
+      '<text x="170" y="148" text-anchor="middle" font-size="12" font-weight="800" fill="#a32418">殖民遺緒：筆直國界(部族衝突) ＋ 單一初級出口</text>' +
+      '<text x="170" y="168" text-anchor="middle" font-size="10.5" fill="#22304d">人口結構年輕，中國與歐美近年積極投資其礦產與基建</text>' +
+      '<circle class="vh-dot" cx="318" cy="136" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="140" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-geo:7'] = {
+  title: '點點看：大洋洲（澳洲、紐西蘭與太平洋島國）',
+  def: 'aus',
+  spots: {
+    aus: ['澳洲：大分水嶺阻擋東南信風，人口集中東南沿海', '東部大分水嶺迎風坡多雨，背風坡內陸形成廣大乾燥草原與沙漠（大自流盆地抽地下水放牧）。物產豐富（羊毛、小麥、鐵礦、煤礦），生物具「古老特有種」（袋鼠、無尾熊）。'],
+    nz: ['紐西蘭：溫帶海洋性氣候、板塊交界多火山地熱', '由南北二島組成，全年西風吹拂、草木繁茂，以「畜牧乳製品（奇異果、鮮奶）」聞名，原住民為毛利人。'],
+    pac: ['太平洋三大島群：美拉尼西亞、密克羅尼西亞、玻里尼西亞', '多為火山島或珊瑚礁島，高度依賴觀光業；珊瑚礁低窪島國（如吐瓦魯）正面臨「海平面上升」淹沒危機！']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="大洋洲地理特徵圖解">' +
+    '<g class="vh" data-spot="aus">' +
+      '<rect x="12" y="14" width="152" height="114" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#8a4d00">澳洲（騎在羊背上的礦車）</text>' +
+      '<text x="88" y="56" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">大分水嶺擋東南信風</text>' +
+      '<text x="88" y="76" text-anchor="middle" font-size="10.5" fill="#8a4d00">內陸乾燥・人口集中東南</text>' +
+      '<text x="88" y="96" text-anchor="middle" font-size="10.5" fill="#22304d">鐵礦、煤礦輸往東亞</text>' +
+      '<text x="88" y="114" text-anchor="middle" font-size="10" font-weight="700" fill="#d63a2f">古老特有種（袋鼠）</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="nz">' +
+      '<rect x="176" y="14" width="152" height="114" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="252" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0d5c42">紐西蘭（活的地形教室）</text>' +
+      '<text x="252" y="56" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">溫帶海洋性（西風）</text>' +
+      '<text x="252" y="76" text-anchor="middle" font-size="10.5" fill="#0d5c42">板塊交界：火山・地熱</text>' +
+      '<text x="252" y="96" text-anchor="middle" font-size="10.5" fill="#22304d">乳製品、奇異果、觀光</text>' +
+      '<text x="252" y="114" text-anchor="middle" font-size="10" font-weight="700" fill="#0d5c42">毛利人文化</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="pac">' +
+      '<rect x="12" y="138" width="316" height="48" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="170" y="158" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">太平洋三大島群：珊瑚礁與火山島（觀光為主）</text>' +
+      '<text x="170" y="175" text-anchor="middle" font-size="10.5" fill="#d63a2f" font-weight="700">全球暖化海平面上升 → 吐瓦魯等低窪島國面臨淹沒危機</text>' +
+      '<circle class="vh-dot" cx="318" cy="146" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="150" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-geo:8'] = {
+  title: '點點看：北極（海洋）vs 南極（大陸）與國際條約',
+  def: 'north',
+  spots: {
+    north: ['北極地區：被歐亞與北美大陸包圍的「北極海」', '中心是浮冰海盆，周圍有因紐特人居住與北極熊棲息。隨著全球暖化冰層融化，夏季「北極航道」開通與海底油氣開發引發各國爭奪。'],
+    south: ['南極地區：被三大洋包圍的「冰雪大陸」（地球寒極）', '大陸覆蓋數公里厚冰層，溫度比北極更低，代表動物為企鵝，無永久原住民。《南極條約》規定僅限和平與科學研究，凍結領土主權爭端！'],
+    warm: ['極地暖化連鎖反應：反照率下降加速升溫', '白色冰雪融化後露出深色海水與陸地，吸收更多太陽輻射（反照率降低），使兩極暖化速度遠高於全球平均，並推升海平面。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="北極與南極環境比較圖解">' +
+    '<g class="vh" data-spot="north">' +
+      '<rect x="12" y="14" width="152" height="114" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">北極（海洋＋浮冰）</text>' +
+      '<text x="88" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">北極熊・因紐特人</text>' +
+      '<text x="88" y="78" text-anchor="middle" font-size="10.5" fill="#20509e">冰融 → 北極航道縮短</text>' +
+      '<text x="88" y="98" text-anchor="middle" font-size="10.5" font-weight="700" fill="#d63a2f">各國爭奪油氣與航權</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="south">' +
+      '<rect x="176" y="14" width="152" height="114" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>' +
+      '<text x="252" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#5b21b6">南極（冰雪大陸）</text>' +
+      '<text x="252" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">企鵝・無永久居民</text>' +
+      '<text x="252" y="78" text-anchor="middle" font-size="10.5" fill="#5b21b6">氣溫比北極更低</text>' +
+      '<text x="252" y="98" text-anchor="middle" font-size="10.5" font-weight="700" fill="#159a6c">《南極條約》和平科研</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="warm">' +
+      '<rect x="12" y="138" width="316" height="48" rx="10" fill="#fee2e2" stroke="#d63a2f" stroke-width="2"/>' +
+      '<text x="170" y="158" text-anchor="middle" font-size="12" font-weight="800" fill="#a32418">極地暖化效應：冰融 → 反照率降低 → 吸熱加速升溫</text>' +
+      '<text x="170" y="175" text-anchor="middle" font-size="10.5" fill="#22304d">南極大陸冰蓋融化會直接導致全球海平面大幅上升</text>' +
+      '<circle class="vh-dot" cx="318" cy="146" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="150" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-geo:9'] = {
+  title: '點點看：全球化跨國分工與環境永續（SDGs）',
+  def: 'div',
+  spots: {
+    div: ['跨國企業「微笑曲線」國際分工', '已開發國家（美歐日）掌握高利潤的「研發設計與品牌行銷」；新興工業國（東亞、東南亞）負責「零組件製造與組裝」；開發中國家提供「廉價原料與勞力」。'],
+    gap: ['全球化的負面衝擊：貧富差距擴大與在地文化消逝', '跨國企業可能壓低工資或造成血汗工廠、環境污染轉嫁給開發中國家；全球化商品衝擊在地傳統文化（可透過「在地全球化」轉化）。'],
+    sdg: ['永續發展行動：公平貿易、碳足跡與 SDGs', '選購在地當季食材（減少食物里程與碳排放）、支持「公平貿易」保障小農合理收入，兼顧經濟、社會與環境永續。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="全球化跨國分工與永續發展圖解">' +
+    '<g class="vh" data-spot="div">' +
+      '<rect x="12" y="14" width="316" height="68" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="170" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">跨國分工鏈（空間移轉・降低成本）</text>' +
+      '<rect x="22" y="44" width="90" height="28" rx="6" fill="#fff"/><text x="67" y="62" text-anchor="middle" font-size="10.5" font-weight="700" fill="#20509e">美歐：研發品牌</text>' +
+      '<text x="122" y="62" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">➔</text>' +
+      '<rect x="132" y="44" width="84" height="28" rx="6" fill="#fff"/><text x="174" y="62" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0d5c42">亞洲：製造組裝</text>' +
+      '<text x="226" y="62" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">➔</text>' +
+      '<rect x="236" y="44" width="82" height="28" rx="6" fill="#fff"/><text x="277" y="62" text-anchor="middle" font-size="10.5" font-weight="700" fill="#8a4d00">全球：消費市場</text>' +
+      '<circle class="vh-dot" cx="316" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="316" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="gap">' +
+      '<rect x="12" y="92" width="152" height="92" rx="10" fill="#fee2e2" stroke="#d63a2f" stroke-width="2"/>' +
+      '<text x="88" y="114" text-anchor="middle" font-size="12" font-weight="800" fill="#a32418">全球化隱憂</text>' +
+      '<text x="88" y="136" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">貧富差距・血汗工廠</text>' +
+      '<text x="88" y="156" text-anchor="middle" font-size="10.5" fill="#a32418">污染轉嫁開發中國家</text>' +
+      '<text x="88" y="174" text-anchor="middle" font-size="10" fill="#5a6a8a">在地文化同質化危機</text>' +
+      '<circle class="vh-dot" cx="154" cy="100" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="104" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="sdg">' +
+      '<rect x="176" y="92" width="152" height="92" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="252" y="114" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">永續發展對策</text>' +
+      '<text x="252" y="136" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">公平貿易（保障小農）</text>' +
+      '<text x="252" y="156" text-anchor="middle" font-size="10.5" fill="#0d5c42">減碳足跡・吃在地當季</text>' +
+      '<text x="252" y="174" text-anchor="middle" font-size="10" fill="#5a6a8a">聯合國 SDGs 目標</text>' +
+      '<circle class="vh-dot" cx="318" cy="100" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="104" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
