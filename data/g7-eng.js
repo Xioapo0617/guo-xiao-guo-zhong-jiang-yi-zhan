@@ -411,3 +411,387 @@ window.UNIT_DATA7.eng = [
     ]
   }
 ];
+
+window.VISUALS = window.VISUALS || {};
+
+window.VISUALS['g7-eng:0'] = {
+  title: '點點看：be 動詞三兄弟與肯定／否定／疑問',
+  def: 'be',
+  spots: {
+    be: ['be 動詞搭配口訣：I am, You are, 三單 is', 'I 固定配 am；You / We / They（複數）配 are；He / She / It（第三人稱單數）配 is。'],
+    neg: ['否定句：be 動詞後面直接加 not', 'I am not (I\'m not)、You aren\'t、He isn\'t。注意 am not 不能縮寫成 amn\'t。'],
+    ask: ['疑問句：be 動詞搬到句首，簡答不可縮寫', 'Are you a student? → Yes, I am.（肯定簡答不可寫 Yes, I\'m.）；否定簡答可縮寫 No, I\'m not.。']
+  },
+  svg: '<svg viewBox="0 0 340 190" role="img" aria-label="be動詞與人稱代名詞圖解">' +
+    '<g class="vh" data-spot="be">' +
+      '<rect x="12" y="14" width="152" height="108" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">主詞 ＋ be 動詞</text>' +
+      '<text x="88" y="56" text-anchor="middle" font-size="12" font-weight="700" fill="#22304d">I → am</text>' +
+      '<text x="88" y="78" text-anchor="middle" font-size="12" font-weight="700" fill="#159a6c">He / She / It → is</text>' +
+      '<text x="88" y="100" text-anchor="middle" font-size="12" font-weight="700" fill="#8a4d00">You / We / They → are</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="neg">' +
+      '<rect x="174" y="14" width="154" height="108" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="251" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#a32418">否定句：be ＋ not</text>' +
+      '<text x="251" y="58" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">am not (I\'m not)</text>' +
+      '<text x="251" y="80" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">is not ＝ isn\'t</text>' +
+      '<text x="251" y="102" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">are not ＝ aren\'t</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="ask">' +
+      '<rect x="12" y="132" width="316" height="46" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="170" y="151" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">疑問句：be 動詞移到句首 (Is he...? / Are you...?)</text>' +
+      '<text x="170" y="168" text-anchor="middle" font-size="11" fill="#a32418">★ 肯定簡答不可縮寫：Yes, he is. (不可寫 Yes, he\'s.)</text>' +
+      '<circle class="vh-dot" cx="318" cy="140" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="144" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-eng:1'] = {
+  title: '點點看：指示代名詞、所有格與名詞複數',
+  def: 'demo',
+  spots: {
+    demo: ['指示代名詞 2×2：遠近 × 單複數', '近處單數 this（這）、遠處單數 that（那）；近處複數 these（這些）、遠處複數 those（那些）。問句用 What is this/that? 回答改用 It is...；複數問句回答改用 They are...。'],
+    poss: ['所有格：my, your, his, her, its, our, their', '所有格後面一定要接名詞（my book）；人名所有格加 \'s（Tom\'s pen），複數名詞 s 結尾只加 \'（students\' bags）。'],
+    plur: ['名詞複數規則變化', '一般直接加 -s；字尾 s/x/ch/sh/z 加 -es（boxes）；子音＋y 去 y 加 -ies（babies）；不規則如 man→men、child→children。']
+  },
+  svg: '<svg viewBox="0 0 340 190" role="img" aria-label="指示代名詞與所有格圖解">' +
+    '<g class="vh" data-spot="demo">' +
+      '<rect x="12" y="14" width="166" height="106" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="95" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">指示代名詞 2×2</text>' +
+      '<rect x="22" y="42" width="70" height="32" rx="5" fill="#fff"/><text x="57" y="57" text-anchor="middle" font-size="11" font-weight="800" fill="#2d7ff9">this (近單)</text><text x="57" y="70" text-anchor="middle" font-size="9.5" fill="#5a6a8a">→ It is</text>' +
+      '<rect x="98" y="42" width="70" height="32" rx="5" fill="#fff"/><text x="133" y="57" text-anchor="middle" font-size="11" font-weight="800" fill="#d6455b">that (遠單)</text><text x="133" y="70" text-anchor="middle" font-size="9.5" fill="#5a6a8a">→ It is</text>' +
+      '<rect x="22" y="80" width="70" height="32" rx="5" fill="#ffe1a8"/><text x="57" y="95" text-anchor="middle" font-size="11" font-weight="800" fill="#2d7ff9">these (近複)</text><text x="57" y="108" text-anchor="middle" font-size="9.5" fill="#5a6a8a">→ They are</text>' +
+      '<rect x="98" y="80" width="70" height="32" rx="5" fill="#ffe1a8"/><text x="133" y="95" text-anchor="middle" font-size="11" font-weight="800" fill="#d6455b">those (遠複)</text><text x="133" y="108" text-anchor="middle" font-size="9.5" fill="#5a6a8a">→ They are</text>' +
+      '<circle class="vh-dot" cx="168" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="168" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="poss">' +
+      '<rect x="186" y="14" width="142" height="106" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="257" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">所有格 (＋名詞)</text>' +
+      '<text x="257" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">my / your / his / her</text>' +
+      '<text x="257" y="76" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">its / our / their</text>' +
+      '<text x="257" y="98" text-anchor="middle" font-size="10.5" font-weight="800" fill="#20509e">人名＋\'s (Tom\'s)</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="plur">' +
+      '<rect x="12" y="130" width="316" height="48" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="170" y="150" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0d5c42">名詞複數：+s / +es (box→boxes) / 去y+ies (baby→babies)</text>' +
+      '<text x="170" y="168" text-anchor="middle" font-size="11" fill="#5a6a8a">不規則：man→men, woman→women, child→children, foot→feet</text>' +
+      '<circle class="vh-dot" cx="318" cy="138" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="142" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-eng:2'] = {
+  title: '點點看：祈使句型與情態助動詞 can',
+  def: 'imp',
+  spots: {
+    imp: ['祈使句：省略主詞 you，直接用「原形動詞」開頭', '肯定祈使句：Open the door, please.（或 Be quiet!）；否定祈使句：Don\'t + 原形動詞（Don\'t run. / Don\'t be late.）。'],
+    lets: ['Let\'s 提議句：Let\'s + 原形動詞', 'Let\'s (= Let us) 表示「我們一起…吧！」，否定在原形動詞前加 not：Let\'s not go out.。'],
+    can: ['情態助動詞 can：無人稱變化，後接原形動詞', '不論主詞是 I, you, he, they，通通是 can + V原形！否定為 can\'t + V原形；疑問句將 Can 移到句首：Can he swim? Yes, he can.。']
+  },
+  svg: '<svg viewBox="0 0 340 190" role="img" aria-label="祈使句與can圖解">' +
+    '<g class="vh" data-spot="imp">' +
+      '<rect x="12" y="14" width="152" height="106" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#a32418">祈使句（原形開頭）</text>' +
+      '<rect x="22" y="44" width="132" height="28" rx="6" fill="#fff"/><text x="88" y="62" text-anchor="middle" font-size="11" font-weight="700" fill="#0d5c42">肯定：V原形 (Be quiet!)</text>' +
+      '<rect x="22" y="78" width="132" height="28" rx="6" fill="#fecaca"/><text x="88" y="96" text-anchor="middle" font-size="11" font-weight="800" fill="#a32418">否定：Don\'t + V原形</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="can">' +
+      '<rect x="174" y="14" width="154" height="106" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="251" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">助動詞 can + V原形</text>' +
+      '<text x="251" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">He can swim. (不加s!)</text>' +
+      '<text x="251" y="76" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">否定：can\'t + V原形</text>' +
+      '<text x="251" y="96" text-anchor="middle" font-size="11" font-weight="700" fill="#20509e">疑問：Can + 主詞 + V原?</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="lets">' +
+      '<rect x="12" y="130" width="316" height="48" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="170" y="150" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">Let\'s + 原形動詞（我們一起…吧！）</text>' +
+      '<text x="170" y="168" text-anchor="middle" font-size="11" fill="#5a6a8a">例：Let\'s go to the park. / 否定：Let\'s not be late.</text>' +
+      '<circle class="vh-dot" cx="318" cy="138" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="142" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-eng:3'] = {
+  title: '點點看：There is / are 存在句與方位介系詞',
+  def: 'there',
+  spots: {
+    there: ['There is / There are 表示「有…（存在）」', '後接單數名詞或不可數名詞用 There is；接複數名詞用 There are。疑問句將 is/are 移到 There 前面：Is there a park near here? Yes, there is.。'],
+    prep1: ['基本方位：in, on, under', 'in（在…裡面）、on（在…表面上）、under（在…正下方）。'],
+    prep2: ['前後左右方位：in front of, behind, next to, between', 'in front of（在…前面）、behind（在…後面）、next to / beside（在…旁邊）、between A and B（在 A 與 B 之間）。']
+  },
+  svg: '<svg viewBox="0 0 340 190" role="img" aria-label="There is與介系詞圖解">' +
+    '<g class="vh" data-spot="there">' +
+      '<rect x="12" y="14" width="316" height="58" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="170" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">There is / There are ＋ 名詞 ＋ 地點</text>' +
+      '<text x="170" y="55" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">is ＋ 單數/不可數 (There is a cat.) ｜ are ＋ 複數 (There are two dogs.)</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="prep1">' +
+      '<rect x="12" y="82" width="152" height="96" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="88" y="102" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">in / on / under</text>' +
+      '<rect x="24" y="128" width="32" height="24" fill="none" stroke="#8a4d00" stroke-width="2"/>' +
+      '<circle cx="40" cy="140" r="6" fill="#d6455b"/><text x="40" y="168" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">in (裡面)</text>' +
+      '<rect x="72" y="128" width="32" height="24" fill="#ffe1a8" stroke="#8a4d00" stroke-width="2"/>' +
+      '<circle cx="88" cy="120" r="6" fill="#d6455b"/><text x="88" y="168" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">on (上面)</text>' +
+      '<rect x="120" y="120" width="32" height="20" fill="#ffe1a8" stroke="#8a4d00" stroke-width="2"/>' +
+      '<circle cx="136" cy="148" r="6" fill="#d6455b"/><text x="136" y="168" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">under(下)</text>' +
+      '<circle class="vh-dot" cx="154" cy="90" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="94" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="prep2">' +
+      '<rect x="174" y="82" width="154" height="96" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="251" y="102" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">前後左右方位詞</text>' +
+      '<text x="251" y="124" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">in front of (前面)</text>' +
+      '<text x="251" y="142" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">behind (後面) / next to (旁)</text>' +
+      '<text x="251" y="160" text-anchor="middle" font-size="11" font-weight="700" fill="#0d5c42">between A and B (之間)</text>' +
+      '<circle class="vh-dot" cx="318" cy="90" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="94" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-eng:4'] = {
+  title: '點點看：時間介系詞 (at / on / in) 與序數日期',
+  def: 'prep',
+  spots: {
+    prep: ['時間介系詞金字塔：at 精確點 → on 特定天 → in 長時間', 'at ＋ 幾點幾分 / at night；on ＋ 星期 / 日期（on Monday, on May 5）；in ＋ 月份 / 季節 / 年份（in May, in 2026）。'],
+    time: ['詢問時間與回答：What time is it?', '順讀法：7:15 = seven fifteen；7:30 = seven thirty。詢問活動在幾點用 What time do you...? 回答用 at + 時間。'],
+    date: ['日期與序數：1st, 2nd, 3rd, 4th...', '詢問日期：What\'s the date today? 回答用月份＋序數：It\'s May 1st (first) / 2nd (second) / 3rd (third)。注意：12th 寫作 twelfth，20th 寫作 twentieth。']
+  },
+  svg: '<svg viewBox="0 0 340 190" role="img" aria-label="時間日期介系詞圖解">' +
+    '<g class="vh" data-spot="prep">' +
+      '<rect x="12" y="14" width="152" height="164" rx="10" fill="#ede9fe" stroke="#7c5cd6" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#4b2f8a">時間介系詞金字塔</text>' +
+      '<polygon points="88,44 58,82 118,82" fill="#fca5a5" stroke="#d6455b" stroke-width="1.5"/>' +
+      '<text x="88" y="75" text-anchor="middle" font-size="10.5" font-weight="800" fill="#a32418">at 幾點</text>' +
+      '<polygon points="54,86 122,86 138,120 38,120" fill="#fde68a" stroke="#e08a00" stroke-width="1.5"/>' +
+      '<text x="88" y="107" text-anchor="middle" font-size="10.5" font-weight="800" fill="#8a4d00">on 星期/日期</text>' +
+      '<polygon points="34,124 142,124 156,158 20,158" fill="#a7f3d0" stroke="#159a6c" stroke-width="1.5"/>' +
+      '<text x="88" y="145" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0d5c42">in 月份/季節/年</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="time">' +
+      '<rect x="174" y="14" width="154" height="78" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="251" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">What time is it?</text>' +
+      '<text x="251" y="56" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">7:15 → seven fifteen</text>' +
+      '<text x="251" y="76" text-anchor="middle" font-size="11" fill="#5a6a8a">at ＋ 時刻 (at 7:30)</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="date">' +
+      '<rect x="174" y="102" width="154" height="76" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="251" y="122" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">日期與序數</text>' +
+      '<text x="251" y="144" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">1st, 2nd, 3rd, 4th...</text>' +
+      '<text x="251" y="164" text-anchor="middle" font-size="10.5" fill="#8a4d00">on May 1st (特定日期用on)</text>' +
+      '<circle class="vh-dot" cx="318" cy="110" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="114" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-eng:5'] = {
+  title: '點點看：現在簡單式肯定與否定分岔路',
+  def: 's3',
+  spots: {
+    s12: ['第一、二人稱與複數：I / You / We / They', '肯定句直接用「原形動詞」（I like dogs.）；否定句用「don\'t + 原形動詞」（They don\'t play basketball.）。'],
+    s3: ['第三人稱單數：He / She / It / 單數名詞', '肯定句動詞必須字尾加 -s / -es / 去y加-ies（He likes dogs. / She studies.）；否定句用「doesn\'t + 原形動詞」（s 被 doesn\'t 吸走，動詞變回原形！）。'],
+    es: ['三單動詞字尾變化規則', '一般加 -s；字尾 s/x/ch/sh/o 加 -es（watches, goes）；子音＋y 去 y 加 -ies（flies）；不規則 have → has。']
+  },
+  svg: '<svg viewBox="0 0 340 190" role="img" aria-label="現在簡單式肯定與否定圖解">' +
+    '<g class="vh" data-spot="s12">' +
+      '<rect x="12" y="14" width="152" height="106" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">I / You / We / They</text>' +
+      '<rect x="24" y="46" width="128" height="28" rx="6" fill="#fff"/><text x="88" y="64" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0d5c42">肯定：＋ V原形</text>' +
+      '<rect x="24" y="82" width="128" height="28" rx="6" fill="#a7f3d0"/><text x="88" y="100" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0d5c42">否定：don\'t ＋ V原形</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="s3">' +
+      '<rect x="174" y="14" width="154" height="106" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="251" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#a32418">He / She / It (三單)</text>' +
+      '<rect x="186" y="46" width="130" height="28" rx="6" fill="#fff"/><text x="251" y="64" text-anchor="middle" font-size="11.5" font-weight="800" fill="#a32418">肯定：＋ V-s / V-es</text>' +
+      '<rect x="186" y="82" width="130" height="28" rx="6" fill="#fecaca"/><text x="251" y="100" text-anchor="middle" font-size="11.5" font-weight="800" fill="#a32418">否定：doesn\'t ＋ V原形</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="es">' +
+      '<rect x="12" y="130" width="316" height="48" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="170" y="150" text-anchor="middle" font-size="11.5" font-weight="800" fill="#8a4d00">三單字尾：+s / +es (go→goes, watch→watches) / 去y+ies</text>' +
+      '<text x="170" y="168" text-anchor="middle" font-size="11" fill="#a32418">★ 特殊記憶：have → has；否定句見 doesn\'t 後面一定要用原形！</text>' +
+      '<circle class="vh-dot" cx="318" cy="138" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="142" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-eng:6'] = {
+  title: '點點看：現在簡單式疑問句 (Do / Does) 與簡答',
+  def: 'does',
+  spots: {
+    doq: ['Do 問句：Do + I / you / we / they + V原形?', '用於第一、二人稱與複數主詞。例如：Do you like music? → Yes, I do. / No, I don\'t.。'],
+    does: ['Does 問句：Does + he / she / it + V原形?', '助動詞 Does 已經幫你把三單的 s 吸走了，所以後面的動詞「一定要恢復原形」！不可寫 Does he likes...。'],
+    wh: ['Wh- 疑問詞問句結構：Wh- + do/does + 主詞 + V原形?', 'What do you want? / Where does she live? 疑問詞放最前面，後面一樣遵守 do/does ＋ 主詞 ＋ 原形動詞。']
+  },
+  svg: '<svg viewBox="0 0 340 190" role="img" aria-label="現在簡單式疑問句圖解">' +
+    '<g class="vh" data-spot="doq">' +
+      '<rect x="12" y="14" width="152" height="106" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">Do 問句與簡答</text>' +
+      '<text x="88" y="58" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">Do you like cats?</text>' +
+      '<text x="88" y="80" text-anchor="middle" font-size="11" font-weight="700" fill="#159a6c">Yes, I do.</text>' +
+      '<text x="88" y="100" text-anchor="middle" font-size="11" font-weight="700" fill="#d6455b">No, I don\'t.</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="does">' +
+      '<rect x="174" y="14" width="154" height="106" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="251" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#a32418">Does 問句（三單）</text>' +
+      '<text x="251" y="58" text-anchor="middle" font-size="11" font-weight="800" fill="#a32418">Does he play sports?</text>' +
+      '<text x="251" y="78" text-anchor="middle" font-size="10.5" fill="#22304d">↑ play 必須用原形！</text>' +
+      '<text x="251" y="100" text-anchor="middle" font-size="11" font-weight="700" fill="#0d5c42">Yes, he does. / No, doesn\'t.</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="wh">' +
+      '<rect x="12" y="130" width="316" height="48" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="170" y="150" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">Wh- 問句：What / Where / When ＋ do/does ＋ 主詞 ＋ V原?</text>' +
+      '<text x="170" y="168" text-anchor="middle" font-size="11" fill="#5a6a8a">★ Who 當主詞時不加 do/does：Who likes apples? (後接三單V-s)</text>' +
+      '<circle class="vh-dot" cx="318" cy="138" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="142" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-eng:7'] = {
+  title: '點點看：頻率副詞比例尺與句子位置',
+  def: 'scale',
+  spots: {
+    scale: ['頻率副詞高低順序（100% → 0%）', 'always(100%) > usually(80%) > often(60%) > sometimes(30%) > seldom(10%) > never(0%)。其中 seldom 與 never 本身具否定意味，不可再與 not 連用！'],
+    pos: ['黃金位置口訣：be 助後、一般動前', '頻率副詞放在「be 動詞或助動詞之後」（He is always happy.）、放在「一般動詞之前」（He always gets up early.）；但簡答句中要放在 be/助動詞之前（Yes, I always am.）。'],
+    ask: ['詢問頻率：How often + do/does + 主詞 + V原?', '回答可用頻率副詞，也可用次數：once a week（一週一次）、twice a day（一天兩次）、three times a month（一個月三次）。']
+  },
+  svg: '<svg viewBox="0 0 340 190" role="img" aria-label="頻率副詞圖解">' +
+    '<g class="vh" data-spot="scale">' +
+      '<rect x="12" y="14" width="316" height="68" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="170" y="33" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">頻率副詞比例尺（100% → 0%）</text>' +
+      '<rect x="20" y="42" width="52" height="28" rx="5" fill="#159a6c"/><text x="46" y="59" text-anchor="middle" font-size="10" font-weight="800" fill="#fff">always</text>' +
+      '<rect x="75" y="42" width="52" height="28" rx="5" fill="#2d7ff9"/><text x="101" y="59" text-anchor="middle" font-size="10" font-weight="800" fill="#fff">usually</text>' +
+      '<rect x="130" y="42" width="46" height="28" rx="5" fill="#60a5fa"/><text x="153" y="59" text-anchor="middle" font-size="10" font-weight="800" fill="#fff">often</text>' +
+      '<rect x="179" y="42" width="58" height="28" rx="5" fill="#e08a00"/><text x="208" y="59" text-anchor="middle" font-size="9.5" font-weight="800" fill="#fff">sometimes</text>' +
+      '<rect x="240" y="42" width="42" height="28" rx="5" fill="#fca5a5"/><text x="261" y="59" text-anchor="middle" font-size="9.5" font-weight="800" fill="#a32418">seldom</text>' +
+      '<rect x="285" y="42" width="36" height="28" rx="5" fill="#d6455b"/><text x="303" y="59" text-anchor="middle" font-size="9.5" font-weight="800" fill="#fff">never</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="pos">' +
+      '<rect x="12" y="92" width="166" height="86" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="95" y="112" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">位置：be 助後・動前</text>' +
+      '<text x="95" y="134" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">He is [always] happy.</text>' +
+      '<text x="95" y="154" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">He [always] studies.</text>' +
+      '<text x="95" y="170" text-anchor="middle" font-size="10" fill="#a32418">簡答除外：Yes, he always is.</text>' +
+      '<circle class="vh-dot" cx="168" cy="100" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="168" y="104" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="ask">' +
+      '<rect x="186" y="92" width="142" height="86" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="257" y="112" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">問頻率：How often</text>' +
+      '<text x="257" y="134" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">once a week (一週1次)</text>' +
+      '<text x="257" y="152" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">twice a day (一天2次)</text>' +
+      '<text x="257" y="170" text-anchor="middle" font-size="10.5" fill="#5a6a8a">three times a month</text>' +
+      '<circle class="vh-dot" cx="318" cy="100" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="104" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-eng:8'] = {
+  title: '點點看：現在進行式公式與 V-ing 變化規則',
+  def: 'form',
+  spots: {
+    form: ['現在進行式公式：be (am / is / are) ＋ V-ing', '表示「此時此刻正在進行的動作」，常搭配 now, right now, Look!, Listen!。千萬不能漏掉前面的 be 動詞！'],
+    ing: ['動詞加 -ing 三大變化規則', '① 直接加 -ing（playing）；② 字尾不發音 e，去 e 加 -ing（write → writing）；③ 單音節「短母音＋單子音」重複字尾加 -ing（run → running, swim → swimming）。'],
+    stat: ['不可用進行式的狀態動詞', 'like, love, know, have(擁有), want 等表示心理狀態或擁有的動詞，通常用現在簡單式，不用進行式。']
+  },
+  svg: '<svg viewBox="0 0 340 190" role="img" aria-label="現在進行式圖解">' +
+    '<g class="vh" data-spot="form">' +
+      '<rect x="12" y="14" width="316" height="58" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="170" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">現在進行式 ＝ be (am / is / are) ＋ V-ing</text>' +
+      '<text x="170" y="55" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">關鍵字：now, right now, Look!, Listen!（be 動詞不可漏）</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="ing">' +
+      '<rect x="12" y="82" width="186" height="96" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="105" y="102" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">V-ing 三大拼字規則</text>' +
+      '<text x="105" y="123" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">① 一般直接加：play → playing</text>' +
+      '<text x="105" y="143" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">② 去不發音e：make → making</text>' +
+      '<text x="105" y="163" text-anchor="middle" font-size="11" font-weight="800" fill="#a32418">③ 重複字尾：run → running</text>' +
+      '<circle class="vh-dot" cx="188" cy="90" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="188" y="94" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="stat">' +
+      '<rect x="206" y="82" width="122" height="96" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="267" y="102" text-anchor="middle" font-size="11.5" font-weight="800" fill="#a32418">不用進行式</text>' +
+      '<text x="267" y="125" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">like・love・know</text>' +
+      '<text x="267" y="145" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">want・have(擁有)</text>' +
+      '<text x="267" y="166" text-anchor="middle" font-size="10" fill="#5a6a8a">狀態動詞用簡單式</text>' +
+      '<circle class="vh-dot" cx="318" cy="90" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="94" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-eng:9'] = {
+  title: '點點看：過去簡單式時間軸與 did 用法',
+  def: 'verb',
+  spots: {
+    be: ['過去式 be 動詞：was / were', 'I / He / She / It 用 was（否定 wasn\'t）；You / We / They 用 were（否定 weren\'t）。疑問句將 Was/Were 移到句首。'],
+    verb: ['過去式一般動詞：規則 +ed 與不規則變化', '肯定句用過去式動詞（played, went, ate, saw）；否定句用「didn\'t + 原形動詞」；疑問句用「Did + 主詞 + 原形動詞?」。'],
+    time: ['過去式四大時間標記', 'yesterday（昨天）、last + 時間（last night/week）、時間 + ago（two days ago）、this morning（今天早上已過）。']
+  },
+  svg: '<svg viewBox="0 0 340 190" role="img" aria-label="過去簡單式圖解">' +
+    '<g class="vh" data-spot="time">' +
+      '<line x1="20" y1="42" x2="318" y2="42" stroke="#5a6a8a" stroke-width="2.5"/>' +
+      '<polygon points="316,37 326,42 316,47" fill="#5a6a8a"/>' +
+      '<circle cx="110" cy="42" r="6" fill="#d6455b"/>' +
+      '<circle cx="240" cy="42" r="5" fill="#2d7ff9"/>' +
+      '<text x="110" y="26" text-anchor="middle" font-size="11.5" font-weight="800" fill="#a32418">PAST (yesterday / ...ago / last...)</text>' +
+      '<text x="240" y="60" text-anchor="middle" font-size="10.5" font-weight="700" fill="#20509e">NOW</text>' +
+      '<circle class="vh-dot" cx="24" cy="24" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="24" y="28" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="be">' +
+      '<rect x="12" y="74" width="144" height="104" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="84" y="94" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">過去式 be 動詞</text>' +
+      '<text x="84" y="118" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">am / is → was</text>' +
+      '<text x="84" y="138" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">are → were</text>' +
+      '<text x="84" y="160" text-anchor="middle" font-size="10.5" fill="#8a4d00">否定：wasn\'t / weren\'t</text>' +
+      '<circle class="vh-dot" cx="146" cy="82" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="146" y="86" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="verb">' +
+      '<rect x="166" y="74" width="162" height="104" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="247" y="94" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">過去式一般動詞</text>' +
+      '<text x="247" y="116" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">肯定：V-ed / 不規則(went)</text>' +
+      '<text x="247" y="138" text-anchor="middle" font-size="11" font-weight="800" fill="#a32418">否定：didn\'t ＋ V原形</text>' +
+      '<text x="247" y="160" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">疑問：Did ＋ 主詞 ＋ V原?</text>' +
+      '<circle class="vh-dot" cx="318" cy="82" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="86" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
