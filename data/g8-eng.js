@@ -443,7 +443,7 @@ window.VISUALS['g8-eng:0'] = {
       '<line x1="214" y1="54" x2="214" y2="132" stroke="#d6455b" stroke-width="3"/>' +
       '<circle cx="214" cy="138" r="6" fill="#d6455b"/>' +
       '<rect x="190" y="20" width="134" height="34" rx="8" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
-      '<text x="257" y="42" text-anchor="middle" font-size="12" font-weight="800" fill="#a32418">when ＋ 過去式 V-ed</text>' +
+      '<text x="246" y="42" text-anchor="middle" font-size="11" font-weight="800" fill="#a32418">when ＋ 過去式 V-ed</text>' +
       '<circle class="vh-dot" cx="314" cy="26" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="314" y="30" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
     '</g>' +
@@ -550,7 +550,7 @@ window.VISUALS['g8-eng:3'] = {
     '</g>' +
     '<g class="vh" data-spot="trans">' +
       '<rect x="12" y="112" width="316" height="70" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
-      '<text x="170" y="134" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0d5c42">交通方式互換：by（無冠詞）⇄ take / ride（有冠詞）</text>' +
+      '<text x="156" y="134" text-anchor="middle" font-size="11" font-weight="800" fill="#0d5c42">交通方式互換：by（無冠詞）⇄ take / ride（有）</text>' +
       '<text x="170" y="156" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">go to school by bus ＝ take a bus to school</text>' +
       '<text x="170" y="172" text-anchor="middle" font-size="10.5" fill="#5a6a8a">走路用 on foot ＝ walk to ...</text>' +
       '<circle class="vh-dot" cx="318" cy="120" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
@@ -584,7 +584,7 @@ window.VISUALS['g8-eng:4'] = {
     '</g>' +
     '<g class="vh" data-spot="pron">' +
       '<rect x="12" y="144" width="316" height="42" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
-      '<text x="170" y="169" text-anchor="middle" font-size="11.5" font-weight="800" fill="#a32418">物為 it / them 時：只能用 Give it to me.（禁 Give me it）</text>' +
+      '<text x="156" y="169" text-anchor="middle" font-size="10.5" font-weight="800" fill="#a32418">物為 it / them：只能 Give it to me.（禁 Give me it）</text>' +
       '<circle class="vh-dot" cx="318" cy="152" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="318" y="156" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
     '</g>' +
@@ -602,8 +602,7 @@ window.VISUALS['g8-eng:5'] = {
   svg: '<svg viewBox="0 0 340 195" role="img" aria-label="連綴動詞搭配圖解">' +
     '<rect x="14" y="64" width="96" height="58" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>' +
     '<text x="62" y="88" text-anchor="middle" font-size="12" font-weight="800" fill="#22304d">感官連綴動詞</text>' +
-    '<text x="62" y="106" text-anchor="middle" font-size="10" fill="#5a6a8a">look/sound/feel</text>' +
-    '<text x="62" y="117" text-anchor="middle" font-size="10" fill="#5a6a8a">taste/smell</text>' +
+    '<text x="62" y="105" text-anchor="middle" font-size="10" fill="#5a6a8a">look/sound/feel<tspan x="62" dy="12">taste/smell</tspan></text>' +
     '<line x1="110" y1="80" x2="146" y2="50" stroke="#2d7ff9" stroke-width="2"/>' +
     '<line x1="110" y1="106" x2="146" y2="136" stroke="#159a6c" stroke-width="2"/>' +
     '<g class="vh" data-spot="adj">' +
@@ -641,7 +640,7 @@ window.VISUALS['g8-eng:6'] = {
   svg: '<svg viewBox="0 0 340 195" role="img" aria-label="原級與比較級圖解">' +
     '<g class="vh" data-spot="eq">' +
       '<rect x="12" y="14" width="152" height="106" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
-      '<text x="88" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0d5c42">原級比較（天平平衡）</text>' +
+      '<text x="78" y="34" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0d5c42">原級比較（天平平衡）</text>' +
       '<rect x="34" y="54" width="38" height="32" rx="4" fill="#159a6c"/><text x="53" y="75" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">A</text>' +
       '<text x="88" y="75" text-anchor="middle" font-size="13" font-weight="800" fill="#0d5c42">＝</text>' +
       '<rect x="104" y="54" width="38" height="32" rx="4" fill="#159a6c"/><text x="123" y="75" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">B</text>' +
@@ -651,7 +650,7 @@ window.VISUALS['g8-eng:6'] = {
     '</g>' +
     '<g class="vh" data-spot="comp">' +
       '<rect x="176" y="14" width="152" height="106" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
-      '<text x="252" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">比較級（兩者比高下）</text>' +
+      '<text x="240" y="34" text-anchor="middle" font-size="11.5" font-weight="800" fill="#20509e">比較級（兩者比高下）</text>' +
       '<rect x="198" y="44" width="38" height="44" rx="4" fill="#2d7ff9"/><text x="217" y="71" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">A</text>' +
       '<text x="252" y="72" text-anchor="middle" font-size="13" font-weight="800" fill="#20509e">＞</text>' +
       '<rect x="268" y="62" width="38" height="26" rx="4" fill="#93c5fd"/><text x="287" y="80" text-anchor="middle" font-size="11" font-weight="700" fill="#20509e">B</text>' +
@@ -661,7 +660,7 @@ window.VISUALS['g8-eng:6'] = {
     '</g>' +
     '<g class="vh" data-spot="mod">' +
       '<rect x="12" y="130" width="316" height="52" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
-      '<text x="170" y="150" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">修飾比較級：用 much / a lot / even（不可用 very）</text>' +
+      '<text x="156" y="150" text-anchor="middle" font-size="11" font-weight="800" fill="#8a4d00">修飾比較級：much / a lot / even（不可 very）</text>' +
       '<text x="170" y="169" text-anchor="middle" font-size="11" fill="#5a6a8a">不規則變化：good → better ｜ bad → worse ｜ many → more</text>' +
       '<circle class="vh-dot" cx="318" cy="138" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="318" y="142" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
@@ -698,7 +697,7 @@ window.VISUALS['g8-eng:7'] = {
     '</g>' +
     '<g class="vh" data-spot="oneof">' +
       '<rect x="12" y="142" width="316" height="44" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
-      '<text x="170" y="168" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0d5c42">one of the + 最高級 + 複數名詞（配單數動詞 is/was）</text>' +
+      '<text x="156" y="168" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0d5c42">one of the + 最高級 + 複數N（配單數動詞 is）</text>' +
       '<circle class="vh-dot" cx="318" cy="150" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="318" y="154" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
     '</g>' +
@@ -727,17 +726,17 @@ window.VISUALS['g8-eng:8'] = {
       '<rect x="176" y="14" width="152" height="96" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
       '<text x="252" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#a32418">形副同形陷阱</text>' +
       '<text x="252" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">fast / hard / late / early</text>' +
-      '<text x="252" y="76" text-anchor="middle" font-size="10.5" fill="#5a6a8a">hard（努力）≠ hardly（幾乎不）</text>' +
+      '<text x="252" y="76" text-anchor="middle" font-size="10.5" fill="#5a6a8a">hard(努力) ≠ hardly(幾乎不)</text>' +
       '<text x="252" y="94" text-anchor="middle" font-size="10.5" fill="#5a6a8a">late（晚）≠ lately（最近）</text>' +
       '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
     '</g>' +
     '<g class="vh" data-spot="comp">' +
-      '<rect x="12" y="122" width="316" height="60" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
-      '<text x="170" y="144" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0d5c42">副詞比較級／最高級（最高級 the 可省）</text>' +
-      '<text x="170" y="166" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">fast → faster → (the) fastest ｜ carefully → more / (the) most carefully</text>' +
-      '<circle class="vh-dot" cx="318" cy="130" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
-      '<text x="318" y="134" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+      '<rect x="12" y="118" width="316" height="66" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="170" y="137" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">副詞比較級／最高級（最高級 the 可省）</text>' +
+      '<text x="170" y="155" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">fast → faster → (the) fastest<tspan x="170" dy="16">carefully → more / (the) most carefully</tspan></text>' +
+      '<circle class="vh-dot" cx="318" cy="126" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="130" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
     '</g>' +
   '</svg>'
 };
@@ -754,13 +753,13 @@ window.VISUALS['g8-eng:9'] = {
     '<g class="vh" data-spot="sub">' +
       '<rect x="12" y="14" width="316" height="62" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
       '<text x="170" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#8a4d00">if / when 條件與時間子句：現在代未來</text>' +
-      '<text x="170" y="58" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">If it rains（現在式）tomorrow, we will stay（未來式）home.</text>' +
+      '<text x="170" y="58" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">If it rains (現在式), we will stay (未來式) home.</text>' +
       '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
     '</g>' +
     '<g class="vh" data-spot="make">' +
       '<rect x="12" y="88" width="152" height="96" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
-      '<text x="88" y="110" text-anchor="middle" font-size="12.5" font-weight="800" fill="#a32418">使役動詞（強迫／允許）</text>' +
+      '<text x="78" y="110" text-anchor="middle" font-size="11" font-weight="800" fill="#a32418">使役動詞（強迫／允許）</text>' +
       '<text x="88" y="132" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">make / have / let</text>' +
       '<text x="88" y="154" text-anchor="middle" font-size="11" font-weight="800" fill="#a32418">＋ 受詞 ＋ 原形 V</text>' +
       '<text x="88" y="172" text-anchor="middle" font-size="10" fill="#5a6a8a">（help 可加可不加 to）</text>' +
@@ -769,7 +768,7 @@ window.VISUALS['g8-eng:9'] = {
     '</g>' +
     '<g class="vh" data-spot="sense">' +
       '<rect x="176" y="88" width="152" height="96" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
-      '<text x="252" y="110" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">感官動詞（視覺／聽覺）</text>' +
+      '<text x="240" y="110" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">感官動詞（視覺／聽覺）</text>' +
       '<text x="252" y="132" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">see / watch / hear</text>' +
       '<text x="252" y="154" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">＋ 受詞 ＋ V / V-ing</text>' +
       '<text x="252" y="172" text-anchor="middle" font-size="10" fill="#5a6a8a">V（全程）／V-ing（正發生）</text>' +

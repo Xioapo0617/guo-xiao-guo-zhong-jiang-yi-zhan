@@ -463,10 +463,10 @@ window.VISUALS['g7-eng:1'] = {
     '<g class="vh" data-spot="demo">' +
       '<rect x="12" y="14" width="166" height="106" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
       '<text x="95" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">指示代名詞 2×2</text>' +
-      '<rect x="22" y="42" width="70" height="32" rx="5" fill="#fff"/><text x="57" y="57" text-anchor="middle" font-size="11" font-weight="800" fill="#2d7ff9">this (近單)</text><text x="57" y="70" text-anchor="middle" font-size="9.5" fill="#5a6a8a">→ It is</text>' +
-      '<rect x="98" y="42" width="70" height="32" rx="5" fill="#fff"/><text x="133" y="57" text-anchor="middle" font-size="11" font-weight="800" fill="#d6455b">that (遠單)</text><text x="133" y="70" text-anchor="middle" font-size="9.5" fill="#5a6a8a">→ It is</text>' +
-      '<rect x="22" y="80" width="70" height="32" rx="5" fill="#ffe1a8"/><text x="57" y="95" text-anchor="middle" font-size="11" font-weight="800" fill="#2d7ff9">these (近複)</text><text x="57" y="108" text-anchor="middle" font-size="9.5" fill="#5a6a8a">→ They are</text>' +
-      '<rect x="98" y="80" width="70" height="32" rx="5" fill="#ffe1a8"/><text x="133" y="95" text-anchor="middle" font-size="11" font-weight="800" fill="#d6455b">those (遠複)</text><text x="133" y="108" text-anchor="middle" font-size="9.5" fill="#5a6a8a">→ They are</text>' +
+      '<rect x="22" y="42" width="70" height="32" rx="5" fill="#fff"/><text x="57" y="57" text-anchor="middle" font-size="11" font-weight="800" fill="#2d7ff9">this (近單)<tspan x="57" dy="13" font-size="9.5" font-weight="400" fill="#5a6a8a">→ It is</tspan></text>' +
+      '<rect x="98" y="42" width="70" height="32" rx="5" fill="#fff"/><text x="133" y="57" text-anchor="middle" font-size="11" font-weight="800" fill="#d6455b">that (遠單)<tspan x="133" dy="13" font-size="9.5" font-weight="400" fill="#5a6a8a">→ It is</tspan></text>' +
+      '<rect x="22" y="80" width="70" height="32" rx="5" fill="#ffe1a8"/><text x="57" y="95" text-anchor="middle" font-size="11" font-weight="800" fill="#2d7ff9">these (近複)<tspan x="57" dy="13" font-size="9.5" font-weight="400" fill="#5a6a8a">→ They are</tspan></text>' +
+      '<rect x="98" y="80" width="70" height="32" rx="5" fill="#ffe1a8"/><text x="133" y="95" text-anchor="middle" font-size="11" font-weight="800" fill="#d6455b">those (遠複)<tspan x="133" dy="13" font-size="9.5" font-weight="400" fill="#5a6a8a">→ They are</tspan></text>' +
       '<circle class="vh-dot" cx="168" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="168" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
     '</g>' +
@@ -481,8 +481,8 @@ window.VISUALS['g7-eng:1'] = {
     '</g>' +
     '<g class="vh" data-spot="plur">' +
       '<rect x="12" y="130" width="316" height="48" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
-      '<text x="170" y="150" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0d5c42">名詞複數：+s / +es (box→boxes) / 去y+ies (baby→babies)</text>' +
-      '<text x="170" y="168" text-anchor="middle" font-size="11" fill="#5a6a8a">不規則：man→men, woman→women, child→children, foot→feet</text>' +
+      '<text x="158" y="150" text-anchor="middle" font-size="11" font-weight="800" fill="#0d5c42">複數：+s / +es (boxes) / 去y+ies (babies)</text>' +
+      '<text x="158" y="168" text-anchor="middle" font-size="10.5" fill="#5a6a8a">不規則：man→men, child→children, foot→feet</text>' +
       '<circle class="vh-dot" cx="318" cy="138" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="318" y="142" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
     '</g>' +
@@ -537,7 +537,7 @@ window.VISUALS['g7-eng:3'] = {
     '<g class="vh" data-spot="there">' +
       '<rect x="12" y="14" width="316" height="58" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
       '<text x="170" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">There is / There are ＋ 名詞 ＋ 地點</text>' +
-      '<text x="170" y="55" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">is ＋ 單數/不可數 (There is a cat.) ｜ are ＋ 複數 (There are two dogs.)</text>' +
+      '<text x="170" y="55" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">is ＋ 單數/不可數 (a cat) ｜ are ＋ 複數 (two dogs)</text>' +
       '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
     '</g>' +
@@ -632,8 +632,8 @@ window.VISUALS['g7-eng:5'] = {
     '</g>' +
     '<g class="vh" data-spot="es">' +
       '<rect x="12" y="130" width="316" height="48" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
-      '<text x="170" y="150" text-anchor="middle" font-size="11.5" font-weight="800" fill="#8a4d00">三單字尾：+s / +es (go→goes, watch→watches) / 去y+ies</text>' +
-      '<text x="170" y="168" text-anchor="middle" font-size="11" fill="#a32418">★ 特殊記憶：have → has；否定句見 doesn\'t 後面一定要用原形！</text>' +
+      '<text x="158" y="150" text-anchor="middle" font-size="11" font-weight="800" fill="#8a4d00">三單：+s / +es (goes, watches) / 去y+ies</text>' +
+      '<text x="158" y="168" text-anchor="middle" font-size="10.5" fill="#a32418">★ have → has；doesn\'t 後面必接原形動詞！</text>' +
       '<circle class="vh-dot" cx="318" cy="138" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="318" y="142" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
     '</g>' +
@@ -669,8 +669,8 @@ window.VISUALS['g7-eng:6'] = {
     '</g>' +
     '<g class="vh" data-spot="wh">' +
       '<rect x="12" y="130" width="316" height="48" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
-      '<text x="170" y="150" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">Wh- 問句：What / Where / When ＋ do/does ＋ 主詞 ＋ V原?</text>' +
-      '<text x="170" y="168" text-anchor="middle" font-size="11" fill="#5a6a8a">★ Who 當主詞時不加 do/does：Who likes apples? (後接三單V-s)</text>' +
+      '<text x="158" y="150" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0d5c42">Wh-：What / Where ＋ do/does ＋ 主詞 ＋ V原?</text>' +
+      '<text x="158" y="168" text-anchor="middle" font-size="10.5" fill="#5a6a8a">★ Who 當主詞不加 do/does：Who likes apples?</text>' +
       '<circle class="vh-dot" cx="318" cy="138" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="318" y="142" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
     '</g>' +
@@ -709,7 +709,7 @@ window.VISUALS['g7-eng:7'] = {
     '</g>' +
     '<g class="vh" data-spot="ask">' +
       '<rect x="186" y="92" width="142" height="86" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
-      '<text x="257" y="112" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">問頻率：How often</text>' +
+      '<text x="247" y="112" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0d5c42">問頻率：How often</text>' +
       '<text x="257" y="134" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">once a week (一週1次)</text>' +
       '<text x="257" y="152" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">twice a day (一天2次)</text>' +
       '<text x="257" y="170" text-anchor="middle" font-size="10.5" fill="#5a6a8a">three times a month</text>' +
@@ -770,10 +770,10 @@ window.VISUALS['g7-eng:9'] = {
       '<polygon points="316,37 326,42 316,47" fill="#5a6a8a"/>' +
       '<circle cx="110" cy="42" r="6" fill="#d6455b"/>' +
       '<circle cx="240" cy="42" r="5" fill="#2d7ff9"/>' +
-      '<text x="110" y="26" text-anchor="middle" font-size="11.5" font-weight="800" fill="#a32418">PAST (yesterday / ...ago / last...)</text>' +
+      '<text x="120" y="26" text-anchor="middle" font-size="11.5" font-weight="800" fill="#a32418">PAST (yesterday / ...ago / last...)</text>' +
       '<text x="240" y="60" text-anchor="middle" font-size="10.5" font-weight="700" fill="#20509e">NOW</text>' +
-      '<circle class="vh-dot" cx="24" cy="24" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
-      '<text x="24" y="28" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+      '<circle class="vh-dot" cx="320" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="320" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
     '</g>' +
     '<g class="vh" data-spot="be">' +
       '<rect x="12" y="74" width="144" height="104" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +

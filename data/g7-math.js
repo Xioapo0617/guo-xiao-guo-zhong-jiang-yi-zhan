@@ -532,9 +532,9 @@ window.VISUALS['g7-math:0'] = {
     '<g class="vh" data-spot="abs">' +
       '<path d="M62 78 Q116 32 170 78" fill="none" stroke="#d6455b" stroke-width="2" stroke-dasharray="4 3"/>' +
       '<path d="M170 78 Q224 32 278 78" fill="none" stroke="#d6455b" stroke-width="2" stroke-dasharray="4 3"/>' +
-      '<rect x="84" y="34" width="64" height="20" rx="6" fill="#ffe4e6" stroke="#d6455b" stroke-width="1.5"/>' +
+      '<rect x="84" y="33" width="64" height="22" rx="6" fill="#ffe4e6" stroke="#d6455b" stroke-width="1.5"/>' +
       '<text x="116" y="48" text-anchor="middle" font-size="11.5" font-weight="700" fill="#a32418">|-3| = 3</text>' +
-      '<rect x="192" y="34" width="64" height="20" rx="6" fill="#ffe4e6" stroke="#d6455b" stroke-width="1.5"/>' +
+      '<rect x="192" y="33" width="64" height="22" rx="6" fill="#ffe4e6" stroke="#d6455b" stroke-width="1.5"/>' +
       '<text x="224" y="48" text-anchor="middle" font-size="11.5" font-weight="700" fill="#a32418">|3| = 3</text>' +
       '<circle class="vh-dot" cx="170" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="170" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
@@ -584,23 +584,23 @@ window.VISUALS['g7-math:1'] = {
       '<rect x="12" y="16" width="152" height="96" rx="10" fill="#eef4fd" stroke="#2d7ff9" stroke-width="2"/>' +
       '<text x="88" y="36" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">乘除符號規則</text>' +
       '<rect x="22" y="46" width="62" height="24" rx="6" fill="#d1fae5" stroke="#159a6c" stroke-width="1.5"/>' +
-      '<text x="53" y="62" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0d5c42">(+)×(+) = +</text>' +
+      '<text x="53" y="62" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0d5c42">(+)×(+) = +</text>' +
       '<rect x="92" y="46" width="62" height="24" rx="6" fill="#d1fae5" stroke="#159a6c" stroke-width="1.5"/>' +
-      '<text x="123" y="62" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0d5c42">(-)×(-) = +</text>' +
+      '<text x="123" y="62" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0d5c42">(-)×(-) = +</text>' +
       '<rect x="22" y="78" width="132" height="24" rx="6" fill="#ffe4e6" stroke="#d6455b" stroke-width="1.5"/>' +
       '<text x="88" y="94" text-anchor="middle" font-size="11.5" font-weight="700" fill="#a32418">(+)×(-) 或 (-)×(+) = -</text>' +
       '<circle class="vh-dot" cx="156" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="156" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
     '</g>' +
     '<g class="vh" data-spot="order">' +
-      '<rect x="176" y="16" width="152" height="96" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<rect x="176" y="16" width="152" height="100" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
       '<text x="252" y="36" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">運算優先順序</text>' +
-      '<rect x="190" y="45" width="124" height="18" rx="5" fill="#ffc93c"/>' +
-      '<text x="252" y="58" text-anchor="middle" font-size="11" font-weight="700" fill="#4a3200">1. 括號 ( ) [ ] 最先</text>' +
-      '<rect x="190" y="67" width="124" height="18" rx="5" fill="#ffe1a8"/>' +
+      '<rect x="190" y="43" width="124" height="20" rx="5" fill="#ffc93c"/>' +
+      '<text x="252" y="57" text-anchor="middle" font-size="11" font-weight="700" fill="#4a3200">1. 括號 ( ) [ ] 最先</text>' +
+      '<rect x="190" y="66" width="124" height="20" rx="5" fill="#ffe1a8"/>' +
       '<text x="252" y="80" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">2. 先乘除（左→右）</text>' +
-      '<rect x="190" y="89" width="124" height="18" rx="5" fill="#fff9ec"/>' +
-      '<text x="252" y="102" text-anchor="middle" font-size="11" font-weight="700" fill="#5a6a8a">3. 後加減（左→右）</text>' +
+      '<rect x="190" y="89" width="124" height="20" rx="5" fill="#fff9ec"/>' +
+      '<text x="252" y="103" text-anchor="middle" font-size="11" font-weight="700" fill="#5a6a8a">3. 後加減（左→右）</text>' +
       '<circle class="vh-dot" cx="320" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="320" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
     '</g>' +
@@ -770,7 +770,7 @@ window.VISUALS['g7-math:5'] = {
     '</g>' +
     '<g class="vh" data-spot="word">' +
       '<rect x="16" y="150" width="308" height="30" rx="8" fill="#d1fae5" stroke="#159a6c" stroke-width="1.8"/>' +
-      '<text x="170" y="169" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">應用題：1.設 x → 2.列等式 → 3.解 x → 4.驗算合理性</text>' +
+      '<text x="158" y="169" text-anchor="middle" font-size="11" font-weight="800" fill="#0d5c42">應用題：1.設 x → 2.列式 → 3.解 x → 4.驗算</text>' +
       '<circle class="vh-dot" cx="314" cy="165" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="314" y="169" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
     '</g>' +
@@ -832,8 +832,8 @@ window.VISUALS['g7-math:7'] = {
       '<rect x="170" y="96" width="130" height="82" fill="#d1fae5" opacity="0.45"/>' +
       '<text x="235" y="46" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">第一象限 (+, +)</text>' +
       '<text x="105" y="46" text-anchor="middle" font-size="12.5" font-weight="800" fill="#8a4d00">第二象限 (-, +)</text>' +
-      '<text x="105" y="152" text-anchor="middle" font-size="12.5" font-weight="800" fill="#4b2f8a">第三象限 (-, -)</text>' +
-      '<text x="235" y="152" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0d5c42">第四象限 (+, -)</text>' +
+      '<text x="105" y="162" text-anchor="middle" font-size="12.5" font-weight="800" fill="#4b2f8a">第三象限 (-, -)</text>' +
+      '<text x="235" y="162" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0d5c42">第四象限 (+, -)</text>' +
       '<circle class="vh-dot" cx="292" cy="26" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="292" y="30" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
     '</g>' +
@@ -1008,14 +1008,14 @@ window.VISUALS['g7-math:11'] = {
     '</g>' +
     '<g class="vh" data-spot="front">' +
       '<rect x="158" y="14" width="170" height="86" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
-      '<text x="243" y="33" text-anchor="middle" font-size="11.5" font-weight="800" fill="#20509e">前視圖 &amp; 右視圖（L型積木）</text>' +
-      '<rect x="182" y="44" width="20" height="20" fill="#2d7ff9" stroke="#fff" stroke-width="1.5"/>' +
-      '<rect x="182" y="64" width="20" height="20" fill="#2d7ff9" stroke="#fff" stroke-width="1.5"/>' +
-      '<rect x="202" y="64" width="20" height="20" fill="#2d7ff9" stroke="#fff" stroke-width="1.5"/>' +
-      '<text x="202" y="94" text-anchor="middle" font-size="10.5" font-weight="700" fill="#20509e">前視</text>' +
-      '<rect x="272" y="44" width="20" height="20" fill="#159a6c" stroke="#fff" stroke-width="1.5"/>' +
-      '<rect x="272" y="64" width="20" height="20" fill="#159a6c" stroke="#fff" stroke-width="1.5"/>' +
-      '<text x="282" y="94" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0d5c42">右視</text>' +
+      '<text x="232" y="32" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">前視圖 &amp; 右視圖 (L型)</text>' +
+      '<rect x="182" y="40" width="20" height="20" fill="#2d7ff9" stroke="#fff" stroke-width="1.5"/>' +
+      '<rect x="182" y="60" width="20" height="20" fill="#2d7ff9" stroke="#fff" stroke-width="1.5"/>' +
+      '<rect x="202" y="60" width="20" height="20" fill="#2d7ff9" stroke="#fff" stroke-width="1.5"/>' +
+      '<text x="202" y="96" text-anchor="middle" font-size="10.5" font-weight="700" fill="#20509e">前視</text>' +
+      '<rect x="272" y="40" width="20" height="20" fill="#159a6c" stroke="#fff" stroke-width="1.5"/>' +
+      '<rect x="272" y="60" width="20" height="20" fill="#159a6c" stroke="#fff" stroke-width="1.5"/>' +
+      '<text x="282" y="96" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0d5c42">右視</text>' +
       '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
     '</g>' +

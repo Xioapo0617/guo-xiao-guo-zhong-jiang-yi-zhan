@@ -480,7 +480,7 @@ window.VISUALS['g7-geo:1'] = {
       '<path d="M92 24 Q122 96 92 168" fill="none" stroke="#159a6c" stroke-width="2"/>' +
       '<line x1="92" y1="24" x2="92" y2="168" stroke="#20509e" stroke-width="2" stroke-dasharray="3 3"/>' +
       '<rect x="176" y="16" width="152" height="74" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
-      '<text x="252" y="36" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">時區計算（東加西減）</text>' +
+      '<text x="240" y="36" text-anchor="middle" font-size="11.5" font-weight="800" fill="#8a4d00">時區計算（東加西減）</text>' +
       '<text x="252" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">360° ÷ 24hr ＝ 15°/小時</text>' +
       '<text x="252" y="76" text-anchor="middle" font-size="10.5" fill="#5a6a8a">往東跨時區＋時間｜往西－</text>' +
       '<circle class="vh-dot" cx="318" cy="24" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
@@ -517,8 +517,8 @@ window.VISUALS['g7-geo:2'] = {
       '<text x="50" y="86" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
     '</g>' +
     '<g class="vh" data-spot="mtn">' +
-      '<polygon points="124,118 164,62 198,84 234,44 268,108 286,76 306,118" fill="#fde68a" stroke="#e08a00" stroke-width="2"/>' +
-      '<text x="234" y="38" text-anchor="middle" font-size="10" font-weight="800" fill="#8a4d00">玉山/中央山脈</text>' +
+      '<polygon points="124,118 164,66 198,86 234,54 268,108 286,78 306,118" fill="#fde68a" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="234" y="48" text-anchor="middle" font-size="10" font-weight="800" fill="#8a4d00">玉山/中央山脈</text>' +
       '<text x="272" y="138" text-anchor="middle" font-size="10.5" font-weight="800" fill="#8a4d00">花東縱谷・海岸山脈</text>' +
       '<circle class="vh-dot" cx="234" cy="82" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="234" y="86" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
@@ -546,10 +546,8 @@ window.VISUALS['g7-geo:3'] = {
       '<text x="100" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">四大海岸分布</text>' +
       '<ellipse cx="100" cy="104" rx="28" ry="52" transform="rotate(14 100 104)" fill="#a7f3d0" stroke="#159a6c" stroke-width="2"/>' +
       '<text x="100" y="50" text-anchor="middle" font-size="10" font-weight="800" fill="#20509e">北：岬灣岩岸(良港)</text>' +
-      '<text x="44" y="106" text-anchor="middle" font-size="10" font-weight="800" fill="#8a4d00">西：沙岸</text>' +
-      '<text x="44" y="119" text-anchor="middle" font-size="9.5" fill="#5a6a8a">(潟湖沙洲)</text>' +
-      '<text x="152" y="106" text-anchor="middle" font-size="10" font-weight="800" fill="#a32418">東：斷層</text>' +
-      '<text x="152" y="119" text-anchor="middle" font-size="9.5" fill="#5a6a8a">(清水斷崖)</text>' +
+      '<text x="44" y="106" text-anchor="middle" font-size="10" font-weight="800" fill="#8a4d00">西：沙岸<tspan x="44" dy="14" font-size="9.5" font-weight="400" fill="#5a6a8a">(潟湖沙洲)</tspan></text>' +
+      '<text x="152" y="106" text-anchor="middle" font-size="10" font-weight="800" fill="#a32418">東：斷層<tspan x="152" dy="14" font-size="9.5" font-weight="400" fill="#5a6a8a">(清水斷崖)</tspan></text>' +
       '<text x="100" y="170" text-anchor="middle" font-size="10" font-weight="800" fill="#0d5c42">南：珊瑚礁岸(墾丁)</text>' +
       '<circle class="vh-dot" cx="178" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="178" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
@@ -565,7 +563,7 @@ window.VISUALS['g7-geo:3'] = {
     '</g>' +
     '<g class="vh" data-spot="cont">' +
       '<rect x="196" y="102" width="132" height="78" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
-      '<text x="262" y="122" text-anchor="middle" font-size="11.5" font-weight="800" fill="#a32418">大陸島：金門・馬祖</text>' +
+      '<text x="250" y="122" text-anchor="middle" font-size="11" font-weight="800" fill="#a32418">大陸島：金門・馬祖</text>' +
       '<text x="262" y="144" text-anchor="middle" font-size="10.5" fill="#22304d">海平面上升與大陸分離</text>' +
       '<text x="262" y="164" text-anchor="middle" font-size="10.5" font-weight="700" fill="#a32418">花崗岩地質・戰地風光</text>' +
       '<circle class="vh-dot" cx="318" cy="110" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
@@ -629,8 +627,8 @@ window.VISUALS['g7-geo:5'] = {
       '<text x="95" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">河川剖面：坡陡流急</text>' +
       '<polygon points="26,106 26,48 164,106" fill="#fde68a" stroke="#e08a00" stroke-width="1.5"/>' +
       '<path d="M32 50 Q80 78 164 104" fill="none" stroke="#2d7ff9" stroke-width="3.5"/>' +
-      '<text x="114" y="64" font-size="10.5" font-weight="700" fill="#20509e">短而急(利發電)</text>' +
-      '<text x="114" y="80" font-size="10" fill="#a32418">南部冬季成荒溪</text>' +
+      '<text x="104" y="64" font-size="10.5" font-weight="700" fill="#20509e">短而急(利發電)</text>' +
+      '<text x="104" y="80" font-size="10" fill="#a32418">南部冬季成荒溪</text>' +
       '<circle class="vh-dot" cx="168" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="168" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
     '</g>' +
@@ -717,9 +715,9 @@ window.VISUALS['g7-geo:7'] = {
     '<g class="vh" data-spot="push">' +
       '<rect x="174" y="14" width="154" height="106" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
       '<text x="251" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">都市化推拉理論</text>' +
-      '<rect x="186" y="44" width="130" height="28" rx="5" fill="#ffe4e6"/><text x="251" y="62" text-anchor="middle" font-size="10.5" font-weight="700" fill="#a32418">推力：鄉村就業少、就學難</text>' +
-      '<text x="251" y="84" text-anchor="middle" font-size="12" font-weight="800" fill="#2d7ff9">↓ 人口移往都市</text>' +
-      '<rect x="186" y="90" width="130" height="24" rx="5" fill="#bfdbfe"/><text x="251" y="106" text-anchor="middle" font-size="10.5" font-weight="800" fill="#20509e">拉力：工作多、醫療交通便</text>' +
+      '<rect x="186" y="41" width="130" height="24" rx="5" fill="#ffe4e6"/><text x="251" y="57" text-anchor="middle" font-size="10.5" font-weight="700" fill="#a32418">推力：鄉村就業少、就學難</text>' +
+      '<text x="251" y="82" text-anchor="middle" font-size="11.5" font-weight="800" fill="#2d7ff9">↓ 人口移往都市</text>' +
+      '<rect x="186" y="89" width="130" height="24" rx="5" fill="#bfdbfe"/><text x="251" y="105" text-anchor="middle" font-size="10.5" font-weight="800" fill="#20509e">拉力：工作多、醫療交通便</text>' +
       '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
     '</g>' +
@@ -744,7 +742,7 @@ window.VISUALS['g7-geo:8'] = {
   svg: '<svg viewBox="0 0 340 190" role="img" aria-label="台灣三級產業轉型圖解">' +
     '<g class="vh" data-spot="ind1">' +
       '<rect x="12" y="18" width="96" height="114" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
-      '<text x="60" y="40" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">第一級產業</text>' +
+      '<text x="52" y="40" text-anchor="middle" font-size="11" font-weight="800" fill="#0d5c42">第一級產業</text>' +
       '<text x="60" y="60" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">農林漁牧</text>' +
       '<text x="60" y="84" text-anchor="middle" font-size="10.5" fill="#5a6a8a">小農精耕</text>' +
       '<text x="60" y="102" text-anchor="middle" font-size="10.5" fill="#5a6a8a">精緻休閒農業</text>' +
@@ -755,7 +753,7 @@ window.VISUALS['g7-geo:8'] = {
     '<text x="113" y="78" font-size="14" font-weight="800" fill="#5a6a8a">→</text>' +
     '<g class="vh" data-spot="ind2">' +
       '<rect x="124" y="18" width="96" height="114" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
-      '<text x="172" y="40" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">第二級產業</text>' +
+      '<text x="164" y="40" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">第二級產業</text>' +
       '<text x="172" y="60" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">加工製造業</text>' +
       '<text x="172" y="84" text-anchor="middle" font-size="10.5" fill="#5a6a8a">勞力→重工→</text>' +
       '<text x="172" y="102" text-anchor="middle" font-size="10.5" font-weight="700" fill="#20509e">半導體科學園區</text>' +
@@ -766,7 +764,7 @@ window.VISUALS['g7-geo:8'] = {
     '<text x="225" y="78" font-size="14" font-weight="800" fill="#5a6a8a">→</text>' +
     '<g class="vh" data-spot="ind3">' +
       '<rect x="236" y="18" width="92" height="114" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
-      '<text x="282" y="40" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">第三級產業</text>' +
+      '<text x="274" y="40" text-anchor="middle" font-size="11" font-weight="800" fill="#8a4d00">第三級產業</text>' +
       '<text x="282" y="60" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">商業服務業</text>' +
       '<text x="282" y="84" text-anchor="middle" font-size="10.5" fill="#5a6a8a">零售金融觀光</text>' +
       '<text x="282" y="102" text-anchor="middle" font-size="10.5" fill="#5a6a8a">電商數位服務</text>' +
@@ -791,7 +789,7 @@ window.VISUALS['g7-geo:9'] = {
     '<g class="vh" data-spot="trans">' +
       '<rect x="12" y="14" width="316" height="58" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
       '<text x="170" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">交通路網：西部高鐵一日生活圈</text>' +
-      '<text x="170" y="55" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">西部：高鐵・國1/國3 ｜ 東部：雪山隧道(國5)・蘇花改・鐵路環島</text>' +
+      '<text x="170" y="55" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">西部：高鐵・國1/國3 ｜ 東部：雪隧(國5)・蘇花改・環島</text>' +
       '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
     '</g>' +

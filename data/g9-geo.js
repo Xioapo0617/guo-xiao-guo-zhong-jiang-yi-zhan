@@ -426,7 +426,7 @@ window.VISUALS['g9-geo:0'] = {
   svg: '<svg viewBox="0 0 340 198" role="img" aria-label="歐洲三大氣候與地形簡圖">' +
     '<g class="vh" data-spot="west">' +
       '<rect x="12" y="14" width="152" height="106" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
-      '<text x="88" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">西歐／北歐（海洋性）</text>' +
+      '<text x="78" y="34" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">西歐／北歐（海洋性）</text>' +
       '<path d="M24,78 Q56,56 88,62" fill="none" stroke="#d63a2f" stroke-width="3"/>' +
       '<text x="88" y="56" text-anchor="middle" font-size="10" font-weight="700" fill="#d63a2f">北大西洋暖流＋西風</text>' +
       '<text x="88" y="88" text-anchor="middle" font-size="10.5" fill="#22304d">終年有雨・冬暖夏涼</text>' +
@@ -551,14 +551,14 @@ window.VISUALS['g9-geo:3'] = {
       '<rect x="96" y="106" width="146" height="26" fill="#d1fae5" stroke="#159a6c" stroke-width="1.8"/>' +
       '<text x="169" y="123" text-anchor="middle" font-size="11" font-weight="800" fill="#0d5c42">中央大平原（密西西比河）</text>' +
       '<text x="169" y="76" text-anchor="middle" font-size="11" font-weight="700" fill="#d63a2f">南北氣流無阻 → 龍捲風</text>' +
-      '<text x="169" y="150" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0d5c42">專業化農業帶：玉米／小麥／酪農</text>' +
+      '<text x="166" y="150" text-anchor="middle" font-size="10" font-weight="700" fill="#0d5c42">專業化農業帶：玉米/小麥/酪農</text>' +
       '<circle class="vh-dot" cx="169" cy="96" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="169" y="100" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
     '</g>' +
     '<g class="vh" data-spot="east">' +
       '<polygon points="246,132 276,82 306,132" fill="#fde68a" stroke="#e08a00" stroke-width="2"/>' +
       '<text x="276" y="72" text-anchor="middle" font-size="11" font-weight="800" fill="#8a4d00">阿帕拉契山</text>' +
-      '<text x="276" y="148" text-anchor="middle" font-size="10.5" font-weight="700" fill="#8a4d00">煤鐵・早期工業</text>' +
+      '<text x="284" y="148" text-anchor="middle" font-size="10" font-weight="700" fill="#8a4d00">煤鐵・早期工業</text>' +
       '<circle class="vh-dot" cx="276" cy="108" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="276" y="112" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
     '</g>' +
@@ -693,7 +693,7 @@ window.VISUALS['g9-geo:7'] = {
   svg: '<svg viewBox="0 0 340 198" role="img" aria-label="大洋洲地理特徵圖解">' +
     '<g class="vh" data-spot="aus">' +
       '<rect x="12" y="14" width="152" height="114" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
-      '<text x="88" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#8a4d00">澳洲（騎在羊背上的礦車）</text>' +
+      '<text x="78" y="34" text-anchor="middle" font-size="11" font-weight="800" fill="#8a4d00">澳洲(羊背上的礦車)</text>' +
       '<text x="88" y="56" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">大分水嶺擋東南信風</text>' +
       '<text x="88" y="76" text-anchor="middle" font-size="10.5" fill="#8a4d00">內陸乾燥・人口集中東南</text>' +
       '<text x="88" y="96" text-anchor="middle" font-size="10.5" fill="#22304d">鐵礦、煤礦輸往東亞</text>' +
@@ -703,7 +703,7 @@ window.VISUALS['g9-geo:7'] = {
     '</g>' +
     '<g class="vh" data-spot="nz">' +
       '<rect x="176" y="14" width="152" height="114" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
-      '<text x="252" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0d5c42">紐西蘭（活的地形教室）</text>' +
+      '<text x="240" y="34" text-anchor="middle" font-size="11" font-weight="800" fill="#0d5c42">紐西蘭(活的地形教室)</text>' +
       '<text x="252" y="56" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">溫帶海洋性（西風）</text>' +
       '<text x="252" y="76" text-anchor="middle" font-size="10.5" fill="#0d5c42">板塊交界：火山・地熱</text>' +
       '<text x="252" y="96" text-anchor="middle" font-size="10.5" fill="#22304d">乳製品、奇異果、觀光</text>' +

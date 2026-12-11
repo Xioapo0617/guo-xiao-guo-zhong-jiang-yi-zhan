@@ -454,7 +454,7 @@ window.VISUALS['g9-chi:0'] = {
     '</g>' +
     '<g class="vh" data-spot="omit">' +
       '<rect x="176" y="106" width="152" height="82" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
-      '<text x="252" y="126" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0d5c42">省略句（補回關鍵詞）</text>' +
+      '<text x="240" y="126" text-anchor="middle" font-size="11" font-weight="800" fill="#0d5c42">省略句（補回關鍵詞）</text>' +
       '<rect x="188" y="136" width="128" height="22" rx="5" fill="#fff"/>' +
       '<text x="252" y="151" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">(主語) 欲窮其林</text>' +
       '<text x="252" y="174" text-anchor="middle" font-size="10.5" fill="#0d5c42">常省主語或介詞「於」</text>' +
@@ -599,7 +599,7 @@ window.VISUALS['g9-chi:4'] = {
   svg: '<svg viewBox="0 0 340 198" role="img" aria-label="絕句律詩宋詞格律比較">' +
     '<g class="vh" data-spot="jue">' +
       '<rect x="12" y="14" width="96" height="170" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
-      '<text x="60" y="34" text-anchor="middle" font-size="13" font-weight="800" fill="#20509e">絕句（4句）</text>' +
+      '<text x="52" y="34" text-anchor="middle" font-size="11.5" font-weight="800" fill="#20509e">絕句（4句）</text>' +
       '<line x1="26" y1="54" x2="94" y2="54" stroke="#20509e" stroke-width="3" stroke-linecap="round"/>' +
       '<line x1="26" y1="74" x2="86" y2="74" stroke="#20509e" stroke-width="3" stroke-linecap="round"/><text x="94" y="78" font-size="10" font-weight="800" fill="#d63a2f">韻</text>' +
       '<line x1="26" y1="94" x2="94" y2="94" stroke="#20509e" stroke-width="3" stroke-linecap="round"/>' +
@@ -611,7 +611,7 @@ window.VISUALS['g9-chi:4'] = {
     '</g>' +
     '<g class="vh" data-spot="lu">' +
       '<rect x="118" y="14" width="104" height="170" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
-      '<text x="170" y="34" text-anchor="middle" font-size="13" font-weight="800" fill="#0d5c42">律詩（8句）</text>' +
+      '<text x="160" y="34" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0d5c42">律詩（8句）</text>' +
       '<text x="170" y="54" text-anchor="middle" font-size="10.5" fill="#22304d">首聯（1-2句）</text>' +
       '<rect x="128" y="62" width="84" height="24" rx="4" fill="#a7f3d0" stroke="#159a6c"/><text x="170" y="78" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0d5c42">頷聯（必對仗）</text>' +
       '<rect x="128" y="92" width="84" height="24" rx="4" fill="#a7f3d0" stroke="#159a6c"/><text x="170" y="108" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0d5c42">頸聯（必對仗）</text>' +
@@ -622,7 +622,7 @@ window.VISUALS['g9-chi:4'] = {
     '</g>' +
     '<g class="vh" data-spot="ci">' +
       '<rect x="232" y="14" width="96" height="170" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
-      '<text x="280" y="34" text-anchor="middle" font-size="13" font-weight="800" fill="#8a4d00">宋詞（長短句）</text>' +
+      '<text x="270" y="34" text-anchor="middle" font-size="11" font-weight="800" fill="#8a4d00">宋詞 (長短句)</text>' +
       '<rect x="242" y="44" width="76" height="20" rx="4" fill="#fde68a"/><text x="280" y="58" text-anchor="middle" font-size="10" font-weight="700" fill="#8a4d00">詞牌定格律</text>' +
       '<line x1="244" y1="78" x2="314" y2="78" stroke="#8a4d00" stroke-width="2.5"/>' +
       '<line x1="244" y1="90" x2="290" y2="90" stroke="#8a4d00" stroke-width="2.5"/>' +
@@ -731,8 +731,7 @@ window.VISUALS['g9-chi:7'] = {
     '<g class="vh" data-spot="link">' +
       '<rect x="124" y="60" width="92" height="70" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
       '<text x="170" y="86" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">聯想轉化</text>' +
-      '<text x="170" y="106" text-anchor="middle" font-size="10.5" fill="#22304d">找出相似點</text>' +
-      '<text x="170" y="121" text-anchor="middle" font-size="10.5" font-weight="700" fill="#8a4d00">由物及人 ➔</text>' +
+      '<text x="170" y="105" text-anchor="middle" font-size="10.5" fill="#22304d">找出相似點<tspan x="170" dy="16" font-weight="700" fill="#8a4d00">由物及人 ➔</tspan></text>' +
       '<circle class="vh-dot" cx="206" cy="68" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="206" y="72" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
     '</g>' +
@@ -796,8 +795,7 @@ window.VISUALS['g9-chi:9'] = {
       '<rect x="34" y="24" width="110" height="22" rx="4" fill="#d63a2f"/><text x="89" y="39" text-anchor="middle" font-size="11" font-weight="800" fill="#fff">橫批（春滿乾坤）</text>' +
       '<rect x="26" y="54" width="32" height="114" rx="4" fill="#ef4444"/><text x="42" y="84" text-anchor="middle" font-size="12" font-weight="800" fill="#fff">下</text><text x="42" y="104" text-anchor="middle" font-size="12" font-weight="800" fill="#fff">聯</text><text x="42" y="140" text-anchor="middle" font-size="11" font-weight="900" fill="#fde047">平聲</text>' +
       '<rect x="120" y="54" width="32" height="114" rx="4" fill="#ef4444"/><text x="136" y="84" text-anchor="middle" font-size="12" font-weight="800" fill="#fff">上</text><text x="136" y="104" text-anchor="middle" font-size="12" font-weight="800" fill="#fff">聯</text><text x="136" y="140" text-anchor="middle" font-size="11" font-weight="900" fill="#fde047">仄聲</text>' +
-      '<text x="89" y="116" text-anchor="middle" font-size="10" font-weight="700" fill="#a32418">面向大門</text>' +
-      '<text x="89" y="130" text-anchor="middle" font-size="10" fill="#a32418">右仄・左平</text>' +
+      '<text x="89" y="116" text-anchor="middle" font-size="10" font-weight="700" fill="#a32418">面向大門<tspan x="89" dy="15" font-weight="400">右仄・左平</tspan></text>' +
       '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
     '</g>' +

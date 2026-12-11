@@ -427,11 +427,11 @@ window.VISUALS['g8-chi:0'] = {
     '<g class="vh" data-spot="prep">' +
       '<rect x="12" y="14" width="152" height="106" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
       '<text x="88" y="34" text-anchor="middle" font-size="13" font-weight="800" fill="#20509e">介詞（單向引介）</text>' +
-      '<rect x="24" y="46" width="46" height="26" rx="6" fill="#fff" stroke="#2d7ff9" stroke-width="1.5"/>' +
-      '<text x="47" y="63" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">他</text>' +
-      '<text x="82" y="63" text-anchor="middle" font-size="11.5" font-weight="800" fill="#d6455b">跟→</text>' +
-      '<rect x="96" y="46" width="56" height="26" rx="6" fill="#fff" stroke="#2d7ff9" stroke-width="1.5"/>' +
-      '<text x="124" y="63" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">老師說</text>' +
+      '<rect x="24" y="46" width="42" height="26" rx="6" fill="#fff" stroke="#2d7ff9" stroke-width="1.5"/>' +
+      '<text x="45" y="63" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">他</text>' +
+      '<text x="82" y="63" text-anchor="middle" font-size="10.5" font-weight="800" fill="#d6455b">跟→</text>' +
+      '<rect x="98" y="46" width="56" height="26" rx="6" fill="#fff" stroke="#2d7ff9" stroke-width="1.5"/>' +
+      '<text x="126" y="63" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">老師說</text>' +
       '<text x="88" y="92" text-anchor="middle" font-size="11" font-weight="700" fill="#20509e">不可對調・另有動詞</text>' +
       '<text x="88" y="108" text-anchor="middle" font-size="10.5" fill="#5a6a8a">在／向／把／被／給</text>' +
       '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
@@ -471,7 +471,7 @@ window.VISUALS['g8-chi:1'] = {
   svg: '<svg viewBox="0 0 340 195" role="img" aria-label="特殊句型轉換圖解">' +
     '<g class="vh" data-spot="pass">' +
       '<rect x="12" y="14" width="152" height="82" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
-      '<text x="88" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#a32418">被動句（承受者在前）</text>' +
+      '<text x="78" y="34" text-anchor="middle" font-size="11.5" font-weight="800" fill="#a32418">被動句（承受者在前）</text>' +
       '<text x="88" y="55" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">「為…所」「見…於」</text>' +
       '<text x="88" y="75" text-anchor="middle" font-size="10.5" fill="#5a6a8a">例：二蟲盡為所吞</text>' +
       '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
@@ -519,7 +519,7 @@ window.VISUALS['g8-chi:2'] = {
       '<rect x="138" y="14" width="190" height="82" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
       '<text x="233" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">書信內文三要素</text>' +
       '<text x="233" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">提稱語：師長「函丈」・平輩「台鑒」</text>' +
-      '<text x="233" y="76" text-anchor="middle" font-size="11" fill="#5a6a8a">問候語（敬請 教安）＋ 末啟詞（敬上）</text>' +
+      '<text x="233" y="76" text-anchor="middle" font-size="10.5" fill="#5a6a8a">問候語（敬請 教安）＋ 末啟詞（敬上）</text>' +
       '<circle class="vh-dot" cx="318" cy="24" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="318" y="28" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
     '</g>' +

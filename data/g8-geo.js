@@ -443,7 +443,7 @@ window.VISUALS['g8-geo:0'] = {
     '</g>' +
     '<g class="vh" data-spot="arid">' +
       '<rect x="176" y="148" width="152" height="40" rx="8" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
-      '<text x="252" y="166" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">季風 vs 乾燥（400mm）</text>' +
+      '<text x="240" y="166" text-anchor="middle" font-size="10.5" font-weight="800" fill="#20509e">季風 vs 乾燥（400mm）</text>' +
       '<text x="252" y="182" text-anchor="middle" font-size="10" fill="#22304d">東濕潤農耕・西乾燥游牧</text>' +
       '<circle class="vh-dot" cx="318" cy="154" r="8" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="318" y="158" text-anchor="middle" font-size="10.5" font-weight="900" fill="#4a3200">3</text>' +
@@ -462,9 +462,9 @@ window.VISUALS['g8-geo:1'] = {
   svg: '<svg viewBox="0 0 340 198" role="img" aria-label="中國三大河川與人口分布線圖解">' +
     '<g class="vh" data-spot="rivers">' +
       '<rect x="12" y="14" width="168" height="114" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
-      '<text x="96" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">三大外流河（向東入海）</text>' +
-      '<path d="M 28,54 Q 70,42 100,56 T 162,52" fill="none" stroke="#d97706" stroke-width="3"/>' +
-      '<text x="96" y="48" text-anchor="middle" font-size="10.5" font-weight="700" fill="#92400e">黃河（地上懸河）</text>' +
+      '<text x="86" y="31" text-anchor="middle" font-size="11.5" font-weight="800" fill="#20509e">三大外流河（向東入海）</text>' +
+      '<path d="M 28,58 Q 70,46 100,60 T 162,56" fill="none" stroke="#d97706" stroke-width="3"/>' +
+      '<text x="96" y="52" text-anchor="middle" font-size="10.5" font-weight="700" fill="#92400e">黃河（地上懸河）</text>' +
       '<path d="M 28,82 Q 80,92 162,78" fill="none" stroke="#2563eb" stroke-width="3.5"/>' +
       '<text x="96" y="76" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1e40af">長江（黃金水道・水量最大）</text>' +
       '<path d="M 48,110 Q 105,116 162,106" fill="none" stroke="#0d9488" stroke-width="2.5"/>' +
@@ -548,7 +548,7 @@ window.VISUALS['g8-geo:3'] = {
     '</g>' +
     '<g class="vh" data-spot="korea">' +
       '<rect x="12" y="14" width="152" height="104" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
-      '<text x="88" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">朝鮮半島（38°N 分界）</text>' +
+      '<text x="78" y="34" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">朝鮮半島（38°N 分界）</text>' +
       '<text x="88" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">北韓：重工業・礦產多</text>' +
       '<line x1="28" y1="68" x2="148" y2="68" stroke="#d6455b" stroke-width="1.5" stroke-dasharray="4 3"/>' +
       '<text x="88" y="86" text-anchor="middle" font-size="11" font-weight="700" fill="#20509e">南韓：半導體・文創</text>' +
@@ -631,7 +631,7 @@ window.VISUALS['g8-geo:5'] = {
     '</g>' +
     '<g class="vh" data-spot="it">' +
       '<rect x="176" y="100" width="152" height="84" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
-      '<text x="252" y="122" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">世界辦公室：班加羅爾</text>' +
+      '<text x="240" y="122" text-anchor="middle" font-size="11" font-weight="800" fill="#0d5c42">世界辦公室：班加羅爾</text>' +
       '<text x="252" y="144" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">英語能力 ＋ 理工人才</text>' +
       '<text x="252" y="164" text-anchor="middle" font-size="10.5" fill="#0d5c42">與歐美時差接力開發</text>' +
       '<circle class="vh-dot" cx="318" cy="108" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
@@ -689,7 +689,7 @@ window.VISUALS['g8-geo:7'] = {
   svg: '<svg viewBox="0 0 340 198" role="img" aria-label="西亞北非宗教文化與水資源圖解">' +
     '<g class="vh" data-spot="rel">' +
       '<rect x="12" y="14" width="152" height="98" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>' +
-      '<text x="88" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#5b21b6">耶路撒冷（三教聖城）</text>' +
+      '<text x="78" y="34" text-anchor="middle" font-size="11" font-weight="800" fill="#5b21b6">耶路撒冷（三教聖城）</text>' +
       '<text x="88" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">猶太教・基督教・伊斯蘭</text>' +
       '<text x="88" y="76" text-anchor="middle" font-size="10.5" fill="#5a6a8a">麥加：伊斯蘭教朝聖地</text>' +
       '<text x="88" y="96" text-anchor="middle" font-size="10.5" fill="#5b21b6">伊朗（波斯）・土耳其</text>' +

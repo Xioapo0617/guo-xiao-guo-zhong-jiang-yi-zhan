@@ -437,7 +437,7 @@ window.VISUALS['g7-his:0'] = {
     '<g class="vh" data-spot="neo">' +
       '<rect x="120" y="16" width="100" height="62" rx="8" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
       '<text x="170" y="36" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0d5c42">新石器時代</text>' +
-      '<text x="170" y="53" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">大坌坑・圓山・卑南</text>' +
+      '<text x="170" y="53" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">大坌坑・圓山・卑南</text>' +
       '<text x="170" y="68" text-anchor="middle" font-size="10" fill="#5a6a8a">磨製石器・陶・農耕</text>' +
       '<circle cx="170" cy="92" r="5" fill="#159a6c"/>' +
       '<circle class="vh-dot" cx="170" cy="116" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
@@ -571,9 +571,9 @@ window.VISUALS['g7-his:3'] = {
     '<g class="vh" data-spot="water">' +
       '<rect x="12" y="106" width="316" height="72" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
       '<text x="170" y="126" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">清代三大水圳（由北到南）</text>' +
-      '<rect x="22" y="136" width="94" height="32" rx="6" fill="#fff"/><text x="69" y="150" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">北：瑠公圳</text><text x="69" y="163" text-anchor="middle" font-size="9.5" fill="#5a6a8a">台北盆地</text>' +
-      '<rect x="123" y="136" width="94" height="32" rx="6" fill="#fff"/><text x="170" y="150" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">中：八堡圳</text><text x="170" y="163" text-anchor="middle" font-size="9.5" fill="#5a6a8a">彰化(濁水溪)</text>' +
-      '<rect x="224" y="136" width="94" height="32" rx="6" fill="#fff"/><text x="271" y="150" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">南：曹公圳</text><text x="271" y="163" text-anchor="middle" font-size="9.5" fill="#5a6a8a">高雄鳳山</text>' +
+      '<rect x="22" y="136" width="94" height="32" rx="6" fill="#fff"/><text x="69" y="151" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">北：瑠公圳<tspan x="69" dy="13" font-size="9.5" font-weight="400" fill="#5a6a8a">台北盆地</tspan></text>' +
+      '<rect x="123" y="136" width="94" height="32" rx="6" fill="#fff"/><text x="170" y="151" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">中：八堡圳<tspan x="170" dy="13" font-size="9.5" font-weight="400" fill="#5a6a8a">彰化(濁水溪)</tspan></text>' +
+      '<rect x="224" y="136" width="94" height="32" rx="6" fill="#fff"/><text x="271" y="151" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">南：曹公圳<tspan x="271" dy="13" font-size="9.5" font-weight="400" fill="#5a6a8a">高雄鳳山</tspan></text>' +
       '<circle class="vh-dot" cx="318" cy="114" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="318" y="118" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
     '</g>' +
@@ -593,7 +593,7 @@ window.VISUALS['g7-his:4'] = {
       '<rect x="12" y="14" width="152" height="106" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
       '<text x="88" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#a32418">社會動盪兩類型</text>' +
       '<rect x="22" y="44" width="132" height="30" rx="6" fill="#fff"/><text x="88" y="63" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">分類械鬥：閩粵・泉漳</text>' +
-      '<rect x="22" y="80" width="132" height="32" rx="6" fill="#fecaca"/><text x="88" y="95" text-anchor="middle" font-size="10.5" font-weight="800" fill="#a32418">三大民變（官逼民反）</text><text x="88" y="108" text-anchor="middle" font-size="10" fill="#22304d">朱一貴・林爽文・戴潮春</text>' +
+      '<rect x="22" y="80" width="132" height="32" rx="6" fill="#fecaca"/><text x="88" y="94" text-anchor="middle" font-size="10.5" font-weight="800" fill="#a32418">三大民變（官逼民反）<tspan x="88" dy="14" font-size="10" font-weight="400" fill="#22304d">朱一貴・林爽文・戴潮春</tspan></text>' +
       '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
     '</g>' +
@@ -639,7 +639,7 @@ window.VISUALS['g7-his:5'] = {
       '<rect x="174" y="14" width="154" height="90" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
       '<text x="251" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">開港外銷三寶</text>' +
       '<text x="251" y="55" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">茶葉（北部）｜ 蔗糖（南部）</text>' +
-      '<text x="251" y="75" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">樟腦（中北部山區，全球第一）</text>' +
+      '<text x="251" y="75" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">樟腦（中北部・全球第一）</text>' +
       '<text x="251" y="94" text-anchor="middle" font-size="10.5" font-weight="800" fill="#a32418">★ 重心由台南移往台北</text>' +
       '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
@@ -706,8 +706,8 @@ window.VISUALS['g7-his:7'] = {
     '<g class="vh" data-spot="econ">' +
       '<rect x="12" y="14" width="152" height="106" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
       '<text x="88" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">經濟兩階段建設</text>' +
-      '<rect x="22" y="44" width="132" height="32" rx="6" fill="#fff"/><text x="88" y="58" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0d5c42">前期：農業台灣</text><text x="88" y="71" text-anchor="middle" font-size="10" fill="#22304d">嘉南大圳(八田與一)・蓬萊米</text>' +
-      '<rect x="22" y="82" width="132" height="30" rx="6" fill="#a7f3d0"/><text x="88" y="96" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0d5c42">後期：南進工業化</text><text x="88" y="108" text-anchor="middle" font-size="10" fill="#22304d">日月潭水力發電・化學工業</text>' +
+      '<rect x="22" y="42" width="132" height="32" rx="6" fill="#fff"/><text x="88" y="56" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0d5c42">前期：農業台灣<tspan x="88" dy="13" font-size="10" font-weight="400" fill="#22304d">嘉南大圳(八田與一)・蓬萊米</tspan></text>' +
+      '<rect x="22" y="80" width="132" height="32" rx="6" fill="#a7f3d0"/><text x="88" y="94" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0d5c42">後期：南進工業化<tspan x="88" dy="13" font-size="10" font-weight="400" fill="#22304d">日月潭水力發電・化學工業</tspan></text>' +
       '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
     '</g>' +
@@ -787,7 +787,7 @@ window.VISUALS['g7-his:9'] = {
       '<rect x="12" y="14" width="152" height="106" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
       '<text x="88" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">1950s 奠基期</text>' +
       '<text x="88" y="55" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">① 土地改革三步驟</text>' +
-      '<text x="88" y="72" text-anchor="middle" font-size="10" fill="#5a6a8a">三七五減租→公地放領→耕者有其田</text>' +
+      '<text x="88" y="72" text-anchor="middle" font-size="10.5" fill="#5a6a8a">減租→公地放領→耕者有其田</text>' +
       '<text x="88" y="93" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">② 進口替代（輕工業）</text>' +
       '<text x="88" y="109" text-anchor="middle" font-size="10" fill="#5a6a8a">美援協助・紡織食品</text>' +
       '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +

@@ -701,7 +701,7 @@ window.VISUALS['g8-math:5'] = {
   svg: '<svg viewBox="0 0 340 195" role="img" aria-label="提公因式與公式法因式分解圖解">' +
     '<g class="vh" data-spot="gcf">' +
       '<rect x="12" y="14" width="316" height="58" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
-      '<text x="170" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">Step 1：先提公因式（注意 (b－a) ＝ -(a－b) 變號）</text>' +
+      '<text x="156" y="34" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">Step 1：先提公因式（(b－a) ＝ -(a－b) 變號）</text>' +
       '<text x="170" y="56" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">x(a－b) ＋ y(b－a) ＝ (a－b)(x－y)</text>' +
       '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
@@ -751,8 +751,8 @@ window.VISUALS['g8-math:6'] = {
       '<line x1="98" y1="66" x2="172" y2="108" stroke="#d6455b" stroke-width="2.5"/>' +
       '<line x1="98" y1="108" x2="172" y2="66" stroke="#d6455b" stroke-width="2.5"/>' +
       '<rect x="240" y="54" width="88" height="66" rx="8" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
-      '<text x="284" y="76" text-anchor="middle" font-size="11.5" font-weight="700" fill="#a32418">(-3x)+(-2x)</text>' +
-      '<text x="284" y="102" text-anchor="middle" font-size="13" font-weight="800" fill="#a32418">＝ －5x ✓</text>' +
+      '<text x="280" y="84" text-anchor="middle" font-size="11.5" font-weight="700" fill="#a32418">(-3x)+(-2x)</text>' +
+      '<text x="280" y="106" text-anchor="middle" font-size="13" font-weight="800" fill="#a32418">＝ －5x ✓</text>' +
       '<circle class="vh-dot" cx="320" cy="60" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="320" y="64" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
     '</g>' +

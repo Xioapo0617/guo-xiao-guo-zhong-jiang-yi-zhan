@@ -537,7 +537,7 @@ window.VISUALS['g7-civ:3'] = {
   svg: '<svg viewBox="0 0 340 190" role="img" aria-label="志願結社與公共參與圖解">' +
     '<g class="vh" data-spot="ngo">' +
       '<rect x="12" y="14" width="154" height="106" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
-      '<text x="89" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">志願結社 (NGO/NPO)</text>' +
+      '<text x="78" y="34" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0d5c42">志願結社 (NGO/NPO)</text>' +
       '<text x="89" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">① 民間自主發起</text>' +
       '<text x="89" y="76" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">② 自由志願加入</text>' +
       '<text x="89" y="96" text-anchor="middle" font-size="11" font-weight="800" fill="#0d5c42">③ 非營利(盈餘不分配)</text>' +
@@ -696,16 +696,16 @@ window.VISUALS['g7-civ:7'] = {
     '<g class="vh" data-spot="leg">' +
       '<rect x="12" y="70" width="152" height="110" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
       '<text x="88" y="90" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">立法院 &amp; 司法院</text>' +
-      '<rect x="22" y="98" width="132" height="36" rx="5" fill="#fff"/><text x="88" y="114" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">立法院（民選）</text><text x="88" y="128" text-anchor="middle" font-size="10" fill="#22304d">立法・審預算・質詢</text>' +
-      '<rect x="22" y="138" width="132" height="36" rx="5" fill="#bfdbfe"/><text x="88" y="154" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">司法院（憲法法庭）</text><text x="88" y="168" text-anchor="middle" font-size="10" fill="#22304d">審判・解釋憲法</text>' +
+      '<rect x="22" y="98" width="132" height="36" rx="5" fill="#fff"/><text x="88" y="112" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">立法院（民選）<tspan x="88" dy="16" font-size="10" font-weight="400" fill="#22304d">立法・審預算・質詢</tspan></text>' +
+      '<rect x="22" y="138" width="132" height="36" rx="5" fill="#bfdbfe"/><text x="88" y="152" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">司法院（憲法法庭）<tspan x="88" dy="16" font-size="10" font-weight="400" fill="#22304d">審判・解釋憲法</tspan></text>' +
       '<circle class="vh-dot" cx="154" cy="78" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="154" y="82" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
     '</g>' +
     '<g class="vh" data-spot="exm">' +
       '<rect x="174" y="70" width="154" height="110" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
       '<text x="251" y="90" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">考試院 &amp; 監察院</text>' +
-      '<rect x="184" y="98" width="134" height="36" rx="5" fill="#fff"/><text x="251" y="114" text-anchor="middle" font-size="11" font-weight="800" fill="#0d5c42">考試院</text><text x="251" y="128" text-anchor="middle" font-size="10" fill="#22304d">考選公務員・銓敘</text>' +
-      '<rect x="184" y="138" width="134" height="36" rx="5" fill="#a7f3d0"/><text x="251" y="154" text-anchor="middle" font-size="11" font-weight="800" fill="#0d5c42">監察院</text><text x="251" y="168" text-anchor="middle" font-size="10" fill="#22304d">彈劾・糾正・審計決算</text>' +
+      '<rect x="184" y="98" width="134" height="36" rx="5" fill="#fff"/><text x="251" y="112" text-anchor="middle" font-size="11" font-weight="800" fill="#0d5c42">考試院<tspan x="251" dy="16" font-size="10" font-weight="400" fill="#22304d">考選公務員・銓敘</tspan></text>' +
+      '<rect x="184" y="138" width="134" height="36" rx="5" fill="#a7f3d0"/><text x="251" y="152" text-anchor="middle" font-size="11" font-weight="800" fill="#0d5c42">監察院<tspan x="251" dy="16" font-size="10" font-weight="400" fill="#22304d">彈劾・糾正・審計決算</tspan></text>' +
       '<circle class="vh-dot" cx="318" cy="78" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="318" y="82" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
     '</g>' +
@@ -724,16 +724,16 @@ window.VISUALS['g7-civ:8'] = {
     '<g class="vh" data-spot="div">' +
       '<rect x="12" y="14" width="316" height="58" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
       '<text x="170" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">中央與地方權限劃分（均權制度）</text>' +
-      '<text x="170" y="55" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">中央(全國一致)：國防・外交・貨幣 ｜ 地方(因地制宜)：垃圾・公園・觀光</text>' +
+      '<text x="170" y="55" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">中央：國防・外交・貨幣 ｜ 地方：垃圾・公園・觀光</text>' +
       '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
     '</g>' +
     '<g class="vh" data-spot="org">' +
       '<rect x="12" y="82" width="186" height="96" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
       '<text x="105" y="102" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">地方政府組織（皆民選）</text>' +
-      '<rect x="22" y="112" width="78" height="54" rx="6" fill="#fff"/><text x="61" y="134" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">行政機關</text><text x="61" y="152" text-anchor="middle" font-size="10" fill="#22304d">縣市政府/公所</text>' +
-      '<text x="105" y="143" text-anchor="middle" font-size="12" font-weight="800" fill="#d6455b">↔</text>' +
-      '<rect x="112" y="112" width="76" height="54" rx="6" fill="#bfdbfe"/><text x="150" y="134" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">立法機關</text><text x="150" y="152" text-anchor="middle" font-size="10" fill="#22304d">議會 / 代表會</text>' +
+      '<rect x="22" y="112" width="74" height="54" rx="6" fill="#fff"/><text x="59" y="134" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">行政機關</text><text x="59" y="152" text-anchor="middle" font-size="10" fill="#22304d">縣市政府/公所</text>' +
+      '<text x="105" y="143" text-anchor="middle" font-size="10.5" font-weight="800" fill="#d6455b">↔</text>' +
+      '<rect x="114" y="112" width="74" height="54" rx="6" fill="#bfdbfe"/><text x="151" y="134" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">立法機關</text><text x="151" y="152" text-anchor="middle" font-size="10" fill="#22304d">議會 / 代表會</text>' +
       '<circle class="vh-dot" cx="188" cy="90" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="188" y="94" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
     '</g>' +
@@ -760,7 +760,7 @@ window.VISUALS['g7-civ:9'] = {
   svg: '<svg viewBox="0 0 340 190" role="img" aria-label="政黨政治與選舉原則圖解">' +
     '<g class="vh" data-spot="party">' +
       '<rect x="12" y="14" width="316" height="58" rx="10" fill="#ede9fe" stroke="#7c5cd6" stroke-width="2"/>' +
-      '<text x="170" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#4b2f8a">政黨（提名候選人・爭取執政） vs 利益團體（遊說影響政策）</text>' +
+      '<text x="158" y="34" text-anchor="middle" font-size="11" font-weight="800" fill="#4b2f8a">政黨(提名候選人・執政) vs 利益團體(遊說政策)</text>' +
       '<text x="170" y="54" text-anchor="middle" font-size="11" fill="#22304d">政黨政治強調良性競爭、政黨輪替；利益團體代表特定群體發聲</text>' +
       '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +

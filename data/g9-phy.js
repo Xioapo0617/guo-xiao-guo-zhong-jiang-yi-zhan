@@ -495,7 +495,7 @@ window.VISUALS['g9-phy:1'] = {
     '</g>' +
     '<g class="vh" data-spot="up">' +
       '<rect x="12" y="140" width="316" height="46" rx="10" fill="#fee2e2" stroke="#d63a2f" stroke-width="2"/>' +
-      '<text x="170" y="160" text-anchor="middle" font-size="11.5" font-weight="800" fill="#a32418">鉛直上拋最高點：瞬時速度 v ＝ 0，但加速度仍是 g 向下！</text>' +
+      '<text x="156" y="160" text-anchor="middle" font-size="10.5" font-weight="800" fill="#a32418">鉛直上拋最高點：v ＝ 0，但加速度仍是 g 向下！</text>' +
       '<text x="170" y="177" text-anchor="middle" font-size="10.5" fill="#22304d">上升時間 ＝ 落下時間；回到原高度時速率相等</text>' +
       '<circle class="vh-dot" cx="318" cy="148" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="318" y="152" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
@@ -559,7 +559,7 @@ window.VISUALS['g9-phy:3'] = {
   svg: '<svg viewBox="0 0 340 198" role="img" aria-label="功功率與力學能守恆圖解">' +
     '<g class="vh" data-spot="cons">' +
       '<rect x="12" y="14" width="186" height="122" rx="10" fill="#eef4fd" stroke="#2d7ff9" stroke-width="2"/>' +
-      '<text x="105" y="32" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">力學能守恆（K ＋ U ＝ 定值）</text>' +
+      '<text x="96" y="32" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">力學能守恆（K ＋ U ＝ 定值）</text>' +
       '<path d="M28,50 Q105,134 182,50" fill="none" stroke="#20509e" stroke-width="2.5"/>' +
       '<circle cx="38" cy="60" r="6" fill="#d63a2f"/><text x="38" y="48" text-anchor="middle" font-size="10" font-weight="700" fill="#d63a2f">U最大</text>' +
       '<circle cx="105" cy="92" r="6" fill="#159a6c"/><text x="105" y="114" text-anchor="middle" font-size="10" font-weight="700" fill="#0d5c42">最低點 K最大</text>' +
@@ -696,10 +696,10 @@ window.VISUALS['g9-phy:6'] = {
     '</g>' +
     '<g class="vh" data-spot="para">' +
       '<rect x="176" y="78" width="152" height="106" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
-      '<text x="252" y="98" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0d5c42">並聯電路</text>' +
-      '<rect x="218" y="108" width="68" height="28" fill="none" stroke="#22304d" stroke-width="1.8"/>' +
-      '<rect x="237" y="101" width="30" height="14" fill="#fff" stroke="#0d5c42" stroke-width="1.5"/><text x="252" y="112" text-anchor="middle" font-size="9.5" font-weight="700">R₁</text>' +
-      '<rect x="237" y="129" width="30" height="14" fill="#fff" stroke="#0d5c42" stroke-width="1.5"/><text x="252" y="140" text-anchor="middle" font-size="9.5" font-weight="700">R₂</text>' +
+      '<text x="252" y="95" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0d5c42">並聯電路</text>' +
+      '<path d="M218,108 H286 V136 H218 Z" fill="none" stroke="#22304d" stroke-width="1.8"/>' +
+      '<rect x="237" y="100" width="30" height="16" fill="#fff" stroke="#0d5c42" stroke-width="1.5"/><text x="252" y="112" text-anchor="middle" font-size="9.5" font-weight="700">R₁</text>' +
+      '<rect x="237" y="128" width="30" height="16" fill="#fff" stroke="#0d5c42" stroke-width="1.5"/><text x="252" y="140" text-anchor="middle" font-size="9.5" font-weight="700">R₂</text>' +
       '<text x="252" y="160" text-anchor="middle" font-size="11" font-weight="700" fill="#0d5c42">V₁ ＝ V₂（電壓同）</text>' +
       '<text x="252" y="176" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">1/R總 ＝ 1/R₁＋1/R₂</text>' +
       '<circle class="vh-dot" cx="318" cy="86" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
@@ -770,14 +770,14 @@ window.VISUALS['g9-phy:8'] = {
       '<circle class="vh-dot" cx="314" cy="82" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="314" y="86" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
     '</g>' +
-    '<polyline points="53,42 53,16 287,16 287,42" fill="none" stroke="#22304d" stroke-width="2"/>' +
-    '<text x="170" y="12" text-anchor="middle" font-size="10.5" font-weight="800" fill="#d63a2f">e⁻ 電子流向 ➔（導線）</text>' +
+    '<polyline points="53,42 53,20 287,20 287,42" fill="none" stroke="#22304d" stroke-width="2"/>' +
+    '<text x="170" y="15" text-anchor="middle" font-size="10.5" font-weight="800" fill="#d63a2f">e⁻ 電子流向 ➔（導線）</text>' +
     '<g class="vh" data-spot="bridge">' +
       '<path d="M96,114 L96,64 L244,64 L244,114" fill="none" stroke="#159a6c" stroke-width="12" stroke-linejoin="round"/>' +
       '<path d="M96,114 L96,64 L244,64 L244,114" fill="none" stroke="#d1fae5" stroke-width="7" stroke-linejoin="round"/>' +
-      '<text x="170" y="68" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0d5c42">鹽橋（離子移動）</text>' +
-      '<circle class="vh-dot" cx="170" cy="48" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
-      '<text x="170" y="52" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+      '<text x="170" y="84" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0d5c42">鹽橋（離子移動）</text>' +
+      '<circle class="vh-dot" cx="170" cy="44" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="170" y="48" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
     '</g>' +
   '</svg>'
 };

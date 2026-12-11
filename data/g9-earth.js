@@ -464,7 +464,7 @@ window.VISUALS['g9-earth:1'] = {
   svg: '<svg viewBox="0 0 340 198" role="img" aria-label="三大岩類循環圖解">' +
     '<g class="vh" data-spot="ig">' +
       '<rect x="96" y="14" width="148" height="68" rx="10" fill="#fee2e2" stroke="#d63a2f" stroke-width="2"/>' +
-      '<text x="170" y="34" text-anchor="middle" font-size="13" font-weight="800" fill="#a32418">火成岩（岩漿冷卻）</text>' +
+      '<text x="160" y="34" text-anchor="middle" font-size="11.5" font-weight="800" fill="#a32418">火成岩（岩漿冷卻）</text>' +
       '<text x="170" y="54" text-anchor="middle" font-size="10.5" fill="#22304d">深成(慢)：花崗岩(粗粒)</text>' +
       '<text x="170" y="70" text-anchor="middle" font-size="10.5" fill="#22304d">噴出(快)：玄武岩(細粒)</text>' +
       '<circle class="vh-dot" cx="234" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
@@ -483,7 +483,7 @@ window.VISUALS['g9-earth:1'] = {
     '</g>' +
     '<g class="vh" data-spot="meta">' +
       '<rect x="180" y="110" width="148" height="74" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>' +
-      '<text x="254" y="130" text-anchor="middle" font-size="13" font-weight="800" fill="#5b21b6">變質岩（高溫高壓）</text>' +
+      '<text x="244" y="130" text-anchor="middle" font-size="11.5" font-weight="800" fill="#5b21b6">變質岩（高溫高壓）</text>' +
       '<text x="254" y="150" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">多具「葉理」構造</text>' +
       '<text x="254" y="168" text-anchor="middle" font-size="10.5" fill="#5b21b6">大理岩(太魯閣)、板岩</text>' +
       '<circle class="vh-dot" cx="318" cy="118" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
@@ -503,7 +503,7 @@ window.VISUALS['g9-earth:2'] = {
   svg: '<svg viewBox="0 0 340 198" role="img" aria-label="三大板塊交界類型圖解">' +
     '<g class="vh" data-spot="div">' +
       '<rect x="12" y="14" width="98" height="170" rx="10" fill="#fee2e2" stroke="#d63a2f" stroke-width="2"/>' +
-      '<text x="61" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#a32418">張裂性 (← →)</text>' +
+      '<text x="53" y="34" text-anchor="middle" font-size="11" font-weight="800" fill="#a32418">張裂性 (← →)</text>' +
       '<path d="M24,104 L52,88 L70,88 L98,104" fill="none" stroke="#a32418" stroke-width="3"/>' +
       '<line x1="61" y1="126" x2="61" y2="90" stroke="#ef4444" stroke-width="3"/>' +
       '<text x="61" y="146" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">中洋脊・裂谷</text>' +
@@ -513,7 +513,7 @@ window.VISUALS['g9-earth:2'] = {
     '</g>' +
     '<g class="vh" data-spot="conv">' +
       '<rect x="121" y="14" width="98" height="170" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
-      '<text x="170" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">聚合性 (→ ←)</text>' +
+      '<text x="162" y="34" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">聚合性 (→ ←)</text>' +
       '<path d="M130,90 L165,90 L185,126" fill="none" stroke="#20509e" stroke-width="3"/>' +
       '<polygon points="186,88 198,66 210,88" fill="#60a5fa" stroke="#20509e"/>' +
       '<text x="170" y="146" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">海溝・造山・島弧</text>' +
@@ -523,7 +523,7 @@ window.VISUALS['g9-earth:2'] = {
     '</g>' +
     '<g class="vh" data-spot="trans">' +
       '<rect x="230" y="14" width="98" height="170" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
-      '<text x="279" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">錯動性 (⇄)</text>' +
+      '<text x="270" y="34" text-anchor="middle" font-size="11" font-weight="800" fill="#0d5c42">錯動性 (⇄)</text>' +
       '<rect x="242" y="72" width="34" height="40" fill="#a7f3d0" stroke="#0d5c42"/>' +
       '<rect x="282" y="84" width="34" height="40" fill="#6ee7b7" stroke="#0d5c42"/>' +
       '<text x="279" y="146" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">轉形斷層</text>' +
@@ -557,8 +557,8 @@ window.VISUALS['g9-earth:3'] = {
     '<g class="vh" data-spot="tw">' +
       '<rect x="176" y="14" width="152" height="170" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
       '<text x="252" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">台灣板塊擠壓</text>' +
-      '<rect x="190" y="54" width="54" height="58" rx="6" fill="#fde68a" stroke="#e08a00"/><text x="217" y="80" text-anchor="middle" font-size="10.5" font-weight="800" fill="#8a4d00">歐亞</text><text x="217" y="95" text-anchor="middle" font-size="10.5" font-weight="800" fill="#8a4d00">板塊</text>' +
-      '<rect x="260" y="54" width="56" height="58" rx="6" fill="#93c5fd" stroke="#20509e"/><text x="288" y="80" text-anchor="middle" font-size="10.5" font-weight="800" fill="#20509e">菲律賓</text><text x="288" y="95" text-anchor="middle" font-size="10.5" font-weight="800" fill="#20509e">海板塊</text>' +
+      '<rect x="190" y="54" width="54" height="58" rx="6" fill="#fde68a" stroke="#e08a00"/><text x="217" y="80" text-anchor="middle" font-size="10.5" font-weight="800" fill="#8a4d00">歐亞<tspan x="217" dy="15">板塊</tspan></text>' +
+      '<rect x="260" y="54" width="56" height="58" rx="6" fill="#93c5fd" stroke="#20509e"/><text x="288" y="80" text-anchor="middle" font-size="10.5" font-weight="800" fill="#20509e">菲律賓<tspan x="288" dy="15">海板塊</tspan></text>' +
       '<line x1="252" y1="48" x2="252" y2="120" stroke="#d63a2f" stroke-width="3"/>' +
       '<text x="252" y="138" text-anchor="middle" font-size="10.5" font-weight="800" fill="#d63a2f">交界：花東縱谷</text>' +
       '<text x="252" y="158" text-anchor="middle" font-size="10.5" fill="#22304d">板塊向西北擠壓</text>' +
@@ -590,7 +590,7 @@ window.VISUALS['g9-earth:4'] = {
       '<line x1="118" y1="24" x2="148" y2="162" stroke="#d63a2f" stroke-width="3" stroke-dasharray="5,3"/>' +
       '<text x="130" y="20" font-size="10.5" font-weight="800" fill="#d63a2f">斷層 F</text>' +
       '<path d="M132,158 L142,64" stroke="#7c3aed" stroke-width="9" stroke-linecap="round"/>' +
-      '<text x="158" y="88" font-size="10.5" font-weight="800" fill="#5b21b6">岩脈 D</text>' +
+      '<text x="144" y="88" font-size="10.5" font-weight="800" fill="#5b21b6">岩脈 D</text>' +
       '<rect x="190" y="14" width="138" height="82" rx="10" fill="#fee2e2" stroke="#d63a2f" stroke-width="2"/>' +
       '<text x="259" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#a32418">截切定律判斷</text>' +
       '<text x="259" y="54" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">D 貫穿 F ➔ D 比 F 新</text>' +
@@ -624,8 +624,7 @@ window.VISUALS['g9-earth:5'] = {
       '<text x="88" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#8a4d00">北半球高氣壓 (H)</text>' +
       '<circle cx="88" cy="74" r="24" fill="#fde68a" stroke="#e08a00" stroke-width="2"/>' +
       '<text x="88" y="80" text-anchor="middle" font-size="16" font-weight="900" fill="#d63a2f">H</text>' +
-      '<text x="88" y="110" text-anchor="middle" font-size="10.5" font-weight="700" fill="#8a4d00">順時針「向外」旋出</text>' +
-      '<text x="88" y="124" text-anchor="middle" font-size="10.5" fill="#22304d">氣流下沉 → 天氣晴朗</text>' +
+      '<text x="88" y="110" text-anchor="middle" font-size="10.5" font-weight="700" fill="#8a4d00">順時針「向外」旋出<tspan x="88" dy="15" font-weight="400" fill="#22304d">氣流下沉 → 天氣晴朗</tspan></text>' +
       '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
     '</g>' +
@@ -634,8 +633,7 @@ window.VISUALS['g9-earth:5'] = {
       '<text x="252" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">北半球低氣壓 (L)</text>' +
       '<circle cx="252" cy="74" r="24" fill="#bfdbfe" stroke="#2d7ff9" stroke-width="2"/>' +
       '<text x="252" y="80" text-anchor="middle" font-size="16" font-weight="900" fill="#20509e">L</text>' +
-      '<text x="252" y="110" text-anchor="middle" font-size="10.5" font-weight="700" fill="#20509e">逆時針「向內」旋入</text>' +
-      '<text x="252" y="124" text-anchor="middle" font-size="10.5" fill="#22304d">氣流上升 → 陰雨多雲</text>' +
+      '<text x="252" y="110" text-anchor="middle" font-size="10.5" font-weight="700" fill="#20509e">逆時針「向內」旋入<tspan x="252" dy="15" font-weight="400" fill="#22304d">氣流上升 → 陰雨多雲</tspan></text>' +
       '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
     '</g>' +
@@ -746,8 +744,7 @@ window.VISUALS['g9-earth:8'] = {
       '<line x1="46" y1="74" x2="58" y2="114" stroke="#fff" stroke-width="1.5"/>' +
       '<rect x="10" y="130" width="96" height="52" rx="8" fill="#fee2e2" stroke="#d63a2f" stroke-width="1.8"/>' +
       '<text x="58" y="149" text-anchor="middle" font-size="11.5" font-weight="800" fill="#a32418">夏至 (6/21)</text>' +
-      '<text x="58" y="165" text-anchor="middle" font-size="10" fill="#22304d">直射 23.5°N</text>' +
-      '<text x="58" y="177" text-anchor="middle" font-size="10" font-weight="700" fill="#a32418">北半球晝最長</text>' +
+      '<text x="58" y="164" text-anchor="middle" font-size="10" fill="#22304d">直射 23.5°N<tspan x="58" dy="14" font-weight="700" fill="#a32418">北半球晝最長</tspan></text>' +
       '<circle class="vh-dot" cx="98" cy="136" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="98" y="140" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
     '</g>' +
@@ -755,8 +752,7 @@ window.VISUALS['g9-earth:8'] = {
       '<circle cx="170" cy="36" r="14" fill="#3b82f6" stroke="#1d4ed8" stroke-width="2"/>' +
       '<rect x="114" y="130" width="112" height="52" rx="8" fill="#d1fae5" stroke="#159a6c" stroke-width="1.8"/>' +
       '<text x="170" y="149" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0d5c42">春分 / 秋分</text>' +
-      '<text x="170" y="165" text-anchor="middle" font-size="10" fill="#22304d">直射赤道 (0°)</text>' +
-      '<text x="170" y="177" text-anchor="middle" font-size="10" font-weight="700" fill="#0d5c42">全球晝夜等長</text>' +
+      '<text x="170" y="164" text-anchor="middle" font-size="10" fill="#22304d">直射赤道 (0°)<tspan x="170" dy="14" font-weight="700" fill="#0d5c42">全球晝夜等長</tspan></text>' +
       '<circle class="vh-dot" cx="218" cy="136" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="218" y="140" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
     '</g>' +
@@ -764,9 +760,8 @@ window.VISUALS['g9-earth:8'] = {
       '<circle cx="288" cy="94" r="16" fill="#3b82f6" stroke="#1d4ed8" stroke-width="2"/>' +
       '<line x1="282" y1="74" x2="294" y2="114" stroke="#fff" stroke-width="1.5"/>' +
       '<rect x="234" y="130" width="96" height="52" rx="8" fill="#dbeafe" stroke="#2d7ff9" stroke-width="1.8"/>' +
-      '<text x="282" y="149" text-anchor="middle" font-size="11.5" font-weight="800" fill="#20509e">冬至 (12/21)</text>' +
-      '<text x="282" y="165" text-anchor="middle" font-size="10" fill="#22304d">直射 23.5°S</text>' +
-      '<text x="282" y="177" text-anchor="middle" font-size="10" font-weight="700" fill="#20509e">北半球夜最長</text>' +
+      '<text x="272" y="149" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">冬至 (12/21)</text>' +
+      '<text x="282" y="164" text-anchor="middle" font-size="10" fill="#22304d">直射 23.5°S<tspan x="282" dy="14" font-weight="700" fill="#20509e">北半球夜最長</tspan></text>' +
       '<circle class="vh-dot" cx="322" cy="136" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="322" y="140" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
     '</g>' +
@@ -783,9 +778,7 @@ window.VISUALS['g9-earth:9'] = {
   },
   svg: '<svg viewBox="0 0 340 198" role="img" aria-label="月相日月食與潮汐圖解">' +
     '<rect x="12" y="14" width="44" height="170" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5"/>' +
-    '<text x="34" y="102" text-anchor="middle" font-size="12" font-weight="800" fill="#b45309">太</text>' +
-    '<text x="34" y="118" text-anchor="middle" font-size="12" font-weight="800" fill="#b45309">陽</text>' +
-    '<text x="34" y="134" text-anchor="middle" font-size="12" font-weight="800" fill="#b45309">光</text>' +
+    '<text x="34" y="98" text-anchor="middle" font-size="12" font-weight="800" fill="#b45309">太<tspan x="34" dy="18">陽</tspan><tspan x="34" dy="18">光</tspan></text>' +
     '<circle cx="196" cy="98" r="20" fill="#3b82f6" stroke="#1d4ed8" stroke-width="2"/>' +
     '<text x="196" y="102" text-anchor="middle" font-size="11" font-weight="800" fill="#fff">地球</text>' +
     '<g class="vh" data-spot="newm">' +
@@ -806,7 +799,7 @@ window.VISUALS['g9-earth:9'] = {
       '<circle cx="196" cy="34" r="12" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>' +
       '<text x="242" y="38" font-size="10.5" font-weight="800" fill="#0d5c42">上/下弦(90°)</text>' +
       '<circle cx="196" cy="162" r="12" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>' +
-      '<text x="242" y="166" font-size="10.5" font-weight="800" fill="#0d5c42">小潮(潮差小)</text>' +
+      '<text x="220" y="172" font-size="10.5" font-weight="800" fill="#0d5c42">小潮(潮差小)</text>' +
       '<circle class="vh-dot" cx="196" cy="34" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="196" y="38" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
     '</g>' +

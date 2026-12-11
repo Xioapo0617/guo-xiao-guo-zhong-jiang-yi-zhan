@@ -553,7 +553,7 @@ window.VISUALS['g9-his:3'] = {
     '</g>' +
     '<g class="vh" data-spot="ren">' +
       '<rect x="186" y="14" width="142" height="80" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
-      '<text x="257" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">文藝復興（義大利）</text>' +
+      '<text x="246" y="34" text-anchor="middle" font-size="11" font-weight="800" fill="#8a4d00">文藝復興（義大利）</text>' +
       '<text x="257" y="54" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">核心：人文主義</text>' +
       '<text x="257" y="74" text-anchor="middle" font-size="10.5" fill="#8a4d00">達文西・方言文學</text>' +
       '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
@@ -621,7 +621,7 @@ window.VISUALS['g9-his:5'] = {
     '</g>' +
     '<g class="vh" data-spot="unify">' +
       '<rect x="12" y="88" width="152" height="96" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
-      '<text x="88" y="110" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">德、義統一（1870s）</text>' +
+      '<text x="78" y="110" text-anchor="middle" font-size="11.5" font-weight="800" fill="#20509e">德、義統一（1870s）</text>' +
       '<text x="88" y="134" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">德：俾斯麥「鐵血政策」</text>' +
       '<text x="88" y="154" text-anchor="middle" font-size="10.5" fill="#20509e">義：加富爾＋加里波底</text>' +
       '<text x="88" y="172" text-anchor="middle" font-size="10" fill="#5a6a8a">民族主義浪潮高漲</text>' +
@@ -651,7 +651,7 @@ window.VISUALS['g9-his:6'] = {
   svg: '<svg viewBox="0 0 340 198" role="img" aria-label="第一次世界大戰陣營對照圖解">' +
     '<g class="vh" data-spot="imp">' +
       '<rect x="12" y="14" width="316" height="48" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
-      '<text x="170" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">導火線：1914 塞拉耶佛事件（巴爾幹「歐洲火藥庫」）</text>' +
+      '<text x="156" y="34" text-anchor="middle" font-size="11" font-weight="800" fill="#8a4d00">導火線：1914 塞拉耶佛事件（歐洲火藥庫）</text>' +
       '<text x="170" y="52" text-anchor="middle" font-size="10.5" fill="#22304d">背景：新帝國主義瓜分亞非、軍備競賽與秘密結盟</text>' +
       '<circle class="vh-dot" cx="316" cy="24" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="316" y="28" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
@@ -670,7 +670,7 @@ window.VISUALS['g9-his:6'] = {
     '</g>' +
     '<g class="vh" data-spot="end">' +
       '<rect x="12" y="142" width="316" height="44" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
-      '<text x="170" y="161" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0d5c42">戰後：《凡爾賽條約》嚴懲德國 ＋ 國際聯盟（美未加入）</text>' +
+      '<text x="156" y="161" text-anchor="middle" font-size="11" font-weight="800" fill="#0d5c42">戰後：《凡爾賽條約》懲德 ＋ 國聯（美未入）</text>' +
       '<text x="170" y="177" text-anchor="middle" font-size="10.5" fill="#22304d">1917 俄國十月革命（列寧建立蘇維埃政權）</text>' +
       '<circle class="vh-dot" cx="318" cy="150" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="318" y="154" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +

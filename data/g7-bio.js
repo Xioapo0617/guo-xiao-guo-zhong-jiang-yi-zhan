@@ -483,7 +483,7 @@ window.VISUALS['g7-bio:0'] = {
       '<text x="251" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">科學方法流程</text>' +
       '<rect x="192" y="42" width="118" height="20" rx="5" fill="#fff"/><text x="251" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">1. 觀察 → 2. 提出問題</text>' +
       '<rect x="192" y="68" width="118" height="20" rx="5" fill="#fff"/><text x="251" y="82" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">3. 提出假說 → 4. 實驗</text>' +
-      '<rect x="192" y="94" width="118" height="20" rx="5" fill="#bfdbfe"/><text x="251" y="108" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">5. 分析結論（驗證假說）</text>' +
+      '<rect x="184" y="94" width="134" height="20" rx="5" fill="#bfdbfe"/><text x="251" y="108" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">5. 分析結論（驗證假說）</text>' +
       '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
     '</g>' +
@@ -568,7 +568,7 @@ window.VISUALS['g7-bio:2'] = {
       '<rect x="102" y="56" width="22" height="24" rx="4" fill="#e08a00"/>' +
       '<text x="113" y="48" text-anchor="middle" font-size="10" font-weight="700" fill="#8a4d00">葡萄糖</text>' +
       '<text x="162" y="54" text-anchor="middle" font-size="10.5" font-weight="700" fill="#d6455b">澱粉 ✕</text>' +
-      '<text x="150" y="92" text-anchor="middle" font-size="10" fill="#5a6a8a">蛋白通道 / 大分子阻擋</text>' +
+      '<text x="140" y="92" text-anchor="middle" font-size="10" fill="#5a6a8a">蛋白通道 / 大分子阻擋</text>' +
       '<circle class="vh-dot" cx="188" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="188" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
     '</g>' +
@@ -604,22 +604,22 @@ window.VISUALS['g7-bio:3'] = {
     '<g class="vh" data-spot="nut">' +
       '<rect x="12" y="14" width="144" height="106" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
       '<text x="84" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">三大產能養分</text>' +
-      '<rect x="24" y="44" width="120" height="20" rx="5" fill="#fff"/><text x="84" y="58" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">醣類：4 大卡/克 (主能量)</text>' +
-      '<rect x="24" y="68" width="120" height="20" rx="5" fill="#fff"/><text x="84" y="82" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">蛋白質：4 大卡/克 (生長)</text>' +
+      '<rect x="18" y="44" width="132" height="20" rx="5" fill="#fff"/><text x="84" y="58" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">醣類：4 大卡/克 (主能量)</text>' +
+      '<rect x="18" y="68" width="132" height="20" rx="5" fill="#fff"/><text x="84" y="82" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">蛋白質：4 大卡/克 (生長)</text>' +
       '<rect x="24" y="92" width="120" height="20" rx="5" fill="#ffe1a8"/><text x="84" y="106" text-anchor="middle" font-size="11" font-weight="800" fill="#8a4d00">脂質：9 大卡/克 (最高)</text>' +
       '<circle class="vh-dot" cx="146" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="146" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
     '</g>' +
     '<g class="vh" data-spot="enz">' +
       '<rect x="164" y="14" width="164" height="106" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
-      '<text x="246" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">酵素專一性（鎖鑰模型）</text>' +
+      '<text x="234" y="34" text-anchor="middle" font-size="11.5" font-weight="800" fill="#20509e">酵素專一性（鎖鑰模型）</text>' +
       '<path d="M180 62 L212 62 L212 74 L200 84 L212 94 L212 106 L180 106 Z" fill="#2d7ff9"/>' +
       '<text x="196" y="88" text-anchor="middle" font-size="10.5" font-weight="800" fill="#fff">酵素</text>' +
       '<polygon points="222,72 246,72 246,96 222,96 212,84" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="232" y="88" text-anchor="middle" font-size="10" font-weight="800" fill="#4a3200">受質</text>' +
       '<text x="256" y="88" font-size="13" font-weight="800" fill="#22304d">→</text>' +
       '<circle cx="284" cy="76" r="10" fill="#159a6c"/><circle cx="302" cy="92" r="10" fill="#159a6c"/>' +
-      '<text x="292" y="112" text-anchor="middle" font-size="10" font-weight="700" fill="#0d5c42">產物(酵素可重複)</text>' +
+      '<text x="284" y="112" text-anchor="middle" font-size="10" font-weight="700" fill="#0d5c42">產物(酵素可重複)</text>' +
       '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
     '</g>' +
@@ -646,8 +646,7 @@ window.VISUALS['g7-bio:4'] = {
       '<rect x="12" y="14" width="152" height="166" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
       '<text x="88" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">葉綠體光合作用</text>' +
       '<rect x="24" y="44" width="128" height="36" rx="6" fill="#fef08a" stroke="#e08a00" stroke-width="1.5"/>' +
-      '<text x="88" y="60" text-anchor="middle" font-size="11" font-weight="800" fill="#8a4d00">光反應（須光）</text>' +
-      '<text x="88" y="75" text-anchor="middle" font-size="10.5" fill="#22304d">水(H₂O) → 氧氣(O₂)↑</text>' +
+      '<text x="88" y="58" text-anchor="middle" font-size="11" font-weight="800" fill="#8a4d00">光反應（須光）<tspan x="88" dy="16" font-size="10.5" font-weight="400" fill="#22304d">水(H₂O) → 氧氣(O₂)↑</tspan></text>' +
       '<text x="88" y="96" text-anchor="middle" font-size="14" font-weight="800" fill="#0d5c42">↓ 能量</text>' +
       '<rect x="24" y="104" width="128" height="40" rx="6" fill="#fff" stroke="#159a6c" stroke-width="1.5"/>' +
       '<text x="88" y="121" text-anchor="middle" font-size="11" font-weight="800" fill="#0d5c42">碳反應（暗反應）</text>' +
@@ -700,20 +699,20 @@ window.VISUALS['g7-bio:5'] = {
     '<g class="vh" data-spot="heart">' +
       '<rect x="156" y="14" width="172" height="114" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
       '<text x="242" y="33" text-anchor="middle" font-size="12" font-weight="800" fill="#a32418">心臟四腔室與雙循環</text>' +
-      '<rect x="184" y="42" width="54" height="32" rx="5" fill="#dbeafe" stroke="#2d7ff9" stroke-width="1.5"/>' +
-      '<text x="211" y="62" text-anchor="middle" font-size="10.5" font-weight="700" fill="#20509e">右心房(缺)</text>' +
-      '<rect x="244" y="42" width="54" height="32" rx="5" fill="#fecaca" stroke="#d6455b" stroke-width="1.5"/>' +
-      '<text x="271" y="62" text-anchor="middle" font-size="10.5" font-weight="700" fill="#a32418">左心房(充)</text>' +
-      '<rect x="184" y="78" width="54" height="34" rx="5" fill="#bfdbfe" stroke="#2d7ff9" stroke-width="1.5"/>' +
-      '<text x="211" y="99" text-anchor="middle" font-size="10.5" font-weight="800" fill="#20509e">右心室→肺</text>' +
-      '<rect x="244" y="78" width="54" height="34" rx="5" fill="#fca5a5" stroke="#d6455b" stroke-width="1.5"/>' +
-      '<text x="271" y="99" text-anchor="middle" font-size="10.5" font-weight="800" fill="#a32418">左心室→全</text>' +
+      '<rect x="174" y="42" width="62" height="32" rx="5" fill="#dbeafe" stroke="#2d7ff9" stroke-width="1.5"/>' +
+      '<text x="205" y="62" text-anchor="middle" font-size="10.5" font-weight="700" fill="#20509e">右心房(缺)</text>' +
+      '<rect x="242" y="42" width="62" height="32" rx="5" fill="#fecaca" stroke="#d6455b" stroke-width="1.5"/>' +
+      '<text x="273" y="62" text-anchor="middle" font-size="10.5" font-weight="700" fill="#a32418">左心房(充)</text>' +
+      '<rect x="174" y="78" width="62" height="34" rx="5" fill="#bfdbfe" stroke="#2d7ff9" stroke-width="1.5"/>' +
+      '<text x="205" y="99" text-anchor="middle" font-size="10.5" font-weight="800" fill="#20509e">右心室→肺</text>' +
+      '<rect x="242" y="78" width="62" height="34" rx="5" fill="#fca5a5" stroke="#d6455b" stroke-width="1.5"/>' +
+      '<text x="273" y="99" text-anchor="middle" font-size="10.5" font-weight="800" fill="#a32418">左心室→全</text>' +
       '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
     '</g>' +
     '<g class="vh" data-spot="blood">' +
       '<rect x="156" y="136" width="172" height="44" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
-      '<text x="242" y="155" text-anchor="middle" font-size="11" font-weight="800" fill="#8a4d00">紅血球(運氧)｜白血球(防禦)</text>' +
+      '<text x="232" y="155" text-anchor="middle" font-size="10.5" font-weight="800" fill="#8a4d00">紅血球(運氧)｜白血球(防禦)</text>' +
       '<text x="242" y="171" text-anchor="middle" font-size="10.5" fill="#5a6a8a">血小板(凝血)｜動脈厚、靜脈有瓣膜</text>' +
       '<circle class="vh-dot" cx="318" cy="144" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="318" y="148" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
@@ -740,8 +739,8 @@ window.VISUALS['g7-bio:6'] = {
       '<rect x="157" y="42" width="44" height="26" rx="6" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="179" y="59" text-anchor="middle" font-size="11" font-weight="800" fill="#4a3200">脊髓</text>' +
       '<text x="206" y="59" font-size="12" font-weight="800" fill="#2d7ff9">→</text>' +
       '<rect x="218" y="42" width="54" height="26" rx="6" fill="#fff" stroke="#2d7ff9" stroke-width="1.5"/><text x="245" y="59" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">運動神經</text>' +
-      '<text x="276" y="59" font-size="12" font-weight="800" fill="#2d7ff9">→</text>' +
-      '<rect x="286" y="42" width="36" height="26" rx="6" fill="#fff" stroke="#2d7ff9" stroke-width="1.5"/><text x="304" y="59" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">動器</text>' +
+      '<text x="275" y="59" font-size="10.5" font-weight="800" fill="#2d7ff9">→</text>' +
+      '<rect x="289" y="42" width="35" height="26" rx="6" fill="#fff" stroke="#2d7ff9" stroke-width="1.5"/><text x="306.5" y="59" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">動器</text>' +
       '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
     '</g>' +
@@ -789,7 +788,7 @@ window.VISUALS['g7-bio:7'] = {
       '<rect x="174" y="14" width="154" height="106" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
       '<text x="251" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">含氮廢物排泄路徑</text>' +
       '<rect x="188" y="44" width="126" height="20" rx="5" fill="#fff"/><text x="251" y="58" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">氨(劇毒) → 肝臟轉尿素</text>' +
-      '<rect x="188" y="68" width="126" height="20" rx="5" fill="#fff"/><text x="251" y="82" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">腎臟過濾 → 輸尿管→膀胱</text>' +
+      '<rect x="182" y="68" width="138" height="20" rx="5" fill="#fff"/><text x="251" y="82" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">腎臟過濾 → 輸尿管→膀胱</text>' +
       '<text x="251" y="108" text-anchor="middle" font-size="10.5" font-weight="700" fill="#a32418">★ 排便＝排遺（非排泄）</text>' +
       '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
@@ -815,7 +814,7 @@ window.VISUALS['g7-bio:8'] = {
   svg: '<svg viewBox="0 0 340 195" role="img" aria-label="細胞分裂與減數分裂圖解">' +
     '<g class="vh" data-spot="mitosis">' +
       '<rect x="12" y="14" width="152" height="114" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
-      '<text x="88" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">細胞分裂（2n → 2n）</text>' +
+      '<text x="78" y="34" text-anchor="middle" font-size="11.5" font-weight="800" fill="#20509e">細胞分裂（2n → 2n）</text>' +
       '<circle cx="50" cy="76" r="18" fill="#fff" stroke="#2d7ff9" stroke-width="2"/>' +
       '<text x="50" y="80" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">2n</text>' +
       '<text x="82" y="80" font-size="14" font-weight="800" fill="#2d7ff9">→</text>' +
@@ -877,7 +876,7 @@ window.VISUALS['g7-bio:9'] = {
     '</g>' +
     '<g class="vh" data-spot="sex">' +
       '<rect x="186" y="14" width="142" height="90" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
-      '<text x="257" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">性別決定 (XX × XY)</text>' +
+      '<text x="246" y="34" text-anchor="middle" font-size="11.5" font-weight="800" fill="#8a4d00">性別決定 (XX × XY)</text>' +
       '<text x="257" y="56" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">卵(X) ＋ 精(X) → 女(XX)</text>' +
       '<text x="257" y="76" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">卵(X) ＋ 精(Y) → 男(XY)</text>' +
       '<text x="257" y="95" text-anchor="middle" font-size="11" font-weight="800" fill="#8a4d00">生男生女各 50%</text>' +
@@ -907,8 +906,8 @@ window.VISUALS['g7-bio:10'] = {
     '<g class="vh" data-spot="tax">' +
       '<rect x="12" y="14" width="136" height="166" rx="10" fill="#ede9fe" stroke="#7c5cd6" stroke-width="2"/>' +
       '<text x="80" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#4b2f8a">分類七階層</text>' +
-      '<rect x="24" y="42" width="112" height="18" rx="4" fill="#ddd6fe"/><text x="80" y="55" text-anchor="middle" font-size="11" font-weight="700" fill="#4b2f8a">界 → 門 → 綱 → 目</text>' +
-      '<rect x="34" y="66" width="92" height="18" rx="4" fill="#c4b5fd"/><text x="80" y="79" text-anchor="middle" font-size="11" font-weight="800" fill="#4b2f8a">科 → 屬 → 種</text>' +
+      '<rect x="24" y="41" width="112" height="20" rx="4" fill="#ddd6fe"/><text x="80" y="55" text-anchor="middle" font-size="11" font-weight="700" fill="#4b2f8a">界 → 門 → 綱 → 目</text>' +
+      '<rect x="34" y="65" width="92" height="20" rx="4" fill="#c4b5fd"/><text x="80" y="79" text-anchor="middle" font-size="11" font-weight="800" fill="#4b2f8a">科 → 屬 → 種</text>' +
       '<text x="80" y="106" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">學名：屬名 + 種小名</text>' +
       '<text x="80" y="124" text-anchor="middle" font-size="10.5" fill="#5a6a8a">五界：原核、原生生物、</text>' +
       '<text x="80" y="140" text-anchor="middle" font-size="10.5" fill="#5a6a8a">菌物、植物、動物</text>' +

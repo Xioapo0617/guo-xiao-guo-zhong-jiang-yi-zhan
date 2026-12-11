@@ -430,8 +430,7 @@ window.VISUALS['g9-eng:0'] = {
     '<text x="278" y="112" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">現在 (Now)</text>' +
     '<g class="vh" data-spot="form">' +
       '<rect x="76" y="14" width="188" height="44" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
-      '<text x="170" y="34" text-anchor="middle" font-size="13" font-weight="800" fill="#20509e">have / has + p.p.</text>' +
-      '<text x="170" y="50" text-anchor="middle" font-size="10.5" fill="#22304d">過去發生 ── 持續影響到現在</text>' +
+      '<text x="170" y="33" text-anchor="middle" font-size="13" font-weight="800" fill="#20509e">have / has + p.p.<tspan x="170" dy="18" font-size="10.5" font-weight="400" fill="#22304d">過去發生 ── 持續影響到現在</tspan></text>' +
       '<circle class="vh-dot" cx="254" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="254" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
     '</g>' +
@@ -510,7 +509,7 @@ window.VISUALS['g9-eng:2'] = {
       '<rect x="16" y="14" width="308" height="50" rx="10" fill="#eef4fd" stroke="#2d7ff9" stroke-width="2"/>' +
       '<text x="58" y="44" text-anchor="middle" font-size="13" font-weight="800" fill="#20509e">Amy (S)</text>' +
       '<text x="160" y="44" text-anchor="middle" font-size="13" font-weight="700" fill="#22304d">made</text>' +
-      '<text x="266" y="44" text-anchor="middle" font-size="13" font-weight="800" fill="#159a6c">the cake (O)</text>' +
+      '<text x="252" y="44" text-anchor="middle" font-size="12" font-weight="800" fill="#159a6c">the cake (O)</text>' +
       '<circle class="vh-dot" cx="312" cy="24" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="312" y="28" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
     '</g>' +
@@ -527,7 +526,7 @@ window.VISUALS['g9-eng:2'] = {
     '</g>' +
     '<g class="vh" data-spot="special">' +
       '<rect x="16" y="150" width="308" height="36" rx="8" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
-      '<text x="170" y="172" text-anchor="middle" font-size="11.5" font-weight="700" fill="#8a4d00">感官／使役被動必補 to：was made to V / was seen to V</text>' +
+      '<text x="156" y="172" text-anchor="middle" font-size="10.5" font-weight="700" fill="#8a4d00">感官/使役被動必補 to：was made to V / seen to V</text>' +
       '<circle class="vh-dot" cx="312" cy="158" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="312" y="162" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
     '</g>' +

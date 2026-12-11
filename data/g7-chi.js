@@ -435,7 +435,7 @@ window.VISUALS['g7-chi:0'] = {
     '<g class="vh" data-spot="comb">' +
       '<rect x="120" y="14" width="100" height="114" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
       '<text x="170" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">會意字</text>' +
-      '<text x="170" y="64" text-anchor="middle" font-size="20" font-weight="800" fill="#22304d">休＝人＋木</text>' +
+      '<text x="170" y="64" text-anchor="middle" font-size="16" font-weight="800" fill="#22304d">休＝人＋木</text>' +
       '<text x="170" y="92" text-anchor="middle" font-size="10.5" fill="#5a6a8a">合義成新意</text>' +
       '<text x="170" y="112" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0d5c42">明・信・武・森</text>' +
       '<circle class="vh-dot" cx="210" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
@@ -444,14 +444,14 @@ window.VISUALS['g7-chi:0'] = {
     '<g class="vh" data-spot="phono">' +
       '<rect x="228" y="14" width="100" height="114" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
       '<text x="278" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">形聲字</text>' +
-      '<text x="278" y="64" text-anchor="middle" font-size="20" font-weight="800" fill="#22304d">氵＋青＝清</text>' +
+      '<text x="278" y="64" text-anchor="middle" font-size="16" font-weight="800" fill="#22304d">氵＋青＝清</text>' +
       '<text x="278" y="92" text-anchor="middle" font-size="10.5" fill="#5a6a8a">形符義＋聲符音</text>' +
       '<text x="278" y="112" text-anchor="middle" font-size="10.5" font-weight="700" fill="#20509e">占漢字 80%↑</text>' +
       '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
     '</g>' +
-    '<rect x="12" y="140" width="316" height="36" rx="8" fill="#ede9fe" stroke="#7c5cd6" stroke-width="1.5"/>' +
-    '<text x="170" y="162" text-anchor="middle" font-size="11.5" font-weight="700" fill="#4b2f8a">造字四法（象形、指事、會意、形聲）＋ 用字二法（轉注、假借）</text>' +
+    '<rect x="12" y="138" width="316" height="44" rx="8" fill="#ede9fe" stroke="#7c5cd6" stroke-width="1.5"/>' +
+    '<text x="170" y="156" text-anchor="middle" font-size="11" font-weight="700" fill="#4b2f8a"><tspan x="170" dy="0">造字四法：象形、指事、會意、形聲</tspan><tspan x="170" dy="18">用字二法：轉注、假借</tspan></text>' +
   '</svg>'
 };
 
@@ -542,7 +542,7 @@ window.VISUALS['g7-chi:3'] = {
   svg: '<svg viewBox="0 0 340 190" role="img" aria-label="常用修辭技巧圖解">' +
     '<g class="vh" data-spot="meta">' +
       '<rect x="12" y="14" width="152" height="106" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
-      '<text x="88" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#a32418">譬喻（喻體＋喻詞＋喻依）</text>' +
+      '<text x="78" y="34" text-anchor="middle" font-size="11" font-weight="800" fill="#a32418">譬喻(喻體+喻詞+喻依)</text>' +
       '<text x="88" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">明喻：彎月「像」小船</text>' +
       '<text x="88" y="76" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">暗喻：時間「是」金錢</text>' +
       '<text x="88" y="96" text-anchor="middle" font-size="11" fill="#5a6a8a">略喻(省喻詞)・借喻(只留喻依)</text>' +
@@ -618,7 +618,7 @@ window.VISUALS['g7-chi:5'] = {
       '<rect x="12" y="14" width="316" height="68" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
       '<text x="170" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">三種敘事順序</text>' +
       '<rect x="20" y="42" width="94" height="30" rx="5" fill="#fff"/><text x="67" y="61" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">順敘：起→承→終</text>' +
-      '<rect x="123" y="42" width="94" height="30" rx="5" fill="#bfdbfe"/><text x="170" y="61" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">倒敘：先結局→回溯</text>' +
+      '<rect x="123" y="42" width="94" height="30" rx="5" fill="#bfdbfe"/><text x="170" y="61" text-anchor="middle" font-size="10.5" font-weight="800" fill="#20509e">倒敘：先結局回溯</text>' +
       '<rect x="226" y="42" width="94" height="30" rx="5" fill="#fff"/><text x="273" y="61" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">插敘：中段補回憶</text>' +
       '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
@@ -710,7 +710,7 @@ window.VISUALS['g7-chi:7'] = {
     '</g>' +
     '<g class="vh" data-spot="diff">' +
       '<rect x="12" y="130" width="316" height="48" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
-      '<text x="170" y="150" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">分辨關鍵：說明文「解釋知識」 vs 議論文「說服立場」</text>' +
+      '<text x="160" y="150" text-anchor="middle" font-size="11" font-weight="800" fill="#0d5c42">分辨：說明「解釋知識」 vs 議論「說服立場」</text>' +
       '<text x="170" y="168" text-anchor="middle" font-size="11" fill="#5a6a8a">閱讀議論文要先找「中心論點」（常在開頭或結尾）</text>' +
       '<circle class="vh-dot" cx="318" cy="138" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="318" y="142" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +

@@ -512,7 +512,7 @@ window.VISUALS['g8-phy:0'] = {
       '<line x1="36" y1="68" x2="138" y2="68" stroke="#22304d" stroke-width="2.5"/>' +
       '<polygon points="87,68 79,86 95,86" fill="#64748b"/>' +
       '<rect x="34" y="50" width="22" height="16" fill="#2d7ff9"/><text x="45" y="62" text-anchor="middle" font-size="9.5" fill="#fff">物</text>' +
-      '<rect x="116" y="52" width="18" height="14" fill="#e08a00"/><text x="125" y="63" text-anchor="middle" font-size="9" fill="#fff">砝</text>' +
+      '<rect x="116" y="50" width="18" height="16" fill="#e08a00"/><text x="125" y="62" text-anchor="middle" font-size="9.5" fill="#fff">砝</text>' +
       '<text x="87" y="102" text-anchor="middle" font-size="10.5" fill="#5a6a8a">讀數＝準確值＋1位估計值</text>' +
       '<circle class="vh-dot" cx="152" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="152" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
@@ -669,7 +669,7 @@ window.VISUALS['g8-phy:4'] = {
       '<text x="22" y="28" font-size="10" fill="#5a6a8a">T℃</text><text x="176" y="144" font-size="10" fill="#5a6a8a">時間</text>' +
       '<polyline points="36,120 62,96 96,96 130,44 168,44" fill="none" stroke="#d6455b" stroke-width="3"/>' +
       '<text x="79" y="90" text-anchor="middle" font-size="10" font-weight="700" fill="#a32418">熔化</text>' +
-      '<text x="149" y="38" text-anchor="middle" font-size="10" font-weight="700" fill="#a32418">沸騰</text>' +
+      '<text x="142" y="38" text-anchor="middle" font-size="10" font-weight="700" fill="#a32418">沸騰</text>' +
       '<text x="108" y="158" text-anchor="middle" font-size="11" font-weight="800" fill="#a32418">水平線：吸熱但溫度不變</text>' +
       '<circle class="vh-dot" cx="164" cy="24" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="164" y="28" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
@@ -724,7 +724,7 @@ window.VISUALS['g8-phy:5'] = {
     '</g>' +
     '<g class="vh" data-spot="table">' +
       '<rect x="176" y="102" width="152" height="84" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
-      '<text x="252" y="124" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">週期表（同族化性相似）</text>' +
+      '<text x="240" y="124" text-anchor="middle" font-size="11" font-weight="800" fill="#0d5c42">週期表（同族化性相似）</text>' +
       '<text x="252" y="144" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">1A 鹼金(活潑) ・ 2A 鹼土</text>' +
       '<text x="252" y="162" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">7A 鹵素 ・ 8A 鈍氣(穩定)</text>' +
       '<circle class="vh-dot" cx="318" cy="110" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
@@ -745,11 +745,11 @@ window.VISUALS['g8-phy:6'] = {
     '<g class="vh" data-spot="mole">' +
       '<rect x="12" y="14" width="316" height="74" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
       '<text x="170" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">莫耳數換算橋樑</text>' +
-      '<rect x="22" y="44" width="84" height="32" rx="6" fill="#fff"/><text x="64" y="64" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">質量 (g)</text>' +
-      '<text x="122" y="64" text-anchor="middle" font-size="10.5" font-weight="800" fill="#20509e">÷M ⇄</text>' +
-      '<rect x="138" y="44" width="76" height="32" rx="6" fill="#bfdbfe"/><text x="176" y="64" text-anchor="middle" font-size="11.5" font-weight="800" fill="#20509e">莫耳 (n)</text>' +
-      '<text x="230" y="64" text-anchor="middle" font-size="10.5" font-weight="800" fill="#20509e">⇄ ×6×10²³</text>' +
-      '<rect x="248" y="44" width="70" height="32" rx="6" fill="#fff"/><text x="283" y="64" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">粒子數</text>' +
+      '<rect x="20" y="44" width="66" height="32" rx="6" fill="#fff"/><text x="53" y="64" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">質量 (g)</text>' +
+      '<text x="110" y="64" text-anchor="middle" font-size="10" font-weight="800" fill="#20509e">÷M ⇄</text>' +
+      '<rect x="134" y="44" width="60" height="32" rx="6" fill="#bfdbfe"/><text x="164" y="64" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">莫耳 (n)</text>' +
+      '<text x="230" y="64" text-anchor="middle" font-size="10" font-weight="800" fill="#20509e">⇄ ×6×10²³</text>' +
+      '<rect x="266" y="44" width="54" height="32" rx="6" fill="#fff"/><text x="293" y="64" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">粒子數</text>' +
       '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
     '</g>' +
@@ -791,7 +791,7 @@ window.VISUALS['g8-phy:7'] = {
     '</g>' +
     '<g class="vh" data-spot="act">' +
       '<rect x="12" y="92" width="316" height="48" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
-      '<text x="170" y="112" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">活性大小：K Na Ca Mg Al ＞ C ＞ Zn Fe Pb H ＞ Cu Ag Au</text>' +
+      '<text x="156" y="112" text-anchor="middle" font-size="10.5" font-weight="800" fill="#20509e">活性：K Na Ca Mg Al ＞ C ＞ Zn Fe Pb H ＞ Cu Ag Au</text>' +
       '<text x="170" y="130" text-anchor="middle" font-size="10.5" fill="#5a6a8a">活性大易氧化（氧化物較安定），可搶走活性小金屬的氧</text>' +
       '<circle class="vh-dot" cx="318" cy="100" r="8" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="318" y="104" text-anchor="middle" font-size="10.5" font-weight="900" fill="#4a3200">2</text>' +
@@ -895,8 +895,8 @@ window.VISUALS['g8-phy:10'] = {
   svg: '<svg viewBox="0 0 340 198" role="img" aria-label="有機化合物酯化與皂化圖解">' +
     '<g class="vh" data-spot="hc">' +
       '<rect x="12" y="14" width="152" height="86" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
-      '<text x="88" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">烴（C、H）與醇／酸</text>' +
-      '<text x="88" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">烷類：CH₄、C₃H₈(液化石油氣)</text>' +
+      '<text x="78" y="34" text-anchor="middle" font-size="11.5" font-weight="800" fill="#20509e">烴（C、H）與醇／酸</text>' +
+      '<text x="88" y="56" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">烷類：CH₄、C₃H₈(桶裝瓦斯)</text>' +
       '<text x="88" y="76" text-anchor="middle" font-size="10.5" fill="#5a6a8a">酒精(中性) ・ 醋酸(弱酸)</text>' +
       '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +

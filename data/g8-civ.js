@@ -584,7 +584,7 @@ window.VISUALS['g8-civ:4'] = {
     '<line x1="170" y1="62" x2="170" y2="76" stroke="#64748b" stroke-width="2"/>' +
     '<g class="vh" data-spot="appeal">' +
       '<rect x="12" y="76" width="316" height="48" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
-      '<text x="170" y="96" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">Step 1：訴願（30 日內 → 原處分機關之「上級機關」）</text>' +
+      '<text x="156" y="96" text-anchor="middle" font-size="10.5" font-weight="800" fill="#20509e">Step 1：訴願（30 日內 → 上級機關）</text>' +
       '<text x="170" y="114" text-anchor="middle" font-size="10.5" fill="#22304d">行政系統內部自我審查（訴願前置主義）</text>' +
       '<circle class="vh-dot" cx="318" cy="84" r="8" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="318" y="88" text-anchor="middle" font-size="10.5" font-weight="900" fill="#4a3200">2</text>' +
@@ -711,7 +711,7 @@ window.VISUALS['g8-civ:7'] = {
       '<circle cx="122" cy="92" r="6" fill="#d6455b" stroke="#fff" stroke-width="1.5"/>' +
       '<text x="122" y="80" text-anchor="middle" font-size="11.5" font-weight="800" fill="#a32418">E(均衡)</text>' +
       '<rect x="218" y="136" width="110" height="50" rx="8" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
-      '<text x="273" y="157" text-anchor="middle" font-size="11.5" font-weight="800" fill="#a32418">均衡 E（Qs＝Qd）</text>' +
+      '<text x="264" y="157" text-anchor="middle" font-size="10.5" font-weight="800" fill="#a32418">均衡 E (Qs＝Qd)</text>' +
       '<text x="273" y="175" text-anchor="middle" font-size="10.5" fill="#22304d">過剩降價・短缺漲價</text>' +
       '<circle class="vh-dot" cx="318" cy="144" r="8" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="318" y="148" text-anchor="middle" font-size="10.5" font-weight="900" fill="#4a3200">3</text>' +

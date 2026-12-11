@@ -510,7 +510,7 @@ window.VISUALS['g9-math:2'] = {
   svg: '<svg viewBox="0 0 340 195" role="img" aria-label="相似三角形面積比與測高圖解">' +
     '<g class="vh" data-spot="area">' +
       '<rect x="12" y="14" width="152" height="114" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
-      '<text x="88" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">相似：面積比 ＝ 邊長平方比</text>' +
+      '<text x="80" y="34" text-anchor="middle" font-size="10.5" font-weight="800" fill="#20509e">相似：面積比＝邊長平方比</text>' +
       '<polygon points="44,82 28,112 60,112" fill="#93c5fd" stroke="#20509e" stroke-width="1.5"/>' +
       '<text x="44" y="106" text-anchor="middle" font-size="10" font-weight="700" fill="#20509e">1</text>' +
       '<polygon points="116,52 84,112 148,112" fill="#60a5fa" stroke="#20509e" stroke-width="1.5"/>' +
@@ -532,7 +532,7 @@ window.VISUALS['g9-math:2'] = {
     '</g>' +
     '<g class="vh" data-spot="diff">' +
       '<rect x="12" y="138" width="316" height="46" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
-      '<text x="170" y="158" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">易錯區分：同高不同底三角形 → 面積比 ＝ 底邊比（非平方比）</text>' +
+      '<text x="156" y="158" text-anchor="middle" font-size="10.5" font-weight="800" fill="#8a4d00">易錯：同高不同底三角形 → 面積比＝底邊比</text>' +
       '<text x="170" y="175" text-anchor="middle" font-size="10.5" fill="#22304d">相似形面積看「邊長平方比」；共頂點同高看「底邊比」</text>' +
       '<circle class="vh-dot" cx="318" cy="146" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="318" y="150" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
@@ -677,7 +677,7 @@ window.VISUALS['g9-math:6'] = {
     '</g>' +
     '<g class="vh" data-spot="centroid">' +
       '<rect x="176" y="14" width="152" height="170" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
-      '<text x="252" y="34" text-anchor="middle" font-size="13" font-weight="800" fill="#0d5c42">重心 G（中線交點）</text>' +
+      '<text x="242" y="34" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0d5c42">重心 G（中線交點）</text>' +
       '<polygon points="252,46 196,126 308,126" fill="#fff" stroke="#0d5c42" stroke-width="2"/>' +
       '<line x1="252" y1="46" x2="252" y2="126" stroke="#159a6c" stroke-width="1.5"/>' +
       '<line x1="196" y1="126" x2="280" y2="86" stroke="#159a6c" stroke-width="1.5"/>' +
@@ -721,7 +721,7 @@ window.VISUALS['g9-math:7'] = {
     '</g>' +
     '<g class="vh" data-spot="shift">' +
       '<rect x="188" y="104" width="140" height="80" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
-      '<text x="258" y="124" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">圖形平移（a 不變）</text>' +
+      '<text x="246" y="124" text-anchor="middle" font-size="11" font-weight="800" fill="#8a4d00">圖形平移（a 不變）</text>' +
       '<text x="258" y="146" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">x：左加、右減</text>' +
       '<text x="258" y="166" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">常數：上加、下減</text>' +
       '<circle class="vh-dot" cx="318" cy="112" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
@@ -763,7 +763,7 @@ window.VISUALS['g9-math:8'] = {
       '<text x="232" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
     '</g>' +
     '<g class="vh" data-spot="range">' +
-      '<rect x="42" y="166" width="254" height="18" rx="4" fill="#fff3d6" stroke="#e08a00"/>' +
+      '<rect x="42" y="165" width="254" height="20" rx="4" fill="#fff3d6" stroke="#e08a00"/>' +
       '<text x="169" y="179" text-anchor="middle" font-size="10.5" font-weight="700" fill="#8a4d00">全距 ＝ Max － Min（每段佔 25% 資料數）</text>' +
       '<circle class="vh-dot" cx="312" cy="174" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="312" y="178" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +

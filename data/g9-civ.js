@@ -481,7 +481,7 @@ window.VISUALS['g9-civ:1'] = {
     '</g>' +
     '<g class="vh" data-spot="comp">' +
       '<rect x="14" y="94" width="312" height="46" rx="8" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
-      '<text x="170" y="113" text-anchor="middle" font-size="11.5" font-weight="800" fill="#8a4d00">比較機會成本：甲做1麵包=2蛋糕 vs 乙做1麵包=1蛋糕</text>' +
+      '<text x="158" y="113" text-anchor="middle" font-size="10.5" font-weight="800" fill="#8a4d00">比較機會成本：甲 1麵包=2蛋糕 vs 乙 1麵包=1蛋糕</text>' +
       '<text x="170" y="131" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">結論：甲專攻蛋糕(成本0.5麵包) ｜ 乙專攻麵包(成本1蛋糕)</text>' +
       '<circle class="vh-dot" cx="316" cy="102" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="316" y="106" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
@@ -655,7 +655,7 @@ window.VISUALS['g9-civ:6'] = {
   svg: '<svg viewBox="0 0 340 198" role="img" aria-label="勞動力分類與勞工權益圖解">' +
     '<g class="vh" data-spot="pop">' +
       '<rect x="12" y="14" width="316" height="70" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
-      '<text x="170" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">15歲以上民間人口分類（失業率 ＝ 失業者 ÷ 勞動力）</text>' +
+      '<text x="156" y="34" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">15歲以上人口（失業率＝失業者÷勞動力）</text>' +
       '<rect x="24" y="44" width="142" height="30" rx="6" fill="#fff" stroke="#159a6c"/><text x="95" y="63" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0d5c42">勞動力：就業 ＋ 失業</text>' +
       '<rect x="176" y="44" width="140" height="30" rx="6" fill="#fff" stroke="#94a3b8"/><text x="246" y="63" text-anchor="middle" font-size="10.5" font-weight="700" fill="#475569">非勞動力：學生/家管</text>' +
       '<circle class="vh-dot" cx="316" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
@@ -693,7 +693,7 @@ window.VISUALS['g9-civ:7'] = {
   svg: '<svg viewBox="0 0 340 198" role="img" aria-label="社會安全網比較圖解">' +
     '<g class="vh" data-spot="ins">' +
       '<rect x="12" y="14" width="152" height="114" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
-      '<text x="88" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">社會保險（自助互助）</text>' +
+      '<text x="78" y="34" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">社會保險（自助互助）</text>' +
       '<text x="88" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#d63a2f">須繳交保費（權利義務）</text>' +
       '<text x="88" y="78" text-anchor="middle" font-size="10.5" fill="#22304d">全民健保・勞保</text>' +
       '<text x="88" y="98" text-anchor="middle" font-size="10.5" fill="#22304d">國民年金・就業保險</text>' +
@@ -703,7 +703,7 @@ window.VISUALS['g9-civ:7'] = {
     '</g>' +
     '<g class="vh" data-spot="aid">' +
       '<rect x="176" y="14" width="152" height="114" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
-      '<text x="252" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0d5c42">社會救助（最後防線）</text>' +
+      '<text x="240" y="34" text-anchor="middle" font-size="11" font-weight="800" fill="#0d5c42">社會救助（最後防線）</text>' +
       '<text x="252" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#0d5c42">免繳保費（政府稅收）</text>' +
       '<text x="252" y="78" text-anchor="middle" font-size="10.5" fill="#22304d">低收入戶生活扶助</text>' +
       '<text x="252" y="98" text-anchor="middle" font-size="10.5" fill="#22304d">急難救助・災害救助</text>' +
