@@ -411,3 +411,370 @@ window.UNIT_DATA8.eng = [
     ]
   }
 ];
+
+
+window.VISUALS = window.VISUALS || {};
+
+window.VISUALS['g8-eng:0'] = {
+  title: '點點看：過去進行式與 when / while 時間軸',
+  def: 'prog',
+  spots: {
+    prog: ['過去進行式：was / were + V-ing', '表示過去某個時間點「正在進行」的動作。單數與 I 用 was，複數與 you 用 were。'],
+    while: ['while＋持續動作（過去進行式）', 'while 強調「在……期間」，後面通常接持續一段時間的動作（was / were + V-ing）。例：While I was studying, he called.'],
+    when: ['when＋瞬間動作（過去簡單式）', 'when 常接瞬間發生的動作（V-ed），表示「當……的時候」，打斷或發生在正在進行的動作之中。']
+  },
+  svg: '<svg viewBox="0 0 340 190" role="img" aria-label="過去進行式時間軸圖解">' +
+    '<line x1="20" y1="138" x2="320" y2="138" stroke="#8aa5c4" stroke-width="2.5"/>' +
+    '<polygon points="320,138 312,133 312,143" fill="#8aa5c4"/>' +
+    '<text x="305" y="156" text-anchor="end" font-size="11" fill="#5a6a8a">時間流向 →</text>' +
+    '<g class="vh" data-spot="prog">' +
+      '<rect x="42" y="72" width="220" height="36" rx="18" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2.5"/>' +
+      '<text x="152" y="95" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">was / were + V-ing（持續進行）</text>' +
+      '<circle class="vh-dot" cx="56" cy="72" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="56" y="76" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="while">' +
+      '<rect x="42" y="20" width="134" height="34" rx="8" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="109" y="42" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">while ＋ 進行式</text>' +
+      '<circle class="vh-dot" cx="166" cy="26" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="166" y="30" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="when">' +
+      '<line x1="214" y1="54" x2="214" y2="132" stroke="#d6455b" stroke-width="3"/>' +
+      '<circle cx="214" cy="138" r="6" fill="#d6455b"/>' +
+      '<rect x="190" y="20" width="134" height="34" rx="8" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="257" y="42" text-anchor="middle" font-size="12" font-weight="800" fill="#a32418">when ＋ 過去式 V-ed</text>' +
+      '<circle class="vh-dot" cx="314" cy="26" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="314" y="30" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g8-eng:1'] = {
+  title: '點點看：動名詞（V-ing）vs 不定詞（to V）',
+  def: 'ving',
+  spots: {
+    ving: ['動名詞 V-ing：當主詞、介系詞後或習慣動作', '當「名詞」使用：可當主詞（配單數動詞），介系詞（in/on/at/about/for）後面一定要用 V-ing。常見搭配：enjoy, finish, practice, keep。'],
+    tov: ['不定詞 to V：表達目的、意願或未來計畫', '常跟在表達「想要、計畫、決定」的動詞後面（want, plan, decide, hope, need）。當主詞時也可用 It is + adj + to V 代替。'],
+    trap: ['意思大不同的雙面動詞：stop / remember / forget', 'stop V-ing（停止正在做的事）vs stop to V（停下來去做另一件事）；remember/forget + V-ing（記得／忘了做過）vs + to V（記得／忘了要去做）。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="動名詞與不定詞比較圖解">' +
+    '<g class="vh" data-spot="ving">' +
+      '<rect x="12" y="14" width="152" height="102" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="13" font-weight="800" fill="#0d5c42">V-ing（動名詞）</text>' +
+      '<text x="88" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">enjoy / finish / practice</text>' +
+      '<text x="88" y="76" text-anchor="middle" font-size="11" font-weight="700" fill="#0d5c42">介系詞 ＋ V-ing</text>' +
+      '<text x="88" y="96" text-anchor="middle" font-size="10.5" fill="#5a6a8a">good at / think about</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="tov">' +
+      '<rect x="176" y="14" width="152" height="102" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="252" y="34" text-anchor="middle" font-size="13" font-weight="800" fill="#20509e">to V（不定詞）</text>' +
+      '<text x="252" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">want / plan / decide</text>' +
+      '<text x="252" y="76" text-anchor="middle" font-size="11" font-weight="700" fill="#20509e">表「未來・目的」</text>' +
+      '<text x="252" y="96" text-anchor="middle" font-size="10.5" fill="#5a6a8a">It is + adj + to V</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="trap">' +
+      '<rect x="12" y="126" width="316" height="58" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="170" y="147" text-anchor="middle" font-size="12" font-weight="800" fill="#a32418">必考雙面動詞：stop / remember / forget</text>' +
+      '<text x="170" y="168" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">＋V-ing（已做／正在做） vs ＋to V（要去做）</text>' +
+      '<circle class="vh-dot" cx="318" cy="134" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="138" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g8-eng:2'] = {
+  title: '點點看：四大花費動詞主詞與句型對照表',
+  def: 'spend',
+  spots: {
+    spend: ['spend（主詞：人）：花時間或金錢', '人 + spend + 時間/金錢 + (in) V-ing / on 名詞。例：I spent two hours (in) reading. 或 I spent NT$500 on the book.'],
+    pay: ['pay（主詞：人）：只花金錢，介系詞用 for', '人 + pay + (金錢) + for + 物品。注意：pay 不搭配時間，也不能直接加 V-ing，一定要用 for 接物品。'],
+    costtake: ['cost（主詞：事物）vs take（主詞：事物／It）', '事物 + cost + (人) + 金錢（只算錢）；事物 / It + take + (人) + 時間 + to V（只算時間，虛主詞 It 後面要用不定詞 to V）。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="花費動詞句型對照圖解">' +
+    '<g class="vh" data-spot="spend">' +
+      '<rect x="12" y="14" width="152" height="82" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">人 ＋ spend</text>' +
+      '<text x="88" y="55" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">時間／金錢</text>' +
+      '<text x="88" y="74" text-anchor="middle" font-size="10.5" fill="#20509e">＋ (in) V-ing / on N</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="pay">' +
+      '<rect x="176" y="14" width="152" height="82" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="252" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0d5c42">人 ＋ pay</text>' +
+      '<text x="252" y="55" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">（金錢）</text>' +
+      '<text x="252" y="74" text-anchor="middle" font-size="10.5" fill="#0d5c42">＋ for ＋ 物品</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="costtake">' +
+      '<rect x="12" y="106" width="316" height="78" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="170" y="128" text-anchor="middle" font-size="12.5" font-weight="800" fill="#8a4d00">事物當主詞：cost（錢）vs take（時間）</text>' +
+      '<rect x="24" y="140" width="138" height="30" rx="6" fill="#fff"/><text x="93" y="159" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">物 + cost + 人 + 錢</text>' +
+      '<rect x="178" y="140" width="138" height="30" rx="6" fill="#fff"/><text x="247" y="159" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">It takes 人 + 時 + to V</text>' +
+      '<circle class="vh-dot" cx="318" cy="114" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="118" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g8-eng:3'] = {
+  title: '點點看：未來式（will vs be going to）與交通方式',
+  def: 'will',
+  spots: {
+    will: ['will + 原形動詞：臨時決定、推測或承諾', 'will 沒有人稱變化，否定為 won’t。常搭配 tomorrow, next week, in two days（兩天後）。'],
+    bgt: ['be going to + 原形動詞：事先計畫或有徵兆', 'am / is / are going to + V 表已經安排好的計畫，或看烏雲密布推測「快下雨了（It is going to rain.）」。'],
+    trans: ['交通方式兩大句型：by vs take / ride', '介系詞片語放句尾：by bus / by MRT / on foot（不加冠詞 a/the）；當動詞用：take a bus / take the MRT / ride a bike。']
+  },
+  svg: '<svg viewBox="0 0 340 195" role="img" aria-label="未來式與交通方式圖解">' +
+    '<g class="vh" data-spot="will">' +
+      '<rect x="12" y="14" width="152" height="86" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="13" font-weight="800" fill="#20509e">will + V</text>' +
+      '<text x="88" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">臨時決定・推測</text>' +
+      '<text x="88" y="76" text-anchor="middle" font-size="10.5" fill="#5a6a8a">否定：will not = won’t</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="bgt">' +
+      '<rect x="176" y="14" width="152" height="86" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="252" y="34" text-anchor="middle" font-size="13" font-weight="800" fill="#8a4d00">be going to + V</text>' +
+      '<text x="252" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">事先計畫・明顯徵兆</text>' +
+      '<text x="252" y="76" text-anchor="middle" font-size="10.5" fill="#5a6a8a">be 隨主詞變 am/is/are</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="trans">' +
+      '<rect x="12" y="112" width="316" height="70" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="170" y="134" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0d5c42">交通方式互換：by（無冠詞）⇄ take / ride（有冠詞）</text>' +
+      '<text x="170" y="156" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">go to school by bus ＝ take a bus to school</text>' +
+      '<text x="170" y="172" text-anchor="middle" font-size="10.5" fill="#5a6a8a">走路用 on foot ＝ walk to ...</text>' +
+      '<circle class="vh-dot" cx="318" cy="120" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="124" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g8-eng:4'] = {
+  title: '點點看：授與動詞雙賓語互換與代名詞規則',
+  def: 'io_do',
+  spots: {
+    io_do: ['語序一：S + V + 人 + 物（不需介系詞）', '人（間接受詞）放前面，物（直接受詞）放後面，中間直接相連。例：Mom gave me a gift.'],
+    prep: ['語序二：S + V + 物 + 介系詞 + 人', '把物搬到前面時，人前面要加介系詞：give / send / show / teach 用 to；buy / make / cook 用 for；ask 用 of。'],
+    pron: ['必考陷阱：物是代名詞（it / them）只能放中間！', '當「物」是代名詞 it 或 them 時，只能寫「物 + to/for + 人」。例：Give it to me.（不可說 Give me it.）']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="授與動詞雙賓語互換圖解">' +
+    '<g class="vh" data-spot="io_do">' +
+      '<rect x="12" y="14" width="316" height="52" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="170" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">句型 A：S + V + 人 + 物（無介系詞）</text>' +
+      '<text x="170" y="54" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">He gave  [ me ]  [ a book ].</text>' +
+      '<circle class="vh-dot" cx="318" cy="24" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="28" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="prep">' +
+      '<rect x="12" y="76" width="316" height="58" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="170" y="96" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0d5c42">句型 B：S + V + 物 + to / for / of + 人</text>' +
+      '<text x="170" y="118" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">to（give/send）｜ for（buy/make）｜ of（ask）</text>' +
+      '<circle class="vh-dot" cx="318" cy="86" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="90" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="pron">' +
+      '<rect x="12" y="144" width="316" height="42" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="170" y="169" text-anchor="middle" font-size="11.5" font-weight="800" fill="#a32418">物為 it / them 時：只能用 Give it to me.（禁 Give me it）</text>' +
+      '<circle class="vh-dot" cx="318" cy="152" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="156" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g8-eng:5'] = {
+  title: '點點看：連綴動詞（感官與變化）搭配規則',
+  def: 'adj',
+  spots: {
+    adj: ['連綴動詞 ＋ 形容詞（不可加 -ly 副詞）', '感官連綴動詞 look / sound / feel / taste / smell 後面直接加「形容詞」，不用副詞。例：The cake smells good.（不可寫 well）'],
+    like: ['連綴動詞 ＋ like ＋ 名詞', '當後面要接「名詞」或「名詞片語」時，連綴動詞後面必須加上介系詞 like（像……一樣）。例：It sounds like a good idea.'],
+    change: ['狀態變化連綴動詞：become / get / turn / grow', '表達「變得……」：become + 形容詞/名詞；get + 形容詞（天氣/情緒）；turn + 顏色（turn red）。']
+  },
+  svg: '<svg viewBox="0 0 340 195" role="img" aria-label="連綴動詞搭配圖解">' +
+    '<rect x="14" y="64" width="96" height="58" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>' +
+    '<text x="62" y="88" text-anchor="middle" font-size="12" font-weight="800" fill="#22304d">感官連綴動詞</text>' +
+    '<text x="62" y="106" text-anchor="middle" font-size="10" fill="#5a6a8a">look/sound/feel</text>' +
+    '<text x="62" y="117" text-anchor="middle" font-size="10" fill="#5a6a8a">taste/smell</text>' +
+    '<line x1="110" y1="80" x2="146" y2="50" stroke="#2d7ff9" stroke-width="2"/>' +
+    '<line x1="110" y1="106" x2="146" y2="136" stroke="#159a6c" stroke-width="2"/>' +
+    '<g class="vh" data-spot="adj">' +
+      '<rect x="146" y="16" width="182" height="58" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="237" y="39" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">＋ 形容詞（Adj）</text>' +
+      '<text x="237" y="59" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">You look happy.（禁 happily）</text>' +
+      '<circle class="vh-dot" cx="318" cy="24" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="28" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="like">' +
+      '<rect x="146" y="108" width="182" height="58" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="237" y="131" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0d5c42">＋ like ＋ 名詞（N）</text>' +
+      '<text x="237" y="151" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">It sounds like a good plan.</text>' +
+      '<circle class="vh-dot" cx="318" cy="116" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="120" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="change">' +
+      '<rect x="14" y="142" width="118" height="42" rx="8" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="73" y="160" text-anchor="middle" font-size="11" font-weight="800" fill="#8a4d00">變化連綴</text>' +
+      '<text x="73" y="176" text-anchor="middle" font-size="10" fill="#22304d">become/get/turn</text>' +
+      '<circle class="vh-dot" cx="124" cy="148" r="8" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="124" y="152" text-anchor="middle" font-size="10.5" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g8-eng:6'] = {
+  title: '點點看：原級比較（as…as）與形容詞比較級',
+  def: 'eq',
+  spots: {
+    eq: ['原級比較：as + 原級形容詞 + as（一樣……）', '兩者程度相同用「as + 原級 + as」，否定用「not as/so + 原級 + as」（不如……）。中間絕對不可放比較級！'],
+    comp: ['比較級＋than：字尾 -er 或 more', '單音節與部分雙音節字尾加 -er（tall → taller, big → bigger）；多音節或 -ful/-ous 等字尾加 more（more famous）。'],
+    mod: ['修飾比較級用 much / a lot / even（禁 very）', '要表達「高很多／更有趣」，比較級前面不可用 very，必須用 much, a lot, far, even, a little。例：much taller。']
+  },
+  svg: '<svg viewBox="0 0 340 195" role="img" aria-label="原級與比較級圖解">' +
+    '<g class="vh" data-spot="eq">' +
+      '<rect x="12" y="14" width="152" height="106" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0d5c42">原級比較（天平平衡）</text>' +
+      '<rect x="34" y="54" width="38" height="32" rx="4" fill="#159a6c"/><text x="53" y="75" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">A</text>' +
+      '<text x="88" y="75" text-anchor="middle" font-size="13" font-weight="800" fill="#0d5c42">＝</text>' +
+      '<rect x="104" y="54" width="38" height="32" rx="4" fill="#159a6c"/><text x="123" y="75" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">B</text>' +
+      '<text x="88" y="106" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">as + 原級 + as</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="comp">' +
+      '<rect x="176" y="14" width="152" height="106" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="252" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">比較級（兩者比高下）</text>' +
+      '<rect x="198" y="44" width="38" height="44" rx="4" fill="#2d7ff9"/><text x="217" y="71" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">A</text>' +
+      '<text x="252" y="72" text-anchor="middle" font-size="13" font-weight="800" fill="#20509e">＞</text>' +
+      '<rect x="268" y="62" width="38" height="26" rx="4" fill="#93c5fd"/><text x="287" y="80" text-anchor="middle" font-size="11" font-weight="700" fill="#20509e">B</text>' +
+      '<text x="252" y="106" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">-er / more ＋ than</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="mod">' +
+      '<rect x="12" y="130" width="316" height="52" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="170" y="150" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">修飾比較級：用 much / a lot / even（不可用 very）</text>' +
+      '<text x="170" y="169" text-anchor="middle" font-size="11" fill="#5a6a8a">不規則變化：good → better ｜ bad → worse ｜ many → more</text>' +
+      '<circle class="vh-dot" cx="318" cy="138" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="142" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g8-eng:7'] = {
+  title: '點點看：形容詞最高級與比較級轉換公式',
+  def: 'sup',
+  spots: {
+    sup: ['最高級：三者以上比較，前加 the', 'the + 形容詞最高級 (-est / most) + in（地點／範圍）或 of（同類複數）。例：He is the tallest in his class.'],
+    conv: ['最高級 ⇄ 比較級轉換：than any other + 單數名詞', '「比其他任何一個都高」＝最高級！注意 any other 後面必須接「單數名詞」；若用 all the other 則接「複數名詞」。'],
+    oneof: ['「最……之一」：one of the + 最高級 + 複數名詞', 'one of 後面的名詞一定要用複數！但當它當主詞時，因為核心主詞是 one（其中之一），動詞要用單數。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="最高級頒獎台與句型轉換圖解">' +
+    '<g class="vh" data-spot="sup">' +
+      '<rect x="18" y="42" width="146" height="90" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<rect x="70" y="64" width="42" height="58" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="91" y="96" text-anchor="middle" font-size="13" font-weight="900" fill="#4a3200">1st</text>' +
+      '<rect x="28" y="82" width="42" height="40" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/><text x="49" y="106" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">2nd</text>' +
+      '<rect x="112" y="92" width="42" height="30" fill="#fed7aa" stroke="#c2410c" stroke-width="1.5"/><text x="133" y="111" text-anchor="middle" font-size="11" font-weight="700" fill="#7c2d12">3rd</text>' +
+      '<text x="91" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#8a4d00">the + -est / most</text>' +
+      '<circle class="vh-dot" cx="154" cy="50" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="54" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="conv">' +
+      '<rect x="176" y="16" width="152" height="116" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="252" y="38" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">比較級表最高級</text>' +
+      '<text x="252" y="62" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">比較級 ＋ than</text>' +
+      '<text x="252" y="82" text-anchor="middle" font-size="11" font-weight="800" fill="#d6455b">any other ＋ 單數N</text>' +
+      '<text x="252" y="106" text-anchor="middle" font-size="10.5" fill="#5a6a8a">＝ all the other + 複數N</text>' +
+      '<circle class="vh-dot" cx="318" cy="24" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="28" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="oneof">' +
+      '<rect x="12" y="142" width="316" height="44" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="170" y="168" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0d5c42">one of the + 最高級 + 複數名詞（配單數動詞 is/was）</text>' +
+      '<circle class="vh-dot" cx="318" cy="150" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="154" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g8-eng:8'] = {
+  title: '點點看：情狀副詞與副詞比較級／最高級',
+  def: 'adv',
+  spots: {
+    adv: ['情狀副詞修飾「一般動詞」：多為 Adj + -ly', '形容詞修飾名詞（a careful driver）；副詞修飾動作（drives carefully）。不規則：good（形）→ well（副）。'],
+    same: ['形副同形必考字：fast / hard / late / early', '這四個字當形容詞和副詞長得一模一樣！注意：hardly 是「幾乎不」，lately 是「最近」，意思完全不同。'],
+    comp: ['副詞比較級／最高級：-ly 副詞加 more / most', '字尾有 -ly 的副詞（carefully），比較級用 more carefully，最高級用 (the) most carefully（副詞最高級的 the 可省略）。']
+  },
+  svg: '<svg viewBox="0 0 340 195" role="img" aria-label="情狀副詞與比較級圖解">' +
+    '<g class="vh" data-spot="adv">' +
+      '<rect x="12" y="14" width="152" height="96" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">情狀副詞修飾動詞</text>' +
+      '<text x="88" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">Adj + -ly → Adv</text>' +
+      '<text x="88" y="76" text-anchor="middle" font-size="10.5" fill="#5a6a8a">run quickly / sing well</text>' +
+      '<text x="88" y="94" text-anchor="middle" font-size="10.5" fill="#d6455b">good → well（不規則）</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="same">' +
+      '<rect x="176" y="14" width="152" height="96" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="252" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#a32418">形副同形陷阱</text>' +
+      '<text x="252" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">fast / hard / late / early</text>' +
+      '<text x="252" y="76" text-anchor="middle" font-size="10.5" fill="#5a6a8a">hard（努力）≠ hardly（幾乎不）</text>' +
+      '<text x="252" y="94" text-anchor="middle" font-size="10.5" fill="#5a6a8a">late（晚）≠ lately（最近）</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="comp">' +
+      '<rect x="12" y="122" width="316" height="60" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="170" y="144" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0d5c42">副詞比較級／最高級（最高級 the 可省）</text>' +
+      '<text x="170" y="166" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">fast → faster → (the) fastest ｜ carefully → more / (the) most carefully</text>' +
+      '<circle class="vh-dot" cx="318" cy="130" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="134" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g8-eng:9'] = {
+  title: '點點看：從屬子句時態與感官／使役動詞',
+  def: 'sub',
+  spots: {
+    sub: ['時間／條件從屬子句：以現在式代替未來式', 'if / when / before / after / as soon as 引導的副詞子句，表未來動作時「要用現在簡單式代替未來式」，主要子句才用 will。'],
+    make: ['使役動詞 make / have / let ＋ 受詞 ＋ 原形動詞', '表示「使／讓某人做某事」，受詞後面用「原形動詞（不加 to）」！例：Mom made me clean my room.'],
+    sense: ['感官動詞 see / watch / hear / feel ＋ 受詞 ＋ V / V-ing', '看到、聽到某人做某事：用「原形 V」強調動作完整過程；用「V-ing」強調當下正在進行的瞬間。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="從屬連接詞與感官使役動詞圖解">' +
+    '<g class="vh" data-spot="sub">' +
+      '<rect x="12" y="14" width="316" height="62" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="170" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#8a4d00">if / when 條件與時間子句：現在代未來</text>' +
+      '<text x="170" y="58" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">If it rains（現在式）tomorrow, we will stay（未來式）home.</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="make">' +
+      '<rect x="12" y="88" width="152" height="96" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="88" y="110" text-anchor="middle" font-size="12.5" font-weight="800" fill="#a32418">使役動詞（強迫／允許）</text>' +
+      '<text x="88" y="132" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">make / have / let</text>' +
+      '<text x="88" y="154" text-anchor="middle" font-size="11" font-weight="800" fill="#a32418">＋ 受詞 ＋ 原形 V</text>' +
+      '<text x="88" y="172" text-anchor="middle" font-size="10" fill="#5a6a8a">（help 可加可不加 to）</text>' +
+      '<circle class="vh-dot" cx="154" cy="96" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="100" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="sense">' +
+      '<rect x="176" y="88" width="152" height="96" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="252" y="110" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">感官動詞（視覺／聽覺）</text>' +
+      '<text x="252" y="132" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">see / watch / hear</text>' +
+      '<text x="252" y="154" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">＋ 受詞 ＋ V / V-ing</text>' +
+      '<text x="252" y="172" text-anchor="middle" font-size="10" fill="#5a6a8a">V（全程）／V-ing（正發生）</text>' +
+      '<circle class="vh-dot" cx="318" cy="96" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="100" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
