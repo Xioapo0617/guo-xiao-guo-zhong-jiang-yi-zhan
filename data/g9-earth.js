@@ -411,3 +411,404 @@ window.UNIT_DATA9.earth = [
     ]
   }
 ];
+
+
+window.VISUALS = window.VISUALS || {};
+
+window.VISUALS['g9-earth:0'] = {
+  title: '點點看：水循環與河流侵蝕／沉積外營力',
+  def: 'cycle',
+  spots: {
+    cycle: ['水循環動力：太陽輻射與地球重力', '海水蒸發→水氣凝結成雲→降水到陸地→地表逕流或下滲成為地下水。地球淡水中，冰川佔最大宗，人類易取用的河湖與地下水僅佔極少數。'],
+    up: ['河流上游：坡度陡、流速快 → 向下「侵蝕」為主', '形成 V 型峽谷、瀑布與壺穴，搬運力強，石塊多為較大且有稜角。'],
+    down: ['河流下游與出海口：流速減慢 → 「沉積」為主', '形成沖積平原、三角洲，顆粒細小且圓滑。若在海邊興建水庫攔截泥沙，會導致下游海岸線後退！']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="水循環與河流外營力圖解">' +
+    '<g class="vh" data-spot="cycle">' +
+      '<rect x="12" y="14" width="316" height="58" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<circle cx="48" cy="40" r="14" fill="#ffc93c" stroke="#e08a00" stroke-width="1.5"/>' +
+      '<text x="190" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">水循環：蒸發 → 凝結 → 降水 → 逕流/下滲</text>' +
+      '<text x="190" y="54" text-anchor="middle" font-size="10.5" fill="#22304d">淡水最多在「冰川」，其次才是地下水與河湖</text>' +
+      '<circle class="vh-dot" cx="316" cy="24" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="316" y="28" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="up">' +
+      '<rect x="12" y="82" width="152" height="102" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="88" y="102" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">上游：侵蝕為主</text>' +
+      '<polyline points="28,116 62,152 96,116" fill="none" stroke="#0d5c42" stroke-width="2.5"/>' +
+      '<text x="124" y="138" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0d5c42">V型谷</text>' +
+      '<text x="88" y="172" text-anchor="middle" font-size="10.5" fill="#22304d">坡陡流急、大石有稜角</text>' +
+      '<circle class="vh-dot" cx="154" cy="90" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="94" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="down">' +
+      '<rect x="176" y="82" width="152" height="102" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="252" y="102" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">下游：沉積為主</text>' +
+      '<path d="M192,146 Q252,130 312,148 L312,158 L192,158 Z" fill="#fde68a" stroke="#e08a00"/>' +
+      '<text x="252" y="148" text-anchor="middle" font-size="10.5" font-weight="700" fill="#8a4d00">三角洲／沖積平原</text>' +
+      '<text x="252" y="172" text-anchor="middle" font-size="10.5" fill="#22304d">細沙圓滑；水庫致海岸退縮</text>' +
+      '<circle class="vh-dot" cx="318" cy="90" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="94" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-earth:1'] = {
+  title: '點點看：三大岩類循環與岩石特徵',
+  def: 'ig',
+  spots: {
+    ig: ['火成岩：岩漿冷卻結晶（花崗岩 vs 玄武岩）', '地下深處慢速冷卻→結晶顆粒粗大（花崗岩）；地表噴發快速冷卻→結晶細小（玄武岩，常見柱狀節理；安山岩多分布於台灣大屯山）。'],
+    sed: ['沉積岩：風化碎屑經搬運、沉積、膠結而成', '具有「層理」，且是唯一常見「化石」的岩類！依顆粒大小分為礫岩、砂岩、頁岩，另有生物遺骸堆積的石灰岩。'],
+    meta: ['變質岩：高溫高壓改造（未熔融）', '原本岩石受地殼變動高溫高壓作用，常出現「葉理」（如板岩、片麻岩），或再結晶（石灰岩變大理岩、砂岩變石英岩）。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="三大岩類循環圖解">' +
+    '<g class="vh" data-spot="ig">' +
+      '<rect x="96" y="14" width="148" height="68" rx="10" fill="#fee2e2" stroke="#d63a2f" stroke-width="2"/>' +
+      '<text x="170" y="34" text-anchor="middle" font-size="13" font-weight="800" fill="#a32418">火成岩（岩漿冷卻）</text>' +
+      '<text x="170" y="54" text-anchor="middle" font-size="10.5" fill="#22304d">深成(慢)：花崗岩(粗粒)</text>' +
+      '<text x="170" y="70" text-anchor="middle" font-size="10.5" fill="#22304d">噴出(快)：玄武岩(細粒)</text>' +
+      '<circle class="vh-dot" cx="234" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="234" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<path d="M96,62 L62,110" stroke="#94a3b8" stroke-width="2.5"/>' +
+    '<path d="M244,62 L278,110" stroke="#94a3b8" stroke-width="2.5"/>' +
+    '<path d="M160,152 L180,152" stroke="#94a3b8" stroke-width="2.5"/>' +
+    '<g class="vh" data-spot="sed">' +
+      '<rect x="12" y="110" width="148" height="74" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="86" y="130" text-anchor="middle" font-size="13" font-weight="800" fill="#8a4d00">沉積岩（膠結）</text>' +
+      '<text x="86" y="150" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">具「層理」與「化石」</text>' +
+      '<text x="86" y="168" text-anchor="middle" font-size="10.5" fill="#8a4d00">礫岩、砂岩、頁岩、石灰岩</text>' +
+      '<circle class="vh-dot" cx="150" cy="118" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="150" y="122" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="meta">' +
+      '<rect x="180" y="110" width="148" height="74" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>' +
+      '<text x="254" y="130" text-anchor="middle" font-size="13" font-weight="800" fill="#5b21b6">變質岩（高溫高壓）</text>' +
+      '<text x="254" y="150" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">多具「葉理」構造</text>' +
+      '<text x="254" y="168" text-anchor="middle" font-size="10.5" fill="#5b21b6">大理岩(太魯閣)、板岩</text>' +
+      '<circle class="vh-dot" cx="318" cy="118" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="122" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-earth:2'] = {
+  title: '點點看：三大板塊交界類型與地質構造',
+  def: 'div',
+  spots: {
+    div: ['張裂性板塊交界（← →）：中洋脊、東非大裂谷', '軟流圈熱對流上升，岩漿湧出形成新海洋地殼（玄武岩），兩側岩層越遠離中洋脊越老；受力為張力，易形成「正斷層」。'],
+    conv: ['聚合性板塊交界（→ ←）：海溝、島弧、造山帶', '海洋板塊密度較大，隱沒到大陸板塊下方形成海溝與火山島弧；兩大陸板塊碰撞形成褶皺山脈（如喜馬拉雅山、台灣）；受擠壓力易生「逆斷層」。'],
+    trans: ['錯動性板塊交界（⇄）：轉形斷層（如聖安德烈斯斷層）', '板塊水平互相摩擦錯動，不產生也不消滅地殼，有淺源地震但「沒有火山活動」。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="三大板塊交界類型圖解">' +
+    '<g class="vh" data-spot="div">' +
+      '<rect x="12" y="14" width="98" height="170" rx="10" fill="#fee2e2" stroke="#d63a2f" stroke-width="2"/>' +
+      '<text x="61" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#a32418">張裂性 (← →)</text>' +
+      '<path d="M24,104 L52,88 L70,88 L98,104" fill="none" stroke="#a32418" stroke-width="3"/>' +
+      '<line x1="61" y1="126" x2="61" y2="90" stroke="#ef4444" stroke-width="3"/>' +
+      '<text x="61" y="146" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">中洋脊・裂谷</text>' +
+      '<text x="61" y="166" text-anchor="middle" font-size="10.5" fill="#a32418">正斷層・新地殼</text>' +
+      '<circle class="vh-dot" cx="98" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="98" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="conv">' +
+      '<rect x="121" y="14" width="98" height="170" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="170" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">聚合性 (→ ←)</text>' +
+      '<path d="M130,90 L165,90 L185,126" fill="none" stroke="#20509e" stroke-width="3"/>' +
+      '<polygon points="186,88 198,66 210,88" fill="#60a5fa" stroke="#20509e"/>' +
+      '<text x="170" y="146" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">海溝・造山・島弧</text>' +
+      '<text x="170" y="166" text-anchor="middle" font-size="10.5" fill="#20509e">逆斷層・褶皺</text>' +
+      '<circle class="vh-dot" cx="207" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="207" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="trans">' +
+      '<rect x="230" y="14" width="98" height="170" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="279" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">錯動性 (⇄)</text>' +
+      '<rect x="242" y="72" width="34" height="40" fill="#a7f3d0" stroke="#0d5c42"/>' +
+      '<rect x="282" y="84" width="34" height="40" fill="#6ee7b7" stroke="#0d5c42"/>' +
+      '<text x="279" y="146" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">轉形斷層</text>' +
+      '<text x="279" y="166" text-anchor="middle" font-size="10.5" fill="#0d5c42">有地震・無火山</text>' +
+      '<circle class="vh-dot" cx="316" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="316" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-earth:3'] = {
+  title: '點點看：震源與震央、規模與震度、台灣板塊運動',
+  def: 'focus',
+  spots: {
+    focus: ['震源（地下破裂處）vs 震央（震源正上方地表）', '同一次地震，「地震規模」只有 1 個（代表釋放總能量，每差 1 級能量差約 32 倍）；「地震震度」則各地不同（離震央越近通常越大）。'],
+    tw: ['台灣板塊交界：歐亞板塊 ＋ 菲律賓海板塊（花東縱谷）', '菲律賓海板塊往西北方擠壓歐亞板塊，造就台灣中央山脈與海岸山脈，且在東北外海形成沖繩海槽、南側形成馬尼拉海溝。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="地震與台灣板塊運動圖解">' +
+    '<g class="vh" data-spot="focus">' +
+      '<rect x="12" y="14" width="152" height="170" rx="10" fill="#fee2e2" stroke="#d63a2f" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#a32418">震源與震央</text>' +
+      '<line x1="22" y1="68" x2="154" y2="68" stroke="#159a6c" stroke-width="3"/>' +
+      '<circle cx="88" cy="68" r="5" fill="#20509e"/><text x="88" y="58" text-anchor="middle" font-size="10.5" font-weight="800" fill="#20509e">震央(地表)</text>' +
+      '<line x1="88" y1="68" x2="88" y2="112" stroke="#94a3b8" stroke-dasharray="3,2"/>' +
+      '<circle cx="88" cy="112" r="6" fill="#d63a2f"/><text x="88" y="130" text-anchor="middle" font-size="10.5" font-weight="800" fill="#d63a2f">震源(地下)</text>' +
+      '<text x="88" y="154" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">規模：僅 1 個（總能量）</text>' +
+      '<text x="88" y="172" text-anchor="middle" font-size="10.5" font-weight="700" fill="#a32418">震度：各地不同（搖晃度）</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="tw">' +
+      '<rect x="176" y="14" width="152" height="170" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="252" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">台灣板塊擠壓</text>' +
+      '<rect x="190" y="54" width="54" height="58" rx="6" fill="#fde68a" stroke="#e08a00"/><text x="217" y="80" text-anchor="middle" font-size="10.5" font-weight="800" fill="#8a4d00">歐亞</text><text x="217" y="95" text-anchor="middle" font-size="10.5" font-weight="800" fill="#8a4d00">板塊</text>' +
+      '<rect x="260" y="54" width="56" height="58" rx="6" fill="#93c5fd" stroke="#20509e"/><text x="288" y="80" text-anchor="middle" font-size="10.5" font-weight="800" fill="#20509e">菲律賓</text><text x="288" y="95" text-anchor="middle" font-size="10.5" font-weight="800" fill="#20509e">海板塊</text>' +
+      '<line x1="252" y1="48" x2="252" y2="120" stroke="#d63a2f" stroke-width="3"/>' +
+      '<text x="252" y="138" text-anchor="middle" font-size="10.5" font-weight="800" fill="#d63a2f">交界：花東縱谷</text>' +
+      '<text x="252" y="158" text-anchor="middle" font-size="10.5" fill="#22304d">板塊向西北擠壓</text>' +
+      '<text x="252" y="174" text-anchor="middle" font-size="10.5" fill="#22304d">造成台灣高隆起與多震</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-earth:4'] = {
+  title: '點點看：地層定年法則與地質事件順序判讀',
+  def: 'layer',
+  spots: {
+    layer: ['疊置定律：未受倒轉時，下老上新（C 最老 → A 最新）', '沉積岩最初大多呈水平堆積，越下方的岩層越早形成，上方的岩層越晚形成。'],
+    cut: ['截切定律：被截斷的較老，截斷別人的較新', '圖中斷層 F 錯動了 C、B、A 岩層，代表斷層 F 比 A 還晚發生；接著岩漿脈 D 貫穿並蓋過斷層 F，代表 D 是最晚發生的事件！（順序：C→B→A→斷層F→岩脈D）'],
+    fossil: ['標準化石（指準化石）：生存時間短、分布廣、數量多', '可用來判定地層相對年代：三葉蟲（古生代）、恐龍與菊石（中生代）、哺乳類與大型有孔蟲（新生代）。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="地層定年與截切定律圖解">' +
+    '<g class="vh" data-spot="layer">' +
+      '<rect x="14" y="34" width="166" height="40" fill="#dbeafe" stroke="#20509e" stroke-width="1.5"/><text x="44" y="59" font-size="12" font-weight="800" fill="#20509e">岩層 A (新)</text>' +
+      '<rect x="14" y="74" width="166" height="40" fill="#d1fae5" stroke="#0d5c42" stroke-width="1.5"/><text x="44" y="99" font-size="12" font-weight="800" fill="#0d5c42">岩層 B (中)</text>' +
+      '<rect x="14" y="114" width="166" height="44" fill="#fff3d6" stroke="#8a4d00" stroke-width="1.5"/><text x="44" y="141" font-size="12" font-weight="800" fill="#8a4d00">岩層 C (老)</text>' +
+      '<text x="97" y="176" text-anchor="middle" font-size="11" font-weight="700" fill="#20509e">疊置定律：下老上新</text>' +
+      '<circle class="vh-dot" cx="168" cy="42" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="168" y="46" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="cut">' +
+      '<line x1="118" y1="24" x2="148" y2="162" stroke="#d63a2f" stroke-width="3" stroke-dasharray="5,3"/>' +
+      '<text x="130" y="20" font-size="10.5" font-weight="800" fill="#d63a2f">斷層 F</text>' +
+      '<path d="M132,158 L142,64" stroke="#7c3aed" stroke-width="9" stroke-linecap="round"/>' +
+      '<text x="158" y="88" font-size="10.5" font-weight="800" fill="#5b21b6">岩脈 D</text>' +
+      '<rect x="190" y="14" width="138" height="82" rx="10" fill="#fee2e2" stroke="#d63a2f" stroke-width="2"/>' +
+      '<text x="259" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#a32418">截切定律判斷</text>' +
+      '<text x="259" y="54" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">D 貫穿 F ➔ D 比 F 新</text>' +
+      '<text x="259" y="74" text-anchor="middle" font-size="10.5" font-weight="700" fill="#a32418">順序：C→B→A→F→D</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="fossil">' +
+      '<rect x="190" y="104" width="138" height="80" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>' +
+      '<text x="259" y="124" text-anchor="middle" font-size="12" font-weight="800" fill="#5b21b6">標準化石定年</text>' +
+      '<text x="259" y="144" text-anchor="middle" font-size="10.5" fill="#22304d">古生代：三葉蟲</text>' +
+      '<text x="259" y="160" text-anchor="middle" font-size="10.5" fill="#22304d">中生代：恐龍、菊石</text>' +
+      '<text x="259" y="176" text-anchor="middle" font-size="10.5" fill="#5b21b6">新生代：哺乳類</text>' +
+      '<circle class="vh-dot" cx="318" cy="112" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="116" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-earth:5'] = {
+  title: '點點看：北半球高低氣壓風向與大氣分層',
+  def: 'high',
+  spots: {
+    high: ['高氣壓中心 (H)：氣流「下沉」，順時針向外旋出（晴朗）', '空氣下沉增溫，水氣不易凝結，故高氣壓中心天氣晴朗乾燥。北半球受科氏力向右偏轉影響，地面風向呈「順時針向外旋出」。'],
+    low: ['低氣壓中心 (L)：氣流「上升」，逆時針向內旋入（陰雨）', '空氣輻合上升、膨脹冷卻，水氣易凝結成雲致雨，天氣陰雨不穩定。北半球地面風向呈「逆時針向內旋入」。'],
+    layer: ['大氣垂直分層：對流層（天氣）＆ 平流層（臭氧層）', '對流層集中約 80% 空氣與絕大多數水氣，越往上溫度越低（約每公里降 6.5°C）；平流層有臭氧吸收紫外線，溫度隨高度上升，適合飛機平穩飛行。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="高低氣壓與大氣分層圖解">' +
+    '<g class="vh" data-spot="high">' +
+      '<rect x="12" y="14" width="152" height="116" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#8a4d00">北半球高氣壓 (H)</text>' +
+      '<circle cx="88" cy="74" r="24" fill="#fde68a" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="88" y="80" text-anchor="middle" font-size="16" font-weight="900" fill="#d63a2f">H</text>' +
+      '<text x="88" y="110" text-anchor="middle" font-size="10.5" font-weight="700" fill="#8a4d00">順時針「向外」旋出</text>' +
+      '<text x="88" y="124" text-anchor="middle" font-size="10.5" fill="#22304d">氣流下沉 → 天氣晴朗</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="low">' +
+      '<rect x="176" y="14" width="152" height="116" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="252" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">北半球低氣壓 (L)</text>' +
+      '<circle cx="252" cy="74" r="24" fill="#bfdbfe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="252" y="80" text-anchor="middle" font-size="16" font-weight="900" fill="#20509e">L</text>' +
+      '<text x="252" y="110" text-anchor="middle" font-size="10.5" font-weight="700" fill="#20509e">逆時針「向內」旋入</text>' +
+      '<text x="252" y="124" text-anchor="middle" font-size="10.5" fill="#22304d">氣流上升 → 陰雨多雲</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="layer">' +
+      '<rect x="12" y="138" width="316" height="48" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="170" y="157" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">大氣分層：對流層(天氣變化) → 平流層(臭氧層)</text>' +
+      '<text x="170" y="175" text-anchor="middle" font-size="10.5" fill="#22304d">風向判讀：先看氣壓梯度力(H→L)，北半球再向右偏（科氏力）</text>' +
+      '<circle class="vh-dot" cx="318" cy="146" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="150" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-earth:6'] = {
+  title: '點點看：冷鋒、暖鋒、滯留鋒與颱風構造',
+  def: 'cold',
+  spots: {
+    cold: ['冷鋒（藍色三角形）：冷氣團主動推進，雨區窄且急', '冷空氣猛烈鏟起暖空氣，鋒面坡度陡，常在「鋒面後方」形成積雨雲，帶來雷陣雨與氣溫驟降。'],
+    warm: ['暖鋒與滯留鋒（梅雨季元兇）', '暖鋒（紅色半圓）鋒面較平緩，帶來較廣的連續性小雨；當冷暖氣團勢力相當滯留不前，形成「滯留鋒」（台灣 5～6 月梅雨季）。'],
+    typ: ['颱風構造：颱風眼（無風晴朗）與眼牆（風雨最強）', '颱風是生成於熱帶海洋的強烈熱帶低壓（能量來源：水氣凝結潛熱）。登陸台灣受中央山脈地形破壞與缺少水氣，強度會迅速減弱。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="鋒面與颱風構造圖解">' +
+    '<g class="vh" data-spot="cold">' +
+      '<rect x="12" y="14" width="152" height="104" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">冷鋒（鋒後急雨）</text>' +
+      '<line x1="28" y1="62" x2="148" y2="62" stroke="#2d7ff9" stroke-width="2.5"/>' +
+      '<polygon points="48,62 56,50 64,62" fill="#2d7ff9"/>' +
+      '<polygon points="88,62 96,50 104,62" fill="#2d7ff9"/>' +
+      '<polygon points="122,62 130,50 138,62" fill="#2d7ff9"/>' +
+      '<text x="88" y="86" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">冷氣團推暖氣團</text>' +
+      '<text x="88" y="104" text-anchor="middle" font-size="10.5" fill="#20509e">過境：降溫＋雷陣雨</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="warm">' +
+      '<rect x="176" y="14" width="152" height="104" rx="10" fill="#fee2e2" stroke="#d63a2f" stroke-width="2"/>' +
+      '<text x="252" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#a32418">暖鋒／滯留鋒</text>' +
+      '<line x1="192" y1="62" x2="312" y2="62" stroke="#d63a2f" stroke-width="2.5"/>' +
+      '<path d="M206,62 A7,7 0 0,1 220,62 Z" fill="#d63a2f"/>' +
+      '<polygon points="244,62 252,74 260,62" fill="#2d7ff9"/>' +
+      '<path d="M282,62 A7,7 0 0,1 296,62 Z" fill="#d63a2f"/>' +
+      '<text x="252" y="90" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">冷暖勢均力敵</text>' +
+      '<text x="252" y="106" text-anchor="middle" font-size="10.5" fill="#a32418">台灣 5~6 月梅雨季</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="typ">' +
+      '<rect x="12" y="128" width="316" height="56" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="170" y="148" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">颱風：熱帶海洋低壓（北半球逆時針旋入）</text>' +
+      '<text x="170" y="168" text-anchor="middle" font-size="10.5" fill="#22304d">颱風眼：氣流微弱下沉晴朗 ｜ 眼牆：風雨最劇烈處</text>' +
+      '<circle class="vh-dot" cx="318" cy="136" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="140" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-earth:7'] = {
+  title: '點點看：宇宙層次與太陽系八大行星分類',
+  def: 'scale',
+  spots: {
+    scale: ['宇宙空間尺度：地月系 → 太陽系 → 銀河系 → 宇宙', '太陽系僅是銀河系（盤狀旋渦星系）邊緣的一顆小恆星系統。天文距離常用「天文單位 AU」（地球到太陽平均距離）與「光年」（光走一年的距離）。'],
+    inner: ['類地行星（內側 4 顆）：水、金、地、火', '共同特徵：體積較小、平均密度大、主要由岩石與金屬組成、衛星數少、沒有行星環。'],
+    outer: ['類木行星（外側 4 顆）：木、土、天、海', '共同特徵：體積龐大、平均密度小（土星密度甚至小於水）、由氣體／冰組成、衛星多且皆有行星環。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="宇宙層次與太陽系行星分類圖解">' +
+    '<g class="vh" data-spot="scale">' +
+      '<rect x="12" y="14" width="316" height="58" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>' +
+      '<text x="170" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#5b21b6">宇宙層次：地月系 ⊂ 太陽系 ⊂ 銀河系 ⊂ 宇宙</text>' +
+      '<text x="170" y="54" text-anchor="middle" font-size="10.5" fill="#22304d">光年＝距離單位（非時間）；大霹靂學說：星系紅移膨脹</text>' +
+      '<circle class="vh-dot" cx="316" cy="24" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="316" y="28" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="inner">' +
+      '<rect x="12" y="82" width="152" height="102" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="88" y="102" text-anchor="middle" font-size="12.5" font-weight="800" fill="#8a4d00">類地行星（岩質）</text>' +
+      '<circle cx="44" cy="126" r="6" fill="#94a3b8"/><circle cx="70" cy="126" r="9" fill="#fbbf24"/><circle cx="100" cy="126" r="9" fill="#3b82f6"/><circle cx="128" cy="126" r="7" fill="#ef4444"/>' +
+      '<text x="88" y="150" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">水、金、地、火</text>' +
+      '<text x="88" y="170" text-anchor="middle" font-size="10.5" fill="#8a4d00">體積小、密度大、無環</text>' +
+      '<circle class="vh-dot" cx="154" cy="90" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="94" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="outer">' +
+      '<rect x="176" y="82" width="152" height="102" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="252" y="102" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">類木行星（氣態）</text>' +
+      '<circle cx="206" cy="126" r="14" fill="#d97706"/><circle cx="244" cy="126" r="12" fill="#eab308"/><circle cx="278" cy="126" r="9" fill="#38bdf8"/><circle cx="304" cy="126" r="9" fill="#2563eb"/>' +
+      '<text x="252" y="150" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">木、土、天、海</text>' +
+      '<text x="252" y="170" text-anchor="middle" font-size="10.5" fill="#20509e">體積大、密度小、皆有環</text>' +
+      '<circle class="vh-dot" cx="318" cy="90" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="94" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-earth:8'] = {
+  title: '點點看：地軸傾斜 23.5° 與四季太陽直射點',
+  def: 'summer',
+  spots: {
+    summer: ['夏至（6/21 前後）：太陽直射北回歸線（23.5°N）', '北半球晝最長、夜最短，太陽正午仰角最高（嘉義以南甚至會看到太陽偏北或直射頭頂）；北極圈出現永晝！'],
+    eq: ['春分（3/21）與秋分（9/23）：太陽直射赤道（0°）', '全球各地「晝夜等長」（各 12 小時），太陽正東升、正西落。'],
+    winter: ['冬至（12/21 前後）：太陽直射南回歸線（23.5°S）', '北半球晝最短、夜最長，台灣正午太陽在偏南方且仰角最低、影子最長；北極圈出現永夜。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="四季太陽直射點與晝夜長短圖解">' +
+    '<circle cx="170" cy="94" r="22" fill="#ffc93c" stroke="#e08a00" stroke-width="2"/>' +
+    '<text x="170" y="98" text-anchor="middle" font-size="11" font-weight="800" fill="#8a4d00">太陽</text>' +
+    '<ellipse cx="170" cy="94" rx="124" ry="58" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4,3"/>' +
+    '<g class="vh" data-spot="summer">' +
+      '<circle cx="52" cy="94" r="16" fill="#3b82f6" stroke="#1d4ed8" stroke-width="2"/>' +
+      '<line x1="46" y1="74" x2="58" y2="114" stroke="#fff" stroke-width="1.5"/>' +
+      '<rect x="10" y="130" width="96" height="52" rx="8" fill="#fee2e2" stroke="#d63a2f" stroke-width="1.8"/>' +
+      '<text x="58" y="149" text-anchor="middle" font-size="11.5" font-weight="800" fill="#a32418">夏至 (6/21)</text>' +
+      '<text x="58" y="165" text-anchor="middle" font-size="10" fill="#22304d">直射 23.5°N</text>' +
+      '<text x="58" y="177" text-anchor="middle" font-size="10" font-weight="700" fill="#a32418">北半球晝最長</text>' +
+      '<circle class="vh-dot" cx="98" cy="136" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="98" y="140" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="eq">' +
+      '<circle cx="170" cy="36" r="14" fill="#3b82f6" stroke="#1d4ed8" stroke-width="2"/>' +
+      '<rect x="114" y="130" width="112" height="52" rx="8" fill="#d1fae5" stroke="#159a6c" stroke-width="1.8"/>' +
+      '<text x="170" y="149" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0d5c42">春分 / 秋分</text>' +
+      '<text x="170" y="165" text-anchor="middle" font-size="10" fill="#22304d">直射赤道 (0°)</text>' +
+      '<text x="170" y="177" text-anchor="middle" font-size="10" font-weight="700" fill="#0d5c42">全球晝夜等長</text>' +
+      '<circle class="vh-dot" cx="218" cy="136" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="218" y="140" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="winter">' +
+      '<circle cx="288" cy="94" r="16" fill="#3b82f6" stroke="#1d4ed8" stroke-width="2"/>' +
+      '<line x1="282" y1="74" x2="294" y2="114" stroke="#fff" stroke-width="1.5"/>' +
+      '<rect x="234" y="130" width="96" height="52" rx="8" fill="#dbeafe" stroke="#2d7ff9" stroke-width="1.8"/>' +
+      '<text x="282" y="149" text-anchor="middle" font-size="11.5" font-weight="800" fill="#20509e">冬至 (12/21)</text>' +
+      '<text x="282" y="165" text-anchor="middle" font-size="10" fill="#22304d">直射 23.5°S</text>' +
+      '<text x="282" y="177" text-anchor="middle" font-size="10" font-weight="700" fill="#20509e">北半球夜最長</text>' +
+      '<circle class="vh-dot" cx="322" cy="136" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="322" y="140" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-earth:9'] = {
+  title: '點點看：月相、日月食與大潮／小潮位置圖',
+  def: 'newm',
+  spots: {
+    newm: ['朔（農曆初一）：日、月、地成一直線（月球在中間）', '此時亮面背對地球看不見月亮。若三者精確共線會發生「日食」（月球影子落在地球上）；且因日月引潮力同向疊加，產生「大潮」。'],
+    fullm: ['望（農曆十五）：日、地、月成一直線（地球在中間）', '整晚可見滿月。若月球進入地球本影區會發生「月食」（全球夜半球都看得到）；日月引潮力在兩側拉扯，同樣產生「大潮」。'],
+    qtr: ['上弦月（初七八）＆ 下弦月（廿二三）：日地月呈 90° 垂直', '上弦月（西半邊亮，中午升、午夜落）；下弦月（東半邊亮，午夜升、中午落）。此時日月引潮力互相抵消，潮差最小，稱為「小潮」。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="月相日月食與潮汐圖解">' +
+    '<rect x="12" y="14" width="44" height="170" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5"/>' +
+    '<text x="34" y="102" text-anchor="middle" font-size="12" font-weight="800" fill="#b45309">太</text>' +
+    '<text x="34" y="118" text-anchor="middle" font-size="12" font-weight="800" fill="#b45309">陽</text>' +
+    '<text x="34" y="134" text-anchor="middle" font-size="12" font-weight="800" fill="#b45309">光</text>' +
+    '<circle cx="196" cy="98" r="20" fill="#3b82f6" stroke="#1d4ed8" stroke-width="2"/>' +
+    '<text x="196" y="102" text-anchor="middle" font-size="11" font-weight="800" fill="#fff">地球</text>' +
+    '<g class="vh" data-spot="newm">' +
+      '<circle cx="116" cy="98" r="14" fill="#334155" stroke="#22304d" stroke-width="2"/>' +
+      '<text x="116" y="76" text-anchor="middle" font-size="11" font-weight="800" fill="#d63a2f">朔(初一)</text>' +
+      '<text x="116" y="128" text-anchor="middle" font-size="10" font-weight="700" fill="#d63a2f">日食・大潮</text>' +
+      '<circle class="vh-dot" cx="116" cy="146" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="116" y="150" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="fullm">' +
+      '<circle cx="276" cy="98" r="14" fill="#fde047" stroke="#ca8a04" stroke-width="2"/>' +
+      '<text x="276" y="76" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">望(十五)</text>' +
+      '<text x="276" y="128" text-anchor="middle" font-size="10" font-weight="700" fill="#20509e">月食・大潮</text>' +
+      '<circle class="vh-dot" cx="276" cy="146" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="276" y="150" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="qtr">' +
+      '<circle cx="196" cy="34" r="12" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>' +
+      '<text x="242" y="38" font-size="10.5" font-weight="800" fill="#0d5c42">上/下弦(90°)</text>' +
+      '<circle cx="196" cy="162" r="12" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>' +
+      '<text x="242" y="166" font-size="10.5" font-weight="800" fill="#0d5c42">小潮(潮差小)</text>' +
+      '<circle class="vh-dot" cx="196" cy="34" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="196" y="38" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
