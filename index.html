@@ -201,6 +201,18 @@ footer{text-align:left;color:var(--muted);font-size:13.5px;padding:28px 0 4px;bo
 .viz-card{overflow:hidden}
 .viz-stage{overflow:hidden}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.vh-dot{animation:none}.vh{transition:none}.reward-bar.bump .reward-star,.star-pop{animation:none!important}.confetti-layer{display:none}}
+/* global wrong book & refresh */
+.nav-cnt{display:inline-block;min-width:20px;padding:0 6px;margin-left:5px;border-radius:999px;background:#d63a2f;color:#fff;font-size:12px;line-height:20px;vertical-align:1px;text-align:center}
+.filter-group{margin:14px 0 6px}
+.filter-label{font-size:13.5px;font-weight:700;color:var(--muted);margin-bottom:6px;display:block}
+.filter-pills{display:flex;gap:6px;flex-wrap:wrap}
+.filter-pill{border:1px solid var(--line);background:var(--surface);color:var(--muted);font-family:inherit;font-size:14px;font-weight:700;border-radius:999px;padding:5px 14px;cursor:pointer;min-height:34px}
+.filter-pill.active{color:var(--accent);border-color:var(--accent);background:var(--accent-bg)}
+.refresh-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:10px 0 4px}
+.refresh-btn{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--accent);background:var(--accent-bg);color:var(--accent);font-family:inherit;font-size:14.5px;font-weight:800;border-radius:999px;padding:7px 16px;cursor:pointer;min-height:38px;transition:background .15s,color .15s}
+.refresh-btn:hover{background:var(--accent);color:#fff}
+.dyn-badge{display:inline-block;background:var(--ok-bg);color:var(--ok);font-size:12px;font-weight:700;border-radius:999px;padding:1px 8px}
+.gwrong-meta{font-size:13.5px;color:var(--muted);margin-bottom:4px;font-weight:700}
 </style>
 </head>
 <body>
@@ -210,6 +222,7 @@ footer{text-align:left;color:var(--muted);font-size:13.5px;padding:28px 0 4px;bo
   <button class="nav-btn active" data-view="home" type="button">首頁</button>
   <button class="nav-btn" data-stage-nav="elem" type="button">國小</button>
   <button class="nav-btn" data-stage-nav="jh" type="button">國中</button>
+  <button class="nav-btn" data-view="global-wrong" type="button" id="topWrongBtn">錯題本<span class="nav-cnt" id="topWrongCount" style="display:none">0</span></button>
 </div></nav>
 
 <!-- ================= 第一層：首頁 ================= -->
@@ -467,9 +480,17 @@ footer{text-align:left;color:var(--muted);font-size:13.5px;padding:28px 0 4px;bo
   </nav>
   <div class="upanel show" id="upanel-lecture"><div id="vizRoot"></div><div class="card lec-body" id="lectureBody"></div></div>
   <div class="upanel" id="upanel-practice">
+    <div class="refresh-bar">
+      <span class="small" id="practiceInfo">隨機抽選題目</span>
+      <button class="refresh-btn" id="refreshPracticeBtn" type="button">↻ 刷新題庫（換一批題目）</button>
+    </div>
     <div id="practiceRoot"></div>
   </div>
   <div class="upanel" id="upanel-quiz">
+    <div class="refresh-bar">
+      <span class="small" id="quizInfo">全部作答完畢再交卷</span>
+      <button class="refresh-btn" id="refreshQuizBtn" type="button">↻ 刷新題庫（換一批題目）</button>
+    </div>
     <div id="quizRoot"></div>
     <div class="hint-msg" id="quizHint"></div>
     <div class="score-banner" id="scoreBanner"><div class="cheer" id="cheerText"></div><div class="big-score"><span id="scoreNum">0</span> 分</div><div id="scoreSub"></div></div>
@@ -483,6 +504,25 @@ footer{text-align:left;color:var(--muted);font-size:13.5px;padding:28px 0 4px;bo
   <div class="unit-bottom-nav" id="unitBottomNav">
     <button class="next-unit-btn" id="nextUnitBtn" type="button"></button>
   </div>
+</section>
+
+<!-- ================= 總錯題本 ================= -->
+<section class="view" id="view-global-wrong">
+  <button class="back-btn" type="button" data-goto="home">← 回首頁</button>
+  <header class="page-head">
+    <h1>總錯題本</h1>
+    <p class="page-sub">跨年級・跨科目錯題集中複習，答對後自動移除</p>
+  </header>
+  <div class="filter-group">
+    <span class="filter-label">年級篩選</span>
+    <div class="filter-pills" id="gwGradeFilters"></div>
+  </div>
+  <div class="filter-group">
+    <span class="filter-label">科目篩選</span>
+    <div class="filter-pills" id="gwSubjFilters"></div>
+  </div>
+  <div id="globalWrongRoot"></div>
+  <div id="globalWrongPracticeRoot"></div>
 </section>
 
 <footer>國小國中講義站 ・ 小五・小六・國一～國三</footer>
@@ -514,11 +554,11 @@ window.updateTopnavActive=function(viewName){
     var active=document.querySelector('.view.show');
     curView=active?active.id.replace('view-',''):'home';
   }
-  var stage=(curView==='home')?'home':(curView==='stage'?window.CUR_STAGE:(window.CUR_GRADE>=7?'jh':'elem'));
+  var stage=(curView==='home'||curView==='global-wrong')?curView:(curView==='stage'?window.CUR_STAGE:(window.CUR_GRADE>=7?'jh':'elem'));
   document.querySelectorAll('.topnav-inner .nav-btn').forEach(function(b){
-    var isHome=b.getAttribute('data-view')==='home';
+    var dv=b.getAttribute('data-view');
     var st=b.getAttribute('data-stage-nav');
-    b.classList.toggle('active', stage==='home'?isHome:(st===stage));
+    b.classList.toggle('active', (stage==='home'||stage==='global-wrong')?(dv===stage):(st===stage));
   });
 };
 (function(){
@@ -538,6 +578,7 @@ window.updateTopnavActive=function(viewName){
       var v=btn.getAttribute('data-view');
       var st=btn.getAttribute('data-stage-nav');
       if(v==='home') show('home');
+      else if(v==='global-wrong'){ if(window.openGlobalWrongBook) window.openGlobalWrongBook(); else show('global-wrong'); }
       else if(st&&window.openStage) window.openStage(st);
     });
   }
@@ -561,21 +602,433 @@ window.updateTopnavActive=function(viewName){
 
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
 <script>
-/* ============ 單元學習器引擎（狀態只存在這次開啟期間） ============ */
-var SUBJ_NAME={chi:'國語',eng:'英語',math:'數學',soc:'社會',sci:'自然'};
+/* ============ 單元學習器引擎（含 localStorage 永久保存、總錯題本、刷新題庫與動態出題） ============ */
+var STORAGE_KEY='tsaiteacher_progress_v1';
+var SUBJ_NAME={chi:'國語',eng:'英語',math:'數學',soc:'社會',sci:'自然',bio:'生物',phy:'理化',earth:'地科',his:'歷史',geo:'地理',civ:'公民'};
 var cur={subj:'math',idx:0};
-var wrongBook={}; /* key subj:idx -> [quiz indices] */
+var wrongBook={}; /* key grade:subj:idx -> ['P:i' | 'Q:i' | {dyn:true, item:[...]}] */
+var doneUnits={}; /* key grade:subj:idx -> {best:number, passed:boolean} */
+var recentPool={}; /* key grade:subj:idx -> { 'P:0':true, ... } */
 var starTotal=0, streakCur=0, streakBest=0, muted=false;
 var PRAISE=['太棒了！','你超厲害的！','完全正確，好強！','答對了，繼續加油！','哇，你好聰明！','很棒啊，答對了！'];
 var GENTLE=['差一點點，再看一次解析！','沒關係，錯了才會學得更牢！','差一點點，想一想解析就懂了！','沒關係，慢慢來，你可以的！'];
 var STAR_SVG='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2l2.9 6.2 6.8.8-5 4.6 1.3 6.7L12 17.3l-6 3.2 1.3-6.7-5-4.6 6.8-.8z" fill="#ffc93c" stroke="#eda900" stroke-width="1.2" stroke-linejoin="round"/></svg>';
+
+function loadProgress(){
+  try{
+    var raw=localStorage.getItem(STORAGE_KEY);
+    if(!raw) return;
+    var data=JSON.parse(raw);
+    if(data&&typeof data==='object'){
+      if(data.wrongBook&&typeof data.wrongBook==='object') wrongBook=data.wrongBook;
+      if(data.doneUnits&&typeof data.doneUnits==='object') doneUnits=data.doneUnits;
+      if(typeof data.starTotal==='number'&&isFinite(data.starTotal)) starTotal=data.starTotal;
+      if(typeof data.streakBest==='number'&&isFinite(data.streakBest)) streakBest=data.streakBest;
+      if(typeof data.muted==='boolean') muted=data.muted;
+    }
+  }catch(e){}
+}
+function saveProgress(){
+  try{
+    localStorage.setItem(STORAGE_KEY,JSON.stringify({
+      wrongBook:wrongBook,
+      doneUnits:doneUnits,
+      starTotal:starTotal,
+      streakBest:streakBest,
+      muted:muted
+    }));
+  }catch(e){}
+}
+window.getDoneUnit=function(g,subj,idx){
+  return doneUnits[(g||5)+':'+subj+':'+idx]||null;
+};
+
+function getSubjLabel(g,subj){
+  var list=(window.GRADE_SUBJECTS&&window.GRADE_SUBJECTS[g])||[];
+  for(var i=0;i<list.length;i++){ if(list[i].id===subj) return list[i].name; }
+  return SUBJ_NAME[subj]||subj;
+}
 function pickMsg(a){return a[Math.floor(Math.random()*a.length)];}
 function shuffleArr(a){var r=a.slice();for(var i=r.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=r[i];r[i]=r[j];r[j]=t;}return r;}
 function shuffledItem(item){var order=shuffleArr(item[1].map(function(_,k){return k;}));var out=[item[0],order.map(function(k){return item[1][k];}),order.indexOf(item[2]),item[3]];if(item.length>4)out[4]=item[4];return out;}
 function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');}
 function optLabel(i){return ['A','B','C','D'][i]||'';}
-function wkey(){return (window.CUR_GRADE||5)+':'+cur.subj+':'+cur.idx;}
-function getWrong(){return wrongBook[wkey()]||[];}
+function wkey(g,subj,idx){return (g||window.CUR_GRADE||5)+':'+(subj||cur.subj)+':'+(typeof idx==='number'?idx:cur.idx);}
+function wrongEntryId(entry){
+  if(entry&&typeof entry==='object'&&entry.dyn&&Array.isArray(entry.item)) return 'D:'+entry.item[0];
+  if(typeof entry==='number') return 'Q:'+entry;
+  return String(entry);
+}
+function getWrong(k){
+  var key=k||wkey();
+  return wrongBook[key]||[];
+}
+function getTotalWrongCount(){
+  var total=0;
+  Object.keys(wrongBook).forEach(function(k){
+    var arr=wrongBook[k];
+    if(Array.isArray(arr)) total+=arr.length;
+  });
+  return total;
+}
+function addWrongEntries(key,entries){
+  var list=getWrong(key).slice();
+  var seen={};
+  list.forEach(function(e){ seen[wrongEntryId(e)]=1; });
+  entries.forEach(function(e){
+    var id=wrongEntryId(e);
+    if(!seen[id]){ seen[id]=1; list.push(e); }
+  });
+  if(list.length) wrongBook[key]=list;
+  else delete wrongBook[key];
+  saveProgress();
+}
+function removeWrongEntry(key,entryId){
+  var list=getWrong(key).filter(function(e){ return wrongEntryId(e)!==entryId; });
+  if(list.length) wrongBook[key]=list;
+  else delete wrongBook[key];
+  saveProgress();
+}
+function resolveWrongEntry(g,subj,idx,entry){
+  if(entry&&typeof entry==='object'&&entry.dyn&&Array.isArray(entry.item)){
+    return {id:'D:'+entry.item[0], item:entry.item, dyn:true, label:'動態題'};
+  }
+  var src=window.getGradeUnitData?window.getGradeUnitData(g):null;
+  var d=(src&&src[subj]&&src[subj][idx])||null;
+  if(!d) return null;
+  var raw=(typeof entry==='number')?('Q:'+entry):String(entry);
+  var parts=raw.split(':');
+  var pool=parts[0]==='P'?d.P:d.Q;
+  var qi=parseInt(parts[1],10);
+  if(!pool||isNaN(qi)||!pool[qi]) return null;
+  return {id:raw, item:pool[qi], dyn:false, label:(parts[0]==='P'?'隨堂':'測驗')+'第 '+(qi+1)+' 題'};
+}
+
+/* ============ 數理動態計算題產生器 (window.DYNAMIC_GEN) ============ */
+window.DYNAMIC_GEN=(function(){
+  function rInt(min,max){return Math.floor(Math.random()*(max-min+1))+min;}
+  function pick(arr){return arr[rInt(0,arr.length-1)];}
+  function gcd(a,b){a=Math.abs(a);b=Math.abs(b);while(b){var t=a%b;a=b;b=t;}return a||1;}
+  function lcm(a,b){return Math.abs(a*b)/gcd(a,b);}
+  function makeQ(qText,ansStr,distractors,exp){
+    var opts=[String(ansStr)];
+    var used={}; used[String(ansStr)]=1;
+    for(var i=0;i<distractors.length&&opts.length<4;i++){
+      var d=String(distractors[i]);
+      if(!used[d]){ used[d]=1; opts.push(d); }
+    }
+    var guard=0;
+    while(opts.length<4&&guard<30){
+      guard++;
+      var num=parseFloat(ansStr);
+      var cand=!isNaN(num)&&/^-?\d+(\.\d+)?$/.test(String(ansStr).trim())
+        ? String(Math.round((num+(rInt(-6,6)||1))*100)/100)
+        : String(ansStr)+'（'+(guard+1)+'）';
+      if(!used[cand]){ used[cand]=1; opts.push(cand); }
+    }
+    return [qText,opts,0,exp];
+  }
+
+  var T={
+    intOps:function(){
+      var a=rInt(3,12),b=rInt(2,9),c=rInt(2,8),d=rInt(1,15);
+      var ans=a+b*c-d;
+      return makeQ(
+        '計算 '+a+' + '+b+' × '+c+' - '+d+' 的結果為何？',
+        ans,
+        [(a+b)*c-d, a+b*(c-d), a+b+c-d, ans+b, ans-c],
+        '先乘除後加減：先算 '+b+' × '+c+' = '+(b*c)+'，再算 '+a+' + '+(b*c)+' - '+d+' = '+ans+'。'
+      );
+    },
+    negOps:function(){
+      var a=rInt(2,9),b=rInt(2,8),c=rInt(3,15);
+      var ans=(-a)*b+c;
+      return makeQ(
+        '計算 (-'+a+') × '+b+' + '+c+' 的值為何？',
+        ans,
+        [a*b+c, (-a)*(b+c), -ans, ans+2*c, ans-b],
+        '先算 (-'+a+') × '+b+' = -'+(a*b)+'，再加上 '+c+'，得到 '+ans+'。'
+      );
+    },
+    fracOps:function(){
+      var d1=pick([2,3,4,5,6]), d2=pick([3,4,5,6]);
+      if(d1===d2) d2=d1+1;
+      var n1=rInt(1,d1-1), n2=rInt(1,d2-1);
+      var num=n1*d2+n2*d1, den=d1*d2, g=gcd(num,den);
+      var rn=num/g, rd=den/g;
+      var ans=rd===1?String(rn):(rn+'/'+rd);
+      var w1=(n1+n2)+'/'+(d1+d2), w2=(n1+n2)+'/'+Math.max(d1,d2), w3=(rn+1)+'/'+rd, w4=Math.max(1,rn-1)+'/'+rd;
+      return makeQ(
+        '計算 '+n1+'/'+d1+' + '+n2+'/'+d2+' 的結果（化為最簡分數）為何？',
+        ans,
+        [w1,w2,w3,w4,(rn+2)+'/'+rd],
+        '通分成分母 '+den+'：'+n1+'/'+d1+' = '+(n1*d2)+'/'+den+'，'+n2+'/'+d2+' = '+(n2*d1)+'/'+den+'，相加得 '+num+'/'+den+'，約分後為 '+ans+'。'
+      );
+    },
+    decOps:function(){
+      var a=rInt(12,48)/10, b=rInt(2,9);
+      var ans=Math.round(a*b*100)/100;
+      return makeQ(
+        '計算 '+a+' × '+b+' 的結果為何？',
+        ans,
+        [Math.round(ans*10*100)/100, Math.round((ans+b)*100)/100, Math.round((ans-1.2)*100)/100, Math.round((a+b)*100)/100],
+        '將 '+a+' 乘以 '+b+'，小數點對齊後可得 '+ans+'。'
+      );
+    },
+    gcdLcm:function(){
+      var k=rInt(2,6), p=pick([2,3,5]), q=pick([3,4,5,7]);
+      if(p===q) q=p+2;
+      var a=k*p, b=k*q;
+      var askGcd=rInt(0,1)===0;
+      if(askGcd){
+        var g=gcd(a,b);
+        return makeQ(
+          a+' 與 '+b+' 的最大公因數為何？',
+          g,
+          [lcm(a,b), g*2, Math.max(1,g-1), k+1],
+          '利用短除法或質因數分解，'+a+' 與 '+b+' 共同的最大因數為 '+g+'。'
+        );
+      }else{
+        var l=lcm(a,b);
+        return makeQ(
+          a+' 與 '+b+' 的最小公倍數為何？',
+          l,
+          [gcd(a,b), a*b, l*2, l+k],
+          a+' 與 '+b+' 的最大公因數為 '+gcd(a,b)+'，最小公倍數為 ('+a+' × '+b+') ÷ '+gcd(a,b)+' = '+l+'。'
+        );
+      }
+    },
+    linearEq:function(){
+      var x=rInt(-6,9); if(x===0) x=4;
+      var a=rInt(2,7), b=rInt(1,14), sign=pick([1,-1]);
+      var c=a*x+sign*b;
+      var expr=a+'x '+(sign>0?'+ ':'- ')+b+' = '+c;
+      return makeQ(
+        '解一元一次方程式 '+expr+'，則 x = ？',
+        x,
+        [-x, x+1, x-2, Math.round((c+sign*b)/a)||x+3],
+        '移項得 '+a+'x = '+c+' '+(sign>0?'- ':'+ ')+b+' = '+(a*x)+'，兩邊同除以 '+a+'，得 x = '+x+'。'
+      );
+    },
+    sysEq:function(){
+      var x=rInt(1,8), y=rInt(1,8), a=rInt(2,4);
+      var s=x+y, d=a*x-y;
+      return makeQ(
+        '已知二元一次聯立方程式 x + y = '+s+' 且 '+a+'x - y = '+d+'，則 x 的值為何？',
+        x,
+        [y, x+1, Math.max(1,x-1), s],
+        '將兩式相加消去 y：(x + y) + ('+a+'x - y) = '+s+' + '+d+'，得 '+(a+1)+'x = '+(s+d)+'，故 x = '+x+'。'
+      );
+    },
+    polyFormula:function(){
+      var a=rInt(11,29), b=rInt(2,9);
+      var ans=(a+b)*(a-b);
+      return makeQ(
+        '利用平方差公式計算 '+a+'² - '+b+'² 的值為何？',
+        ans,
+        [a*a+b*b, (a-b)*(a-b), ans+2*b, ans-2*a],
+        '利用平方差公式 a² - b² = (a + b)(a - b) = ('+a+' + '+b+')('+a+' - '+b+') = '+(a+b)+' × '+(a-b)+' = '+ans+'。'
+      );
+    },
+    pythagoras:function(){
+      var base=pick([[3,4,5],[5,12,13],[8,15,17]]);
+      var k=rInt(1,3);
+      var a=base[0]*k, b=base[1]*k, c=base[2]*k;
+      return makeQ(
+        '一直角三角形的兩股長分別為 '+a+' 與 '+b+'，則斜邊長為何？',
+        c,
+        [a+b, c+2, Math.max(1,c-2), Math.abs(b-a)+c],
+        '由畢氏定理，斜邊長 = √('+a+'² + '+b+'²) = √('+(a*a)+' + '+(b*b)+') = √'+(c*c)+' = '+c+'。'
+      );
+    },
+    quadratic:function(){
+      var r1=rInt(1,6), r2=rInt(2,8);
+      var sum=r1+r2, prod=r1*r2;
+      return makeQ(
+        '一元二次方程式 x² - '+sum+'x + '+prod+' = 0 的兩根之和為何？',
+        sum,
+        [-sum, prod, sum+1, Math.abs(r1-r2)],
+        '可因式分解為 (x - '+r1+')(x - '+r2+') = 0，兩根為 '+r1+' 與 '+r2+'，兩根之和為 '+r1+' + '+r2+' = '+sum+'。'
+      );
+    },
+    proportion:function(){
+      var a=rInt(2,7), b=rInt(2,9), k=rInt(2,5);
+      var c=a*k, ans=b*k;
+      return makeQ(
+        '若 '+a+' : '+b+' = '+c+' : x，則 x 的值為何？',
+        ans,
+        [ans+a, Math.max(1,ans-b), a*b, c+b],
+        '外項乘積等於內項乘積：'+a+'x = '+b+' × '+c+' = '+(b*c)+'，故 x = '+ans+'。'
+      );
+    },
+    seqArith:function(){
+      var a1=rInt(2,10), d=rInt(2,6), n=rInt(5,10);
+      var ans=a1+(n-1)*d;
+      return makeQ(
+        '一等差數列的首項為 '+a1+'，公差為 '+d+'，則第 '+n+' 項為何？',
+        ans,
+        [a1+n*d, ans-d, ans+d, a1*n],
+        '第 n 項公式為 a₁ + (n - 1)d = '+a1+' + ('+n+' - 1) × '+d+' = '+a1+' + '+((n-1)*d)+' = '+ans+'。'
+      );
+    },
+    density:function(){
+      var d=pick([0.8, 1.2, 2, 2.5, 4, 5, 8]);
+      var v=rInt(4,25)*2;
+      var m=Math.round(d*v*100)/100;
+      if(rInt(0,1)===0){
+        return makeQ(
+          '某物體質量為 '+m+' 公克、體積為 '+v+' 立方公分，則其密度為多少 g/cm³？',
+          d,
+          [Math.round(d*2*100)/100, Math.round((m+v)*100)/100, Math.round((v/m)*100)/100, Math.round((d+1.5)*100)/100],
+          '密度公式 D = 質量 ÷ 體積 = '+m+' ÷ '+v+' = '+d+' g/cm³。'
+        );
+      }else{
+        return makeQ(
+          '已知某液體密度為 '+d+' g/cm³，若取體積 '+v+' 立方公分，其質量為多少公克？',
+          m,
+          [Math.round((v/d)*100)/100, Math.round((m+10)*100)/100, Math.round((m/2)*100)/100, d+v],
+          '質量 M = 密度 × 體積 = '+d+' × '+v+' = '+m+' 公克。'
+        );
+      }
+    },
+    motion:function(){
+      var v=rInt(4,18), t=rInt(3,12);
+      var dist=v*t;
+      if(rInt(0,1)===0){
+        return makeQ(
+          '一輛汽車以等速度直線行駛，'+t+' 秒內移動了 '+dist+' 公尺，其速度大小為多少 m/s？',
+          v,
+          [dist+t, v+3, Math.max(1,v-2), dist*t],
+          '速度 v = 位移 ÷ 時間 = '+dist+' ÷ '+t+' = '+v+' m/s。'
+        );
+      }else{
+        var a=rInt(2,5), v0=rInt(0,6);
+        var vt=v0+a*t;
+        return makeQ(
+          '一物體初速度為 '+v0+' m/s，以等加速度 '+a+' m/s² 運動 '+t+' 秒後，末速度為多少 m/s？',
+          vt,
+          [v0+a+t, a*t+v0+4, Math.max(1,vt-a), v0*t+a],
+          '由等加速度公式 v = v₀ + at = '+v0+' + '+a+' × '+t+' = '+vt+' m/s。'
+        );
+      }
+    },
+    forceWork:function(){
+      var f=rInt(5,25), s=rInt(2,12);
+      var w=f*s;
+      var t=pick([2,4,5]);
+      var p=w/t;
+      if(rInt(0,1)===0||w%t!==0){
+        return makeQ(
+          '以 '+f+' 牛頓的水平力推動木塊沿施力方向移動 '+s+' 公尺，此力對木塊作功多少焦耳？',
+          w,
+          [f+s, w+f, Math.max(1,w-s), f*2],
+          '作功公式 W = F × s = '+f+' × '+s+' = '+w+' 焦耳。'
+        );
+      }else{
+        return makeQ(
+          '在 '+t+' 秒內對物體作功 '+w+' 焦耳，其平均功率為多少瓦特？',
+          p,
+          [w*t, p+5, Math.max(1,p-3), w+t],
+          '功率公式 P = W ÷ t = '+w+' ÷ '+t+' = '+p+' 瓦特。'
+        );
+      }
+    },
+    ohm:function(){
+      var i=rInt(2,8), r=rInt(3,12);
+      var v=i*r;
+      var mode=rInt(0,2);
+      if(mode===0){
+        return makeQ(
+          '一電阻器的電阻為 '+r+' 歐姆，當通過 '+i+' 安培的電流時，其兩端電壓為多少伏特？',
+          v,
+          [r+i, Math.round(r/i*10)/10, v+r, Math.max(1,v-i)],
+          '依歐姆定律 V = I × R = '+i+' × '+r+' = '+v+' 伏特。'
+        );
+      }else if(mode===1){
+        return makeQ(
+          '將 '+v+' 伏特的電壓加在電阻 '+r+' 歐姆的導線兩端，通過的電流為多少安培？',
+          i,
+          [v*r, i+2, Math.max(1,i-1), v-r],
+          '依歐姆定律 I = V ÷ R = '+v+' ÷ '+r+' = '+i+' 安培。'
+        );
+      }else{
+        var r1=pick([3,6,4,12]), r2=r1===3?6:(r1===6?6:(r1===4?12:12));
+        var rp=(r1*r2)/(r1+r2);
+        return makeQ(
+          '將 '+r1+' 歐姆與 '+r2+' 歐姆兩個電阻「並聯」接於電路中，總電阻為多少歐姆？',
+          rp,
+          [r1+r2, Math.abs(r1-r2)||1, rp*2, rp+3],
+          '並聯總電阻公式 1/R總 = 1/'+r1+' + 1/'+r2+'，故 R總 = ('+r1+' × '+r2+') ÷ ('+r1+' + '+r2+') = '+rp+' 歐姆。'
+        );
+      }
+    },
+    heat:function(){
+      var m=rInt(2,8)*10, s=pick([0.5, 1]), dt=rInt(5,20);
+      var h=m*s*dt;
+      return makeQ(
+        '將 '+m+' 公克的水（比熱 1 cal/g·°C）由 20°C 加熱至 '+(20+dt)+'°C，需吸收多少卡的熱量？',
+        m*1*dt,
+        [m+dt, m*dt+100, Math.round(m*dt/2), m*(20+dt)],
+        '熱量公式 H = m × s × ΔT = '+m+' × 1 × '+dt+' = '+(m*dt)+' 卡。'
+      );
+    },
+    mole:function(){
+      var mol=rInt(2,6), pair=pick([['水（H₂O，分子量 18）',18],['二氧化碳（CO₂，分子量 44）',44],['碳酸鈣（CaCO₃，分子量 100）',100]]);
+      var mass=mol*pair[1];
+      return makeQ(
+        mass+' 公克的'+pair[0]+'，相當於多少莫耳？',
+        mol,
+        [mol+1, Math.max(1,mol-1), mol*2, pair[1]],
+        '莫耳數 n = 質量 ÷ 分子量 = '+mass+' ÷ '+pair[1]+' = '+mol+' 莫耳。'
+      );
+    }
+  };
+
+  function pickTemplates(subj,title){
+    var t=title||'';
+    var list=[];
+    if(subj==='math'){
+      if(/負數|數線/.test(t)) list.push(T.negOps,T.intOps);
+      if(/四則|整數/.test(t)) list.push(T.intOps,T.negOps);
+      if(/分數|小數/.test(t)) list.push(T.fracOps,T.decOps);
+      if(/因數|倍數|質因數/.test(t)) list.push(T.gcdLcm);
+      if(/一元一次|符號代表數|不等式/.test(t)) list.push(T.linearEq);
+      if(/二元一次|直角坐標|線型函數/.test(t)) list.push(T.sysEq,T.linearEq);
+      if(/乘法公式|多項式|因式分解/.test(t)) list.push(T.polyFormula);
+      if(/平方根|根式|畢氏/.test(t)) list.push(T.pythagoras);
+      if(/一元二次|二次函數/.test(t)) list.push(T.quadratic);
+      if(/比例|連比|相似/.test(t)) list.push(T.proportion);
+      if(/數列|等差/.test(t)) list.push(T.seqArith);
+      if(!list.length) list.push(T.intOps,T.fracOps,T.linearEq,T.proportion);
+    }else if(subj==='phy'){
+      if(/密度|測量/.test(t)) list.push(T.density);
+      if(/直線運動|速率|速度|加速度/.test(t)) list.push(T.motion);
+      if(/牛頓|力|功|功率|槓桿/.test(t)) list.push(T.forceWork);
+      if(/歐姆|電阻|電路|電能|電功率/.test(t)) list.push(T.ohm);
+      if(/溫度|熱量|比熱/.test(t)) list.push(T.heat);
+      if(/莫耳|化學反應/.test(t)) list.push(T.mole);
+      if(!list.length) list.push(T.density,T.motion,T.ohm);
+    }
+    return list;
+  }
+
+  return {
+    generate:function(subj,unitTitle,grade,count){
+      if(subj!=='math'&&subj!=='phy') return [];
+      var tpls=pickTemplates(subj,unitTitle);
+      var out=[], seen={};
+      var tries=0;
+      while(out.length<count&&tries<count*8){
+        tries++;
+        var fn=tpls[(out.length+tries)%tpls.length];
+        var q=fn();
+        if(!seen[q[0]]){ seen[q[0]]=1; out.push(q); }
+      }
+      return out;
+    }
+  };
+})();
+
 function renderReward(){
   document.getElementById('starCount').textContent=starTotal;
   document.getElementById('bestStreak').textContent=streakBest;
@@ -584,15 +1037,17 @@ function renderReward(){
   var t=document.getElementById('soundToggle');
   t.setAttribute('aria-pressed',muted?'true':'false'); t.setAttribute('aria-label',muted?'開啟聲音':'靜音');
   var n=getWrong().length,b=document.getElementById('wrongCount');
-  b.textContent=n; b.style.display=n>0?'inline-block':'none';
+  if(b){ b.textContent=n; b.style.display=n>0?'inline-block':'none'; }
+  var tn=getTotalWrongCount(),tb=document.getElementById('topWrongCount');
+  if(tb){ tb.textContent=tn; tb.style.display=tn>0?'inline-block':'none'; }
 }
-document.getElementById('soundToggle').addEventListener('click',function(){muted=!muted;renderReward();if(!muted)playCorrectSound();});
+document.getElementById('soundToggle').addEventListener('click',function(){muted=!muted;saveProgress();renderReward();if(!muted)playCorrectSound();});
 var audioCtx=null;
 function ensureAudio(){ if(muted)return null; try{ if(!audioCtx){var AC=window.AudioContext||window.webkitAudioContext; if(!AC)return null; audioCtx=new AC();} if(audioCtx.state==='suspended')audioCtx.resume(); return audioCtx;}catch(e){return null;} }
 function playNotes(notes){ var ctx=ensureAudio(); if(!ctx)return; var t=ctx.currentTime; notes.forEach(function(n,i){ var o=ctx.createOscillator(),g=ctx.createGain(); o.type='triangle'; o.frequency.value=n[0]; var s=t+i*0.09,d=n[1]; g.gain.setValueAtTime(0.0001,s); g.gain.exponentialRampToValueAtTime(0.22,s+0.02); g.gain.exponentialRampToValueAtTime(0.0001,s+d); o.connect(g); g.connect(ctx.destination); o.start(s); o.stop(s+d+0.05); }); }
 function playCorrectSound(){playNotes([[659.25,0.16],[783.99,0.16],[1046.5,0.26]]);}
 function playPerfectSound(){playNotes([[523.25,0.14],[659.25,0.14],[783.99,0.14],[1046.5,0.3],[1318.5,0.36]]);}
-function onCorrectAnswer(){ starTotal++; streakCur++; if(streakCur>streakBest)streakBest=streakCur; renderReward(); playCorrectSound(); var bar=document.getElementById('rewardBar'); bar.classList.remove('bump'); void bar.offsetWidth; bar.classList.add('bump'); if(streakCur===3)return '三連勝！'; if(streakCur===5)return '五連勝，你是小小學霸！'; return ''; }
+function onCorrectAnswer(){ starTotal++; streakCur++; if(streakCur>streakBest)streakBest=streakCur; saveProgress(); renderReward(); playCorrectSound(); var bar=document.getElementById('rewardBar'); if(bar){ bar.classList.remove('bump'); void bar.offsetWidth; bar.classList.add('bump'); } if(streakCur===3)return '三連勝！'; if(streakCur===5)return '五連勝，你是小小學霸！'; return ''; }
 function onWrongAnswer(){ streakCur=0; }
 function launchConfetti(){ if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return; var colors=['#ff6b9d','#ffc93c','#38a3f8','#2fbf71','#7c5cd6','#ff8c42']; var layer=document.createElement('div'); layer.className='confetti-layer'; layer.setAttribute('aria-hidden','true'); for(var i=0;i<44;i++){ var p=document.createElement('span'); p.className='confetti-piece'; p.style.left=(Math.random()*100)+'%'; p.style.background=colors[i%colors.length]; p.style.animationDelay=(Math.random()*0.35)+'s'; p.style.animationDuration=(1.4+Math.random()*1.1)+'s'; layer.appendChild(p);} document.body.appendChild(layer); setTimeout(function(){layer.remove();},3400); }
 function renderMathIn(root){ if(!window.katex||!root)return; root.querySelectorAll('.math').forEach(function(el){ try{ window.katex.render(el.getAttribute('data-tex'),el,{throwOnError:false}); }catch(e){} }); }
@@ -601,10 +1056,10 @@ var utabBtns=document.querySelectorAll('.utab-btn');
 function switchUTab(name){ utabBtns.forEach(function(b){b.classList.toggle('active',b.getAttribute('data-utab')===name);}); document.querySelectorAll('.upanel').forEach(function(p){p.classList.remove('show');}); document.getElementById('upanel-'+name).classList.add('show'); if(name==='wrong')renderWrongBook(); window.scrollTo({top:0,behavior:'smooth'}); }
 utabBtns.forEach(function(b){b.addEventListener('click',function(){switchUTab(b.getAttribute('data-utab'));});});
 /* 即時回饋題卡（隨堂練習／錯題重練） */
-function buildInstantCard(item,tag,onDone){
+function buildInstantCard(item,tag,onDone,isDyn){
   var isExt=item[4]==='ext';
   var card=document.createElement('div'); card.className='qcard'+(isExt?' ext':'');
-  var html='<div class="qtag">'+esc(tag)+(isExt?' <span class="ext-badge">延伸補充 ・ 非 N-5-3</span>':'')+'</div><p class="qtext">'+esc(item[0])+'</p><div class="opts">';
+  var html='<div class="qtag">'+esc(tag)+(isDyn?' <span class="dyn-badge">動態出題</span>':'')+(isExt?' <span class="ext-badge">延伸補充 ・ 非 N-5-3</span>':'')+'</div><p class="qtext">'+esc(item[0])+'</p><div class="opts">';
   item[1].forEach(function(o,i){ html+='<button type="button" class="opt-btn" data-i="'+i+'"><span>'+optLabel(i)+'.</span> '+esc(o)+'</button>'; });
   html+='</div><div class="feedback"><span class="verdict"></span><span class="exp"></span></div>';
   card.innerHTML=html; var done=false;
@@ -681,6 +1136,61 @@ function collapseLecture(){
   });
 }
 function unitData(){ var src=window.getGradeUnitData(window.CUR_GRADE||5); return (src&&src[cur.subj]&&src[cur.subj][cur.idx])||null; }
+function pickQuestionsFromPool(d,count,isRefresh){
+  var pool=[];
+  (d.P||[]).forEach(function(item,i){ pool.push({id:'P:'+i, item:item, dyn:false}); });
+  (d.Q||[]).forEach(function(item,i){ pool.push({id:'Q:'+i, item:item, dyn:false}); });
+  var k=wkey();
+  var wrongSet={};
+  getWrong(k).forEach(function(e){ wrongSet[wrongEntryId(e)]=1; });
+  var recSet=recentPool[k]||{};
+  var dynItems=[];
+  if(isRefresh&&(cur.subj==='math'||cur.subj==='phy')&&window.DYNAMIC_GEN){
+    var dynTarget=count>=8?3:2;
+    dynItems=window.DYNAMIC_GEN.generate(cur.subj,d.t,window.CUR_GRADE||5,dynTarget).map(function(it){
+      return {id:'D:'+it[0], item:it, rawItem:it, dyn:true};
+    });
+  }
+  var needStatic=Math.max(0,count-dynItems.length);
+  var priority=[], fallback=[];
+  pool.forEach(function(e){
+    if(wrongSet[e.id]||!recSet[e.id]) priority.push(e);
+    else fallback.push(e);
+  });
+  priority=shuffleArr(priority);
+  fallback=shuffleArr(fallback);
+  if(priority.length<needStatic){
+    recentPool[k]={};
+  }
+  var chosenStatic=priority.concat(fallback).slice(0,needStatic);
+  if(!recentPool[k]) recentPool[k]={};
+  chosenStatic.forEach(function(e){ recentPool[k][e.id]=1; });
+  var combined=shuffleArr(chosenStatic.concat(dynItems));
+  return {
+    list:combined.map(function(e){
+      return {id:e.id, dyn:e.dyn, rawItem:e.rawItem||e.item, item:shuffledItem(e.item)};
+    }),
+    dynCount:dynItems.length
+  };
+}
+
+function buildPractice(d,isRefresh){
+  var pr=document.getElementById('practiceRoot'); if(!pr||!d)return;
+  pr.innerHTML='';
+  var target=Math.min(6,((d.P||[]).length+(d.Q||[]).length)||6);
+  var picked=pickQuestionsFromPool(d,target,!!isRefresh);
+  picked.list.forEach(function(entry,i){
+    pr.appendChild(buildInstantCard(entry.item,'隨堂練習 第 '+(i+1)+' 題',null,entry.dyn));
+  });
+  var info=document.getElementById('practiceInfo');
+  if(info){
+    info.textContent=isRefresh
+      ? ('已換新題庫：共 '+picked.list.length+' 題'+(picked.dynCount?'（含 '+picked.dynCount+' 題動態計算）':''))
+      : ('共 '+picked.list.length+' 題（從題庫隨機抽選）');
+  }
+  renderMathIn(pr);
+}
+
 function openUnit(subj,idx){
   cur={subj:subj,idx:idx}; var d=unitData(); if(!d)return;
   document.getElementById('unitTitle').textContent=d.t;
@@ -688,9 +1198,8 @@ function openUnit(subj,idx){
   renderMathIn(document.getElementById('lectureBody'));
   collapseLecture();
   if(window.renderVisual)renderVisual();
-  var pr=document.getElementById('practiceRoot'); pr.innerHTML='';
-  shuffleArr(d.P).forEach(function(item,i){ pr.appendChild(buildInstantCard(shuffledItem(item),'隨堂練習 第 '+(i+1)+' 題',null)); });
-  buildQuiz(d); renderWrongBook(); renderReward(); switchUTab('lecture');
+  buildPractice(d,false);
+  buildQuiz(d,false); renderWrongBook(); renderReward(); switchUTab('lecture');
   document.querySelectorAll('.view').forEach(function(v){v.classList.remove('show');});
   document.getElementById('view-unit').classList.add('show');
   if(window.updateTopnavActive) window.updateTopnavActive('unit');
@@ -715,10 +1224,19 @@ function openUnit(subj,idx){
 window.openUnit=openUnit;
 /* 測驗 */
 var quizState=null;
-function buildQuiz(d){
-  var root=document.getElementById('quizRoot'); root.innerHTML='';
-  var display=shuffleArr(d.Q.map(function(item,qi){return {orig:qi,item:shuffledItem(item)};}));
+function buildQuiz(d,isRefresh){
+  var root=document.getElementById('quizRoot'); if(!root||!d)return;
+  root.innerHTML='';
+  var target=Math.min(8,((d.P||[]).length+(d.Q||[]).length)||8);
+  var picked=pickQuestionsFromPool(d,target,!!isRefresh);
+  var display=picked.list;
   quizState={picked:{},submitted:false,display:display};
+  var info=document.getElementById('quizInfo');
+  if(info){
+    info.textContent=isRefresh
+      ? ('已換新題庫：共 '+display.length+' 題'+(picked.dynCount?'（含 '+picked.dynCount+' 題動態計算）':''))
+      : ('共 '+display.length+' 題，全部作答完畢再交卷');
+  }
   document.getElementById('scoreBanner').classList.remove('show','perfect');
   document.getElementById('quizHint').classList.remove('show');
   document.getElementById('submitQuiz').style.display=''; document.getElementById('redoQuiz').style.display='none';
@@ -726,67 +1244,202 @@ function buildQuiz(d){
     var item=entry.item;
     var isExt=item[4]==='ext';
     var card=document.createElement('div'); card.className='qcard'+(isExt?' ext':'');
-    var html='<div class="qtag">測驗 第 '+(qi+1)+' 題'+(isExt?' <span class="ext-badge">延伸補充 ・ 非 N-5-3</span>':'')+'</div><p class="qtext">'+esc(item[0])+'</p><div class="opts">';
+    var html='<div class="qtag">測驗 第 '+(qi+1)+' 題'+(entry.dyn?' <span class="dyn-badge">動態出題</span>':'')+(isExt?' <span class="ext-badge">延伸補充 ・ 非 N-5-3</span>':'')+'</div><p class="qtext">'+esc(item[0])+'</p><div class="opts">';
     item[1].forEach(function(o,i){ html+='<button type="button" class="opt-btn" data-i="'+i+'"><span>'+optLabel(i)+'.</span> '+esc(o)+'</button>'; });
     html+='</div><div class="feedback"><span class="verdict"></span><span class="exp"></span></div>';
     card.innerHTML=html;
     card.querySelectorAll('.opt-btn').forEach(function(btn){ btn.addEventListener('click',function(){ if(quizState.submitted)return; quizState.picked[qi]=parseInt(btn.getAttribute('data-i'),10); card.querySelectorAll('.opt-btn').forEach(function(b){b.classList.toggle('selected',b===btn);}); }); });
     root.appendChild(card);
   });
+  renderMathIn(root);
 }
+document.getElementById('refreshPracticeBtn').addEventListener('click',function(){
+  var d=unitData(); if(d) buildPractice(d,true);
+});
+document.getElementById('refreshQuizBtn').addEventListener('click',function(){
+  var d=unitData(); if(d) buildQuiz(d,true);
+});
 document.getElementById('submitQuiz').addEventListener('click',function(){
   var d=unitData(); if(!d||!quizState||quizState.submitted)return;
-  var missing=d.Q.length-Object.keys(quizState.picked).length;
+  var total=quizState.display.length;
+  var missing=total-Object.keys(quizState.picked).length;
   var hint=document.getElementById('quizHint');
   if(missing>0){ hint.textContent='還有 '+missing+' 題沒有選答案，先把每一題都選好再交卷喔。'; hint.classList.add('show'); return; }
   hint.classList.remove('show'); quizState.submitted=true;
-  var correctCount=0, wrongIdx=[];
+  var correctCount=0, wrongEntries=[];
   document.querySelectorAll('#quizRoot .qcard').forEach(function(card,qi){
     var entry=quizState.display[qi], item=entry.item, pick2=quizState.picked[qi], ok=pick2===item[2];
-    if(ok)correctCount++; else wrongIdx.push(entry.orig);
+    if(ok)correctCount++; else wrongEntries.push(entry.dyn?{dyn:true,item:entry.rawItem}:entry.id);
     card.querySelectorAll('.opt-btn').forEach(function(b){ b.disabled=true; var bi=parseInt(b.getAttribute('data-i'),10); if(bi===item[2])b.classList.add('correct'); else if(bi===pick2)b.classList.add('wrongpick'); });
     var fb=card.querySelector('.feedback'); fb.classList.add('show',ok?'ok':'no');
     fb.querySelector('.verdict').textContent=ok?'答對了！':'答錯了，正確答案是 '+optLabel(item[2]);
     fb.querySelector('.exp').textContent=item[3];
     if(ok)card.classList.add('solved');
   });
-  var set={}; getWrong().forEach(function(i){set[i]=1;}); wrongIdx.forEach(function(i){set[i]=1;});
-  wrongBook[wkey()]=Object.keys(set).map(Number).sort(function(a,b){return a-b;});
-  var score=Math.round(correctCount/d.Q.length*100);
+  var k=wkey();
+  if(wrongEntries.length) addWrongEntries(k,wrongEntries);
+  var score=Math.round(correctCount/total*100);
+  var prevDone=doneUnits[k]||{best:0,passed:false};
+  doneUnits[k]={best:Math.max(prevDone.best||0,score), passed:Boolean(prevDone.passed||score>=80)};
   var banner=document.getElementById('scoreBanner'); banner.classList.add('show');
   document.getElementById('scoreNum').textContent=score;
-  document.getElementById('scoreSub').textContent='答對 '+correctCount+' / '+d.Q.length+' 題'+(wrongIdx.length?'，答錯的 '+wrongIdx.length+' 題已放進錯題本。':'');
+  document.getElementById('scoreSub').textContent='答對 '+correctCount+' / '+total+' 題'+(wrongEntries.length?'，答錯的 '+wrongEntries.length+' 題已放進錯題本。':'');
   var cheer=document.getElementById('cheerText');
-  if(correctCount===d.Q.length){ cheer.textContent='全部答對，太厲害了！'; banner.classList.add('perfect'); starTotal+=3; streakCur+=d.Q.length; if(streakCur>streakBest)streakBest=streakCur; playPerfectSound(); launchConfetti(); }
+  if(correctCount===total){ cheer.textContent='全部答對，太厲害了！'; banner.classList.add('perfect'); starTotal+=3; streakCur+=total; if(streakCur>streakBest)streakBest=streakCur; playPerfectSound(); launchConfetti(); }
   else if(score>=60){ cheer.textContent='做得不錯，再把錯題練會就更好了！'; correctCount&&playCorrectSound(); }
   else { cheer.textContent='沒關係，先回講義看一次，再來挑戰！'; }
-  for(var k=0;k<correctCount;k++){ /* 星星已在下方統一加 */ }
-  starTotal+=correctCount; renderReward();
+  starTotal+=correctCount;
+  saveProgress();
+  renderReward();
+  if(window.refreshUnitListBadges) window.refreshUnitListBadges();
   document.getElementById('submitQuiz').style.display='none'; document.getElementById('redoQuiz').style.display='';
   banner.scrollIntoView({behavior:'smooth',block:'center'});
 });
-document.getElementById('redoQuiz').addEventListener('click',function(){ var d=unitData(); if(d)buildQuiz(d); window.scrollTo({top:0,behavior:'smooth'}); });
-/* 錯題本 */
+document.getElementById('redoQuiz').addEventListener('click',function(){ var d=unitData(); if(d)buildQuiz(d,false); window.scrollTo({top:0,behavior:'smooth'}); });
+/* 單元內錯題本 */
 function renderWrongBook(){
   var d=unitData(); var root=document.getElementById('wrongRoot'); var pr=document.getElementById('wrongPracticeRoot');
   if(!d||!root)return; root.innerHTML=''; pr.innerHTML='';
-  var list=getWrong();
+  var g=window.CUR_GRADE||5, k=wkey();
+  var list=getWrong(k).map(function(e){ return resolveWrongEntry(g,cur.subj,cur.idx,e); }).filter(Boolean);
   if(!list.length){ root.innerHTML='<div class="empty-box"><div class="big">錯題本是空的</div><p>先去做單元測驗，答錯的題目會自動收進來。</p></div>'; return; }
   var box=document.createElement('div'); box.className='empty-box';
-  box.innerHTML='<div class="big">目前有 '+list.length+' 題錯題</div><p>按下面按鈕開始重練，答對就會移除。</p>';
+  box.innerHTML='<div class="big" id="unitWrongTitle">目前有 '+list.length+' 題錯題</div><p>按下面按鈕開始重練，答對就會移除。</p>';
   var btn=document.createElement('button'); btn.type='button'; btn.className='big-btn retry'; btn.textContent='只重練錯題';
   btn.addEventListener('click',function(){
-    pr.innerHTML=''; var curList=getWrong().slice();
-    curList.forEach(function(qi){
-      var card=buildInstantCard(shuffledItem(d.Q[qi]),'錯題重練（原測驗第 '+(qi+1)+' 題）',function(correct){
-        if(correct){ wrongBook[wkey()]=getWrong().filter(function(x){return x!==qi;}); renderReward(); setTimeout(renderWrongBook,900); }
-      });
+    pr.innerHTML='';
+    list.forEach(function(resolved){
+      var card=buildInstantCard(shuffledItem(resolved.item),'錯題重練（'+resolved.label+'）',function(correct){
+        if(correct){
+          removeWrongEntry(k,resolved.id);
+          renderReward();
+          var rem=getWrong(k).length;
+          var tEl=document.getElementById('unitWrongTitle');
+          if(tEl) tEl.textContent=rem>0?('目前有 '+rem+' 題錯題'):'本單元錯題已全部練會！';
+          if(rem===0) setTimeout(renderWrongBook,900);
+        }
+      },resolved.dyn);
       pr.appendChild(card);
     });
     if(pr.firstChild)pr.firstChild.scrollIntoView({behavior:'smooth',block:'start'});
   });
   box.appendChild(btn); root.appendChild(box);
 }
+
+/* ============ 全站總錯題本 ============ */
+var gwFilter={grade:'all',subj:'all'};
+function collectAllWrongItems(){
+  var items=[];
+  Object.keys(wrongBook).forEach(function(k){
+    var parts=k.split(':');
+    var g=parseInt(parts[0],10), subj=parts[1], idx=parseInt(parts[2],10);
+    var src=window.getGradeUnitData?window.getGradeUnitData(g):null;
+    var d=(src&&src[subj]&&src[subj][idx])||null;
+    var unitTitle=d?d.t:('單元 '+(idx+1));
+    var arr=wrongBook[k]||[];
+    arr.forEach(function(entry){
+      var resolved=resolveWrongEntry(g,subj,idx,entry);
+      if(resolved){
+        items.push({
+          key:k, grade:g, subj:subj, idx:idx,
+          gradeLabel:(window.GRADE_LABELS&&window.GRADE_LABELS[g])||(g+'年級'),
+          subjLabel:getSubjLabel(g,subj),
+          unitTitle:unitTitle,
+          resolved:resolved
+        });
+      }
+    });
+  });
+  items.sort(function(a,b){ return (a.grade-b.grade)||(a.subj<b.subj?-1:a.subj>b.subj?1:0)||(a.idx-b.idx); });
+  return items;
+}
+function renderGlobalWrongBook(){
+  var gFilters=document.getElementById('gwGradeFilters');
+  var sFilters=document.getElementById('gwSubjFilters');
+  var root=document.getElementById('globalWrongRoot');
+  var pr=document.getElementById('globalWrongPracticeRoot');
+  if(!root||!gFilters||!sFilters) return;
+  var all=collectAllWrongItems();
+
+  var grades=[5,6,7,8,9];
+  gFilters.innerHTML='<button type="button" class="filter-pill'+(gwFilter.grade==='all'?' active':'')+'" data-g="all">全部年級</button>'
+    +grades.map(function(g){
+      var gl=(window.GRADE_LABELS&&window.GRADE_LABELS[g])||g;
+      return '<button type="button" class="filter-pill'+(gwFilter.grade===String(g)?' active':'')+'" data-g="'+g+'">'+esc(gl)+'</button>';
+    }).join('');
+  gFilters.querySelectorAll('.filter-pill').forEach(function(b){
+    b.addEventListener('click',function(){
+      gwFilter.grade=b.getAttribute('data-g');
+      gwFilter.subj='all';
+      renderGlobalWrongBook();
+    });
+  });
+
+  var subjMap={};
+  all.forEach(function(it){
+    if(gwFilter.grade==='all'||String(it.grade)===gwFilter.grade){
+      subjMap[it.subj]=it.subjLabel;
+    }
+  });
+  var subjKeys=Object.keys(subjMap);
+  sFilters.innerHTML='<button type="button" class="filter-pill'+(gwFilter.subj==='all'?' active':'')+'" data-s="all">全部科目</button>'
+    +subjKeys.map(function(s){
+      return '<button type="button" class="filter-pill'+(gwFilter.subj===s?' active':'')+'" data-s="'+esc(s)+'">'+esc(subjMap[s])+'</button>';
+    }).join('');
+  sFilters.querySelectorAll('.filter-pill').forEach(function(b){
+    b.addEventListener('click',function(){
+      gwFilter.subj=b.getAttribute('data-s');
+      renderGlobalWrongBook();
+    });
+  });
+
+  var filtered=all.filter(function(it){
+    if(gwFilter.grade!=='all'&&String(it.grade)!==gwFilter.grade) return false;
+    if(gwFilter.subj!=='all'&&it.subj!==gwFilter.subj) return false;
+    return true;
+  });
+
+  root.innerHTML='';
+  pr.innerHTML='';
+  if(!all.length){
+    root.innerHTML='<div class="empty-box"><div class="big">總錯題本是空的</div><p>太棒了！目前沒有任何錯題，去挑戰單元測驗吧。</p></div>';
+    return;
+  }
+  if(!filtered.length){
+    root.innerHTML='<div class="empty-box"><div class="big">此篩選條件下沒有錯題</div><p>可以切換其他年級或科目看看。</p></div>';
+    return;
+  }
+
+  var box=document.createElement('div'); box.className='empty-box';
+  box.innerHTML='<div class="big" id="gwSummaryTitle">目前共有 '+filtered.length+' 題錯題</div><p>點擊下方按鈕開始重練，答對後會自動從單元與總錯題本移除。</p>';
+  var btn=document.createElement('button'); btn.type='button'; btn.className='big-btn retry'; btn.id='globalWrongRetryBtn';
+  btn.textContent='開始重練（共 '+filtered.length+' 題）';
+  btn.addEventListener('click',function(){
+    pr.innerHTML='';
+    var remaining=filtered.length;
+    filtered.forEach(function(it,idx){
+      var tag=it.gradeLabel+' ・ '+it.subjLabel+' ・ '+it.unitTitle+'（第 '+(idx+1)+' 題）';
+      var card=buildInstantCard(shuffledItem(it.resolved.item),tag,function(correct){
+        if(correct){
+          removeWrongEntry(it.key,it.resolved.id);
+          renderReward();
+          remaining--;
+          var st=document.getElementById('gwSummaryTitle');
+          if(st) st.textContent=remaining>0?('還剩 '+remaining+' 題錯題'):'本批錯題已全部練會！';
+          if(remaining<=0) setTimeout(renderGlobalWrongBook,900);
+        }
+      },it.resolved.dyn);
+      pr.appendChild(card);
+    });
+    if(pr.firstChild) pr.firstChild.scrollIntoView({behavior:'smooth',block:'start'});
+  });
+  box.appendChild(btn);
+  root.appendChild(box);
+}
+window.openGlobalWrongBook=function(){
+  renderGlobalWrongBook();
+  if(window.showView) window.showView('global-wrong');
+};
 document.getElementById('unitBack').addEventListener('click',function(){
   document.querySelectorAll('.view').forEach(function(v){v.classList.remove('show');});
   document.getElementById('view-'+cur.subj).classList.add('show');
@@ -814,6 +1467,7 @@ document.querySelectorAll('.unit-list').forEach(function(list){
     li.appendChild(b);
   });
 });
+loadProgress();
 renderReward();
 </script>
 
@@ -2182,8 +2836,10 @@ window.FIGMAP9 = window.FIGMAP9 || {chi:[],eng:[],math:[],phy:[],earth:[],his:[]
           if(emptyBox) emptyBox.style.display='none';
           if(list){
             list.style.display='';
-            list.innerHTML=units.map(function(u){
-              return '<li><span class="unit-no"></span><div><div class="ut">'+esc(u.t)+'</div></div></li>';
+            list.innerHTML=units.map(function(u,idx){
+              var done=window.getDoneUnit?window.getDoneUnit(g,subj,idx):null;
+              var badge=(done&&(done.passed||done.best>=80))?'<span class="done-badge">已通關 ・ 最高 '+done.best+' 分</span>':'';
+              return '<li><span class="unit-no"></span><div><div class="ut">'+esc(u.t)+badge+'</div></div></li>';
             }).join('');
             list.querySelectorAll('li').forEach(function(li,idx){
               var b=document.createElement('button'); b.type='button'; b.className='unit-open-btn'; b.textContent='開始 →';
@@ -2286,6 +2942,7 @@ window.FIGMAP9 = window.FIGMAP9 || {chi:[],eng:[],math:[],phy:[],earth:[],his:[]
   window.openStage=openStage;
   window.openGrade=openGrade;
   window.openSubject=openSubject;
+  window.refreshUnitListBadges=function(){ rebuildLists(window.CUR_GRADE||5); };
   window.loadJuniorSubject=loadJuniorSubject;
   window.setGrade=function(g){ openGrade(g); };
   rebuildLists(window.CUR_GRADE||5);
