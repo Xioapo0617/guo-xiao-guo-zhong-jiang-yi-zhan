@@ -452,3 +452,488 @@ window.UNIT_DATA7.bio = [
     ]
   }
 ];
+
+window.VISUALS = window.VISUALS || {};
+
+window.VISUALS['g7-bio:0'] = {
+  title: '點點看：四大生命現象與科學方法流程',
+  def: 'life',
+  spots: {
+    life: ['四大生命現象：代謝、生長、感應、繁殖', '生物體內進行合成與分解叫「代謝」；細胞數目增加或體積變大叫「生長」；對環境刺激做出反應叫「感應」；產生後代延續生命叫「繁殖」。'],
+    sci: ['科學方法五步驟：觀察 → 提問 → 假說 → 實驗 → 結論', '實驗必須設計「實驗組」與「對照組」，兩組之間只能有「一個操縱變因」不同，其餘控制變因都要完全相同。'],
+    ctrl: ['變因控制：操縱、控制、應變變因', '操縱變因是刻意改變的條件（如光照有無）；應變變因是觀察測量的結果（如植物高度）；控制變因是必須保持不變的條件（如水量、溫度）。']
+  },
+  svg: '<svg viewBox="0 0 340 195" role="img" aria-label="生命現象與科學方法圖解">' +
+    '<g class="vh" data-spot="life">' +
+      '<rect x="12" y="14" width="152" height="114" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">四大生命現象</text>' +
+      '<rect x="22" y="44" width="62" height="32" rx="6" fill="#fff" stroke="#159a6c" stroke-width="1.5"/>' +
+      '<text x="53" y="64" text-anchor="middle" font-size="12" font-weight="700" fill="#0d5c42">代謝</text>' +
+      '<rect x="92" y="44" width="62" height="32" rx="6" fill="#fff" stroke="#159a6c" stroke-width="1.5"/>' +
+      '<text x="123" y="64" text-anchor="middle" font-size="12" font-weight="700" fill="#0d5c42">生長</text>' +
+      '<rect x="22" y="84" width="62" height="32" rx="6" fill="#fff" stroke="#159a6c" stroke-width="1.5"/>' +
+      '<text x="53" y="104" text-anchor="middle" font-size="12" font-weight="700" fill="#0d5c42">感應</text>' +
+      '<rect x="92" y="84" width="62" height="32" rx="6" fill="#fff" stroke="#159a6c" stroke-width="1.5"/>' +
+      '<text x="123" y="104" text-anchor="middle" font-size="12" font-weight="700" fill="#0d5c42">繁殖</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="sci">' +
+      '<rect x="174" y="14" width="154" height="114" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="251" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">科學方法流程</text>' +
+      '<rect x="192" y="42" width="118" height="20" rx="5" fill="#fff"/><text x="251" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">1. 觀察 → 2. 提出問題</text>' +
+      '<rect x="192" y="68" width="118" height="20" rx="5" fill="#fff"/><text x="251" y="82" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">3. 提出假說 → 4. 實驗</text>' +
+      '<rect x="192" y="94" width="118" height="20" rx="5" fill="#bfdbfe"/><text x="251" y="108" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">5. 分析結論（驗證假說）</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="ctrl">' +
+      '<rect x="12" y="138" width="316" height="44" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="170" y="157" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">實驗設計原則：實驗組 vs 對照組</text>' +
+      '<text x="170" y="174" text-anchor="middle" font-size="11" fill="#5a6a8a">只能有 1 個「操縱變因」不同，其餘「控制變因」皆相同</text>' +
+      '<circle class="vh-dot" cx="318" cy="146" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="150" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-bio:1'] = {
+  title: '點點看：複式顯微鏡構造與動植物細胞',
+  def: 'scope',
+  spots: {
+    scope: ['複式顯微鏡：鏡頭與成像原理', '總放大倍率 ＝ 目鏡倍率 × 物鏡倍率。成像為「上下顛倒、左右相反」的影像（如 b 變成 q）。低倍換高倍時，視野變暗、細胞變大、數量變少。'],
+    plant: ['植物細胞特有：細胞壁、葉綠體、大液胞', '植物細胞外層有「細胞壁」維持形狀；綠色部位有「葉綠體」行光合作用；中央常有大型「液胞」儲存水分與養分。'],
+    animal: ['動物與植物細胞共有構造', '兩者都有「細胞膜」（控制物質進出）、「細胞質」（化學反應場所，含粒線體）與「細胞核」（遺傳中心）。']
+  },
+  svg: '<svg viewBox="0 0 340 195" role="img" aria-label="顯微鏡與細胞構造圖解">' +
+    '<g class="vh" data-spot="scope">' +
+      '<rect x="12" y="14" width="110" height="166" rx="10" fill="#eef4fd" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="67" y="32" text-anchor="middle" font-size="11.5" font-weight="800" fill="#20509e">複式顯微鏡</text>' +
+      '<rect x="52" y="40" width="22" height="16" rx="3" fill="#2d7ff9"/><text x="92" y="52" font-size="10" font-weight="700" fill="#20509e">目鏡</text>' +
+      '<rect x="56" y="56" width="14" height="30" fill="#60a5fa"/>' +
+      '<rect x="54" y="86" width="18" height="14" rx="2" fill="#20509e"/><text x="92" y="96" font-size="10" font-weight="700" fill="#20509e">物鏡</text>' +
+      '<rect x="34" y="112" width="58" height="6" rx="2" fill="#5a6a8a"/>' +
+      '<path d="M40 72 Q24 95 40 144" fill="none" stroke="#22304d" stroke-width="5"/>' +
+      '<ellipse cx="63" cy="140" rx="14" ry="5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<rect x="30" y="156" width="66" height="10" rx="3" fill="#22304d"/>' +
+      '<text x="67" y="175" text-anchor="middle" font-size="10" font-weight="700" fill="#a32418">影像上下左右相反</text>' +
+      '<circle class="vh-dot" cx="112" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="112" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="plant">' +
+      '<rect x="130" y="14" width="100" height="166" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="180" y="32" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0d5c42">植物細胞</text>' +
+      '<rect x="144" y="44" width="72" height="90" rx="10" fill="#a7f3d0" stroke="#0d5c42" stroke-width="3.5"/>' +
+      '<rect x="150" y="50" width="60" height="78" rx="6" fill="#ecfdf5" stroke="#159a6c" stroke-width="1.5"/>' +
+      '<ellipse cx="180" cy="84" rx="18" ry="22" fill="#93c5fd" stroke="#2d7ff9" stroke-width="1.5"/>' +
+      '<text x="180" y="88" text-anchor="middle" font-size="10" font-weight="700" fill="#20509e">大液胞</text>' +
+      '<circle cx="160" cy="64" r="6" fill="#7c5cd6"/>' +
+      '<ellipse cx="200" cy="64" rx="6" ry="4" fill="#159a6c"/>' +
+      '<ellipse cx="198" cy="114" rx="6" ry="4" fill="#159a6c"/>' +
+      '<text x="180" y="152" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0d5c42">有細胞壁・葉綠體</text>' +
+      '<text x="180" y="168" text-anchor="middle" font-size="10" fill="#5a6a8a">・大型液胞</text>' +
+      '<circle class="vh-dot" cx="220" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="220" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="animal">' +
+      '<rect x="238" y="14" width="90" height="166" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="283" y="32" text-anchor="middle" font-size="11.5" font-weight="800" fill="#a32418">動物細胞</text>' +
+      '<ellipse cx="283" cy="88" rx="34" ry="40" fill="#fff1f2" stroke="#d6455b" stroke-width="2.5"/>' +
+      '<circle cx="283" cy="84" r="12" fill="#7c5cd6"/>' +
+      '<text x="283" y="88" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff">細胞核</text>' +
+      '<ellipse cx="266" cy="108" rx="6" ry="3.5" fill="#e08a00"/>' +
+      '<text x="283" y="150" text-anchor="middle" font-size="10.5" font-weight="700" fill="#a32418">無細胞壁</text>' +
+      '<text x="283" y="166" text-anchor="middle" font-size="10" fill="#5a6a8a">共有膜、質、核</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-bio:2'] = {
+  title: '點點看：物質進出細胞與生物體組成層次',
+  def: 'mem',
+  spots: {
+    mem: ['細胞膜的選擇通透性：擴散與滲透', '氣體（O₂、CO₂）直接擴散通過；水分子透過「滲透作用」進出（高水往低水）；葡萄糖、胺基酸須靠膜上「特殊蛋白質」協助進出；澱粉、蛋白質等大分子無法直接通過。'],
+    osm: ['滲透壓對細胞的影響', '紅血球放入清水中會吸水膨脹甚至破裂；放入濃食鹽水中會失水萎縮。植物細胞因有細胞壁保護，在清水中不會脹破。'],
+    hier: ['多細胞生物體的五個組成層次', '細胞 → 組織 → 器官 → 器官系統 → 個體。（注意：植物沒有「器官系統」這一層，直接由器官組成個體！）']
+  },
+  svg: '<svg viewBox="0 0 340 195" role="img" aria-label="物質進出與組成層次圖解">' +
+    '<g class="vh" data-spot="mem">' +
+      '<rect x="12" y="14" width="186" height="106" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="105" y="33" text-anchor="middle" font-size="11.5" font-weight="800" fill="#20509e">細胞膜物質進出</text>' +
+      '<line x1="24" y1="68" x2="186" y2="68" stroke="#2d7ff9" stroke-width="6" stroke-dasharray="10 4"/>' +
+      '<text x="52" y="54" text-anchor="middle" font-size="10.5" font-weight="700" fill="#159a6c">O₂ / 水 ↓</text>' +
+      '<text x="52" y="92" text-anchor="middle" font-size="10" fill="#5a6a8a">直接擴散/滲透</text>' +
+      '<rect x="102" y="56" width="22" height="24" rx="4" fill="#e08a00"/>' +
+      '<text x="113" y="48" text-anchor="middle" font-size="10" font-weight="700" fill="#8a4d00">葡萄糖</text>' +
+      '<text x="162" y="54" text-anchor="middle" font-size="10.5" font-weight="700" fill="#d6455b">澱粉 ✕</text>' +
+      '<text x="150" y="92" text-anchor="middle" font-size="10" fill="#5a6a8a">蛋白通道 / 大分子阻擋</text>' +
+      '<circle class="vh-dot" cx="188" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="188" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="osm">' +
+      '<rect x="206" y="14" width="122" height="106" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="267" y="33" text-anchor="middle" font-size="11.5" font-weight="800" fill="#a32418">滲透作用</text>' +
+      '<circle cx="242" cy="68" r="18" fill="#fca5a5" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="242" y="72" text-anchor="middle" font-size="10" font-weight="700" fill="#a32418">清水脹破</text>' +
+      '<polygon points="292,56 306,64 300,78 286,74" fill="#fca5a5" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="296" y="98" text-anchor="middle" font-size="10" font-weight="700" fill="#a32418">濃鹽水萎縮</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="hier">' +
+      '<rect x="12" y="130" width="316" height="52" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="170" y="150" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">細胞 → 組織 → 器官 → 器官系統 → 個體</text>' +
+      '<text x="170" y="170" text-anchor="middle" font-size="11" font-weight="700" fill="#a32418">★ 注意：植物沒有「器官系統」，單細胞生物無組織器官</text>' +
+      '<circle class="vh-dot" cx="318" cy="138" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="142" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-bio:3'] = {
+  title: '點點看：食物養分與酵素的鎖鑰專一性',
+  def: 'enz',
+  spots: {
+    nut: ['產能養分 vs 不產能養分', '醣類（4 kcal/g）、蛋白質（4 kcal/g）、脂質（9 kcal/g）能提供能量；水、礦物質、維生素雖不產能，但對維持生理機能不可或缺。'],
+    enz: ['酵素（酶）的成分與專一性', '酵素主要成分是「蛋白質」，能加速化學反應且反應前後本身不消耗。酵素形狀像鎖、受質像鑰匙，具有「專一性」（如澱粉酶只分解澱粉）。'],
+    curve: ['溫度與酸鹼度（pH）對酵素活性的影響', '低溫時酵素活性低但不會被破壞；高溫會使蛋白質變性而「永久失去活性」。胃蛋白酶適合強酸，唾液澱粉酶適合中性。']
+  },
+  svg: '<svg viewBox="0 0 340 195" role="img" aria-label="養分與酵素作用圖解">' +
+    '<g class="vh" data-spot="nut">' +
+      '<rect x="12" y="14" width="144" height="106" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="84" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">三大產能養分</text>' +
+      '<rect x="24" y="44" width="120" height="20" rx="5" fill="#fff"/><text x="84" y="58" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">醣類：4 大卡/克 (主能量)</text>' +
+      '<rect x="24" y="68" width="120" height="20" rx="5" fill="#fff"/><text x="84" y="82" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">蛋白質：4 大卡/克 (生長)</text>' +
+      '<rect x="24" y="92" width="120" height="20" rx="5" fill="#ffe1a8"/><text x="84" y="106" text-anchor="middle" font-size="11" font-weight="800" fill="#8a4d00">脂質：9 大卡/克 (最高)</text>' +
+      '<circle class="vh-dot" cx="146" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="146" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="enz">' +
+      '<rect x="164" y="14" width="164" height="106" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="246" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">酵素專一性（鎖鑰模型）</text>' +
+      '<path d="M180 62 L212 62 L212 74 L200 84 L212 94 L212 106 L180 106 Z" fill="#2d7ff9"/>' +
+      '<text x="196" y="88" text-anchor="middle" font-size="10.5" font-weight="800" fill="#fff">酵素</text>' +
+      '<polygon points="222,72 246,72 246,96 222,96 212,84" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="232" y="88" text-anchor="middle" font-size="10" font-weight="800" fill="#4a3200">受質</text>' +
+      '<text x="256" y="88" font-size="13" font-weight="800" fill="#22304d">→</text>' +
+      '<circle cx="284" cy="76" r="10" fill="#159a6c"/><circle cx="302" cy="92" r="10" fill="#159a6c"/>' +
+      '<text x="292" y="112" text-anchor="middle" font-size="10" font-weight="700" fill="#0d5c42">產物(酵素可重複)</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="curve">' +
+      '<rect x="12" y="130" width="316" height="52" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="170" y="150" text-anchor="middle" font-size="12" font-weight="800" fill="#a32418">溫度與 pH 影響：高溫會破壞酵素（不可逆）</text>' +
+      '<text x="170" y="170" text-anchor="middle" font-size="11" fill="#5a6a8a">低溫僅降低活性（回溫可恢復）；煮沸後活性永久歸零</text>' +
+      '<circle class="vh-dot" cx="318" cy="138" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="142" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-bio:4'] = {
+  title: '點點看：植物光合作用與人體消化系統',
+  def: 'photo',
+  spots: {
+    photo: ['光合作用：光反應 vs 碳反應', '在葉綠體進行：光反應利用光能分解水產生氧氣(O₂)；碳反應利用二氧化碳(CO₂)合成葡萄糖，再轉成澱粉儲存。'],
+    dig: ['人體消化道與三大消化腺', '食物路徑：口腔(澱粉) → 咽 → 食道 → 胃(蛋白質) → 小腸(全部養分分解與吸收) → 大腸(吸剩餘水分) → 肛門。'],
+    liver: ['肝臟分泌膽汁：乳化脂質（不含酵素！）', '膽汁由肝臟製造、膽囊儲存，注入小腸把大油滴乳化成小油滴，增加脂肪酶接觸面積，但膽汁本身不含消化酵素。']
+  },
+  svg: '<svg viewBox="0 0 340 195" role="img" aria-label="光合作用與消化系統圖解">' +
+    '<g class="vh" data-spot="photo">' +
+      '<rect x="12" y="14" width="152" height="166" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">葉綠體光合作用</text>' +
+      '<rect x="24" y="44" width="128" height="36" rx="6" fill="#fef08a" stroke="#e08a00" stroke-width="1.5"/>' +
+      '<text x="88" y="60" text-anchor="middle" font-size="11" font-weight="800" fill="#8a4d00">光反應（須光）</text>' +
+      '<text x="88" y="75" text-anchor="middle" font-size="10.5" fill="#22304d">水(H₂O) → 氧氣(O₂)↑</text>' +
+      '<text x="88" y="96" text-anchor="middle" font-size="14" font-weight="800" fill="#0d5c42">↓ 能量</text>' +
+      '<rect x="24" y="104" width="128" height="40" rx="6" fill="#fff" stroke="#159a6c" stroke-width="1.5"/>' +
+      '<text x="88" y="121" text-anchor="middle" font-size="11" font-weight="800" fill="#0d5c42">碳反應（暗反應）</text>' +
+      '<text x="88" y="137" text-anchor="middle" font-size="10.5" fill="#22304d">CO₂ → 葡萄糖 → 澱粉</text>' +
+      '<text x="88" y="168" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0d5c42">碘液測澱粉變藍黑色</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="dig">' +
+      '<rect x="174" y="14" width="154" height="104" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="251" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">人體消化道順序</text>' +
+      '<text x="251" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">口腔(澱粉) → 食道</text>' +
+      '<text x="251" y="75" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">↓ 胃(蛋白質初步分解)</text>' +
+      '<rect x="186" y="84" width="130" height="24" rx="5" fill="#bfdbfe"/>' +
+      '<text x="251" y="100" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">小腸（絨毛主要吸收）</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="liver">' +
+      '<rect x="174" y="128" width="154" height="52" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="251" y="148" text-anchor="middle" font-size="11.5" font-weight="800" fill="#8a4d00">肝臟膽汁：不含酵素</text>' +
+      '<text x="251" y="168" text-anchor="middle" font-size="10.5" fill="#5a6a8a">僅將大油滴「乳化」成小油滴</text>' +
+      '<circle class="vh-dot" cx="318" cy="136" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="140" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-bio:5'] = {
+  title: '點點看：植物維管束與人體雙循環系統',
+  def: 'heart',
+  spots: {
+    vas: ['植物維管束：木質部 vs 韌皮部', '木質部在內側，單向「由下往上」運輸水分與礦物質（靠蒸散作用拉力）；韌皮部在外側，可「雙向」運輸光合作用產生的養分。'],
+    heart: ['人體血液循環：體循環與肺循環', '心室推出血液到動脈，微血管負責物質交換，靜脈帶回心房。左心室（充氧血）→主動脈→全身→大靜脈→右心房（減氧血）為體循環；右心室→肺動脈→肺→肺靜脈→左心房為肺循環。'],
+    blood: ['血球比較與淋巴系統', '紅血球無核、含血紅素運氧；白血球有核、可變形吞噬病菌；血小板協助凝血。組織液進入淋巴管成為淋巴，經淋巴結過濾後回到靜脈。']
+  },
+  svg: '<svg viewBox="0 0 340 195" role="img" aria-label="動植物運輸系統圖解">' +
+    '<g class="vh" data-spot="vas">' +
+      '<rect x="12" y="14" width="136" height="166" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="80" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">植物維管束</text>' +
+      '<circle cx="80" cy="88" r="36" fill="#ecfdf5" stroke="#159a6c" stroke-width="2"/>' +
+      '<circle cx="80" cy="88" r="20" fill="#bfdbfe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="80" y="92" text-anchor="middle" font-size="10.5" font-weight="800" fill="#20509e">木質部(水↑)</text>' +
+      '<text x="80" y="64" text-anchor="middle" font-size="10" font-weight="700" fill="#8a4d00">韌皮部(養↕)</text>' +
+      '<text x="80" y="144" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0d5c42">內木質(水向上)</text>' +
+      '<text x="80" y="162" text-anchor="middle" font-size="10.5" font-weight="700" fill="#8a4d00">外韌皮(養雙向)</text>' +
+      '<circle class="vh-dot" cx="138" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="138" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="heart">' +
+      '<rect x="156" y="14" width="172" height="114" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="242" y="33" text-anchor="middle" font-size="12" font-weight="800" fill="#a32418">心臟四腔室與雙循環</text>' +
+      '<rect x="184" y="42" width="54" height="32" rx="5" fill="#dbeafe" stroke="#2d7ff9" stroke-width="1.5"/>' +
+      '<text x="211" y="62" text-anchor="middle" font-size="10.5" font-weight="700" fill="#20509e">右心房(缺)</text>' +
+      '<rect x="244" y="42" width="54" height="32" rx="5" fill="#fecaca" stroke="#d6455b" stroke-width="1.5"/>' +
+      '<text x="271" y="62" text-anchor="middle" font-size="10.5" font-weight="700" fill="#a32418">左心房(充)</text>' +
+      '<rect x="184" y="78" width="54" height="34" rx="5" fill="#bfdbfe" stroke="#2d7ff9" stroke-width="1.5"/>' +
+      '<text x="211" y="99" text-anchor="middle" font-size="10.5" font-weight="800" fill="#20509e">右心室→肺</text>' +
+      '<rect x="244" y="78" width="54" height="34" rx="5" fill="#fca5a5" stroke="#d6455b" stroke-width="1.5"/>' +
+      '<text x="271" y="99" text-anchor="middle" font-size="10.5" font-weight="800" fill="#a32418">左心室→全</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="blood">' +
+      '<rect x="156" y="136" width="172" height="44" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="242" y="155" text-anchor="middle" font-size="11" font-weight="800" fill="#8a4d00">紅血球(運氧)｜白血球(防禦)</text>' +
+      '<text x="242" y="171" text-anchor="middle" font-size="10.5" fill="#5a6a8a">血小板(凝血)｜動脈厚、靜脈有瓣膜</text>' +
+      '<circle class="vh-dot" cx="318" cy="144" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="148" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-bio:6'] = {
+  title: '點點看：神經反射弧與內分泌系統比較',
+  def: 'arc',
+  spots: {
+    arc: ['反射弧路徑：不經過大腦，快速保護身體', '手碰到燙水壺：皮膚受器 → 感覺神經元 → 脊髓（反射中樞）→ 運動神經元 → 手臂肌肉動器縮回。縮手後才由大腦感覺到痛！'],
+    brain: ['中樞神經分工：大腦、小腦、腦幹、脊髓', '大腦管意識、感覺與思考；小腦協調平衡與肌肉活動；腦幹控制心跳、呼吸、吞嚥（生命中樞）；脊髓負責四肢與軀幹反射。'],
+    endo: ['內分泌系統：透過血液運送激素（荷爾蒙）', '神經作用「快但短暫」，內分泌作用「慢但持久」。如胰島素降血糖、升糖素升血糖、腎上腺素應付緊急狀況。']
+  },
+  svg: '<svg viewBox="0 0 340 195" role="img" aria-label="神經反射弧與內分泌圖解">' +
+    '<g class="vh" data-spot="arc">' +
+      '<rect x="12" y="14" width="316" height="66" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="170" y="33" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">反射弧路徑（不經大腦）</text>' +
+      '<rect x="20" y="42" width="48" height="26" rx="6" fill="#fff" stroke="#2d7ff9" stroke-width="1.5"/><text x="44" y="59" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">受器</text>' +
+      '<text x="74" y="59" font-size="12" font-weight="800" fill="#2d7ff9">→</text>' +
+      '<rect x="86" y="42" width="54" height="26" rx="6" fill="#fff" stroke="#2d7ff9" stroke-width="1.5"/><text x="113" y="59" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">感覺神經</text>' +
+      '<text x="145" y="59" font-size="12" font-weight="800" fill="#2d7ff9">→</text>' +
+      '<rect x="157" y="42" width="44" height="26" rx="6" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="179" y="59" text-anchor="middle" font-size="11" font-weight="800" fill="#4a3200">脊髓</text>' +
+      '<text x="206" y="59" font-size="12" font-weight="800" fill="#2d7ff9">→</text>' +
+      '<rect x="218" y="42" width="54" height="26" rx="6" fill="#fff" stroke="#2d7ff9" stroke-width="1.5"/><text x="245" y="59" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">運動神經</text>' +
+      '<text x="276" y="59" font-size="12" font-weight="800" fill="#2d7ff9">→</text>' +
+      '<rect x="286" y="42" width="36" height="26" rx="6" fill="#fff" stroke="#2d7ff9" stroke-width="1.5"/><text x="304" y="59" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">動器</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="brain">' +
+      '<rect x="12" y="90" width="152" height="90" rx="10" fill="#ede9fe" stroke="#7c5cd6" stroke-width="2"/>' +
+      '<text x="88" y="110" text-anchor="middle" font-size="12" font-weight="800" fill="#4b2f8a">腦部三區分工</text>' +
+      '<text x="88" y="130" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">大腦：意識・思考・感覺</text>' +
+      '<text x="88" y="149" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">小腦：協調・身體平衡</text>' +
+      '<text x="88" y="168" text-anchor="middle" font-size="11" font-weight="800" fill="#a32418">腦幹：心跳呼吸(生命中樞)</text>' +
+      '<circle class="vh-dot" cx="154" cy="98" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="102" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="endo">' +
+      '<rect x="174" y="90" width="154" height="90" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="251" y="110" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">內分泌腺（激素）</text>' +
+      '<text x="251" y="130" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">腦垂腺：主腺體・生長</text>' +
+      '<text x="251" y="149" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">胰島素：降血糖</text>' +
+      '<text x="251" y="168" text-anchor="middle" font-size="11" fill="#5a6a8a">靠血液運送，慢而持久</text>' +
+      '<circle class="vh-dot" cx="318" cy="98" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="102" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-bio:7'] = {
+  title: '點點看：呼吸運動、排泄與體內恆定性',
+  def: 'breath',
+  spots: {
+    breath: ['吸氣與呼氣的胸腔變化', '吸氣時：肋骨上舉、橫膈收縮下降 → 胸腔擴大、肺內壓變小 → 空氣進入肺部。呼氣時則相反。腦幹受血液中「CO₂ 濃度」刺激來調節呼吸頻率。'],
+    excr: ['排泄作用：排除細胞代謝廢物', '蛋白質代謝產生有毒的「氨」，肝臟將氨轉為毒性較低的「尿素」，再由「腎臟」過濾形成尿液排出。排便（未消化的食物殘渣）屬於排遺，不是排泄！'],
+    homeo: ['體內恆定性：體溫、水分與血糖調節', '炎熱時皮膚微血管擴張、排汗散熱；寒冷時微血管收縮、肌肉顫抖產熱。胰島素與升糖素共同維持血糖恆定。']
+  },
+  svg: '<svg viewBox="0 0 340 195" role="img" aria-label="呼吸排泄與恆定性圖解">' +
+    '<g class="vh" data-spot="breath">' +
+      '<rect x="12" y="14" width="152" height="106" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">吸氣（橫膈下降）</text>' +
+      '<path d="M52 50 Q88 42 124 50 L128 96 Q88 106 48 96 Z" fill="#fff" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<ellipse cx="72" cy="72" rx="14" ry="18" fill="#fecaca" stroke="#d6455b" stroke-width="1.5"/>' +
+      '<ellipse cx="104" cy="72" rx="14" ry="18" fill="#fecaca" stroke="#d6455b" stroke-width="1.5"/>' +
+      '<text x="88" y="114" text-anchor="middle" font-size="10.5" font-weight="700" fill="#20509e">胸腔變大 → 氣體吸入</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="excr">' +
+      '<rect x="174" y="14" width="154" height="106" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="251" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">含氮廢物排泄路徑</text>' +
+      '<rect x="188" y="44" width="126" height="20" rx="5" fill="#fff"/><text x="251" y="58" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">氨(劇毒) → 肝臟轉尿素</text>' +
+      '<rect x="188" y="68" width="126" height="20" rx="5" fill="#fff"/><text x="251" y="82" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">腎臟過濾 → 輸尿管→膀胱</text>' +
+      '<text x="251" y="108" text-anchor="middle" font-size="10.5" font-weight="700" fill="#a32418">★ 排便＝排遺（非排泄）</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="homeo">' +
+      '<rect x="12" y="130" width="316" height="50" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="170" y="150" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">體溫恆定：熱→血管擴張流汗｜冷→血管收縮顫抖</text>' +
+      '<text x="170" y="169" text-anchor="middle" font-size="11" fill="#5a6a8a">血糖恆定：胰島素(降)、升糖素與腎上腺素(升)</text>' +
+      '<circle class="vh-dot" cx="318" cy="138" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="142" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-bio:8'] = {
+  title: '點點看：細胞分裂 vs 減數分裂',
+  def: 'meiosis',
+  spots: {
+    mitosis: ['細胞分裂：生長、修補與無性生殖', '染色體複製 1 次、細胞分裂 1 次。產生 2 個子細胞，染色體套數與母細胞相同（2n → 2n），遺傳物質完全一樣。'],
+    meiosis: ['減數分裂：產生配子（精子、卵）', '染色體複製 1 次、細胞連續分裂 2 次。產生 4 個子細胞，染色體套數減半（2n → n），使受精後子代維持 2n。'],
+    repro: ['無性生殖 vs 有性生殖', '無性生殖（分裂、出芽、斷裂、營養器官繁殖）不經受精，子代性狀與親代相同；有性生殖經配子結合，子代變異較多、適應力強。']
+  },
+  svg: '<svg viewBox="0 0 340 195" role="img" aria-label="細胞分裂與減數分裂圖解">' +
+    '<g class="vh" data-spot="mitosis">' +
+      '<rect x="12" y="14" width="152" height="114" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">細胞分裂（2n → 2n）</text>' +
+      '<circle cx="50" cy="76" r="18" fill="#fff" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="50" y="80" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">2n</text>' +
+      '<text x="82" y="80" font-size="14" font-weight="800" fill="#2d7ff9">→</text>' +
+      '<circle cx="122" cy="58" r="14" fill="#bfdbfe" stroke="#2d7ff9" stroke-width="1.8"/>' +
+      '<text x="122" y="62" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">2n</text>' +
+      '<circle cx="122" cy="94" r="14" fill="#bfdbfe" stroke="#2d7ff9" stroke-width="1.8"/>' +
+      '<text x="122" y="98" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">2n</text>' +
+      '<text x="88" y="120" text-anchor="middle" font-size="10.5" font-weight="700" fill="#20509e">複製1次・分裂1次 → 2個</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="meiosis">' +
+      '<rect x="174" y="14" width="154" height="114" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="251" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#a32418">減數分裂（2n → n）</text>' +
+      '<circle cx="206" cy="76" r="17" fill="#fff" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="206" y="80" text-anchor="middle" font-size="12" font-weight="800" fill="#a32418">2n</text>' +
+      '<text x="234" y="80" font-size="14" font-weight="800" fill="#d6455b">⇒</text>' +
+      '<circle cx="272" cy="56" r="11" fill="#fecaca" stroke="#d6455b" stroke-width="1.5"/><text x="272" y="60" text-anchor="middle" font-size="10" font-weight="800" fill="#a32418">n</text>' +
+      '<circle cx="298" cy="56" r="11" fill="#fecaca" stroke="#d6455b" stroke-width="1.5"/><text x="298" y="60" text-anchor="middle" font-size="10" font-weight="800" fill="#a32418">n</text>' +
+      '<circle cx="272" cy="92" r="11" fill="#fecaca" stroke="#d6455b" stroke-width="1.5"/><text x="272" y="96" text-anchor="middle" font-size="10" font-weight="800" fill="#a32418">n</text>' +
+      '<circle cx="298" cy="92" r="11" fill="#fecaca" stroke="#d6455b" stroke-width="1.5"/><text x="298" y="96" text-anchor="middle" font-size="10" font-weight="800" fill="#a32418">n</text>' +
+      '<text x="251" y="120" text-anchor="middle" font-size="10.5" font-weight="700" fill="#a32418">複製1次・分裂2次 → 4配子</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="repro">' +
+      '<rect x="12" y="136" width="316" height="44" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="170" y="155" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0d5c42">無性生殖：不經受精，保留親代優良性狀</text>' +
+      '<text x="170" y="172" text-anchor="middle" font-size="11" fill="#5a6a8a">有性生殖：精子(n) + 卵(n) → 受精卵(2n)，基因重組變異大</text>' +
+      '<circle class="vh-dot" cx="318" cy="144" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="148" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-bio:9'] = {
+  title: '點點看：孟德爾棋盤格遺傳與性別決定',
+  def: 'punnett',
+  spots: {
+    punnett: ['棋盤格法：Tt × Tt 的子代比例', '異型合子（Tt）自交時，基因型比 TT : Tt : tt = 1 : 2 : 1；表現型（高莖：矮莖）比為 3 : 1（只要有顯性基因 T 就表現高莖）。'],
+    sex: ['人類性別遺傳：由父親的精子決定', '女性性染色體為 XX（卵只帶 X）；男性為 XY（精子帶 X 或 Y）。生男生女機率永遠各為 1/2（50%）。'],
+    mut: ['突變與生物技術', '基因突變多為隱性且有害，但也是演化的原料；X 光、紫外線、亞硝酸鹽等會提高突變率。複製羊（桃莉）屬於無性生殖。']
+  },
+  svg: '<svg viewBox="0 0 340 195" role="img" aria-label="遺傳棋盤格圖解">' +
+    '<g class="vh" data-spot="punnett">' +
+      '<rect x="12" y="14" width="166" height="166" rx="10" fill="#eef4fd" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="95" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">棋盤格法 (Tt × Tt)</text>' +
+      '<text x="92" y="54" text-anchor="middle" font-size="12" font-weight="800" fill="#2d7ff9">T</text>' +
+      '<text x="136" y="54" text-anchor="middle" font-size="12" font-weight="800" fill="#d6455b">t</text>' +
+      '<text x="50" y="84" text-anchor="middle" font-size="12" font-weight="800" fill="#2d7ff9">T</text>' +
+      '<text x="50" y="124" text-anchor="middle" font-size="12" font-weight="800" fill="#d6455b">t</text>' +
+      '<rect x="70" y="62" width="44" height="36" fill="#bfdbfe" stroke="#2d7ff9" stroke-width="1.5"/><text x="92" y="85" text-anchor="middle" font-size="13" font-weight="800" fill="#20509e">TT</text>' +
+      '<rect x="114" y="62" width="44" height="36" fill="#dbeafe" stroke="#2d7ff9" stroke-width="1.5"/><text x="136" y="85" text-anchor="middle" font-size="13" font-weight="800" fill="#20509e">Tt</text>' +
+      '<rect x="70" y="98" width="44" height="36" fill="#dbeafe" stroke="#2d7ff9" stroke-width="1.5"/><text x="92" y="121" text-anchor="middle" font-size="13" font-weight="800" fill="#20509e">Tt</text>' +
+      '<rect x="114" y="98" width="44" height="36" fill="#ffe4e6" stroke="#d6455b" stroke-width="1.5"/><text x="136" y="121" text-anchor="middle" font-size="13" font-weight="800" fill="#a32418">tt</text>' +
+      '<text x="95" y="160" text-anchor="middle" font-size="11.5" font-weight="800" fill="#20509e">顯性(高) : 隱性(矮) ＝ 3 : 1</text>' +
+      '<circle class="vh-dot" cx="168" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="168" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="sex">' +
+      '<rect x="186" y="14" width="142" height="90" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="257" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">性別決定 (XX × XY)</text>' +
+      '<text x="257" y="56" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">卵(X) ＋ 精(X) → 女(XX)</text>' +
+      '<text x="257" y="76" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">卵(X) ＋ 精(Y) → 男(XY)</text>' +
+      '<text x="257" y="95" text-anchor="middle" font-size="11" font-weight="800" fill="#8a4d00">生男生女各 50%</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="mut">' +
+      '<rect x="186" y="114" width="142" height="66" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="257" y="134" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0d5c42">突變與生物技術</text>' +
+      '<text x="257" y="153" text-anchor="middle" font-size="10.5" fill="#22304d">生殖細胞突變才會遺傳</text>' +
+      '<text x="257" y="169" text-anchor="middle" font-size="10.5" fill="#5a6a8a">基因轉殖（胰島素細菌）</text>' +
+      '<circle class="vh-dot" cx="318" cy="122" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="126" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-bio:10'] = {
+  title: '點點看：生物分類階層與生態系能量金字塔',
+  def: 'pyr',
+  spots: {
+    tax: ['生物分類七階層與五界說', '階層由大到小：界、門、綱、目、科、屬、種。「種」是最小單位，同種個體能交配產生具生殖能力的後代。學名為「屬名＋種小名」（拉丁文斜體）。'],
+    pyr: ['食物鏈與能量金字塔（單向遞減）', '生產者（植物）行光合作用固定太陽能 → 初級消費者 → 次級消費者。能量每往上一層大約只剩 10%，其餘以熱能散失，所以越高階生物總數量與總能量越少。'],
+    cycle: ['物質循環與分解者', '細菌、真菌等「分解者」將動植物遺體與排泄物分解成無機物回到環境，讓碳、氮等物質能永續循環。']
+  },
+  svg: '<svg viewBox="0 0 340 195" role="img" aria-label="生物分類與生態能量金字塔圖解">' +
+    '<g class="vh" data-spot="tax">' +
+      '<rect x="12" y="14" width="136" height="166" rx="10" fill="#ede9fe" stroke="#7c5cd6" stroke-width="2"/>' +
+      '<text x="80" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#4b2f8a">分類七階層</text>' +
+      '<rect x="24" y="42" width="112" height="18" rx="4" fill="#ddd6fe"/><text x="80" y="55" text-anchor="middle" font-size="11" font-weight="700" fill="#4b2f8a">界 → 門 → 綱 → 目</text>' +
+      '<rect x="34" y="66" width="92" height="18" rx="4" fill="#c4b5fd"/><text x="80" y="79" text-anchor="middle" font-size="11" font-weight="800" fill="#4b2f8a">科 → 屬 → 種</text>' +
+      '<text x="80" y="106" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">學名：屬名 + 種小名</text>' +
+      '<text x="80" y="124" text-anchor="middle" font-size="10.5" fill="#5a6a8a">五界：原核、原生生物、</text>' +
+      '<text x="80" y="140" text-anchor="middle" font-size="10.5" fill="#5a6a8a">菌物、植物、動物</text>' +
+      '<text x="80" y="164" text-anchor="middle" font-size="10.5" font-weight="700" fill="#4b2f8a">同屬一定同科同門</text>' +
+      '<circle class="vh-dot" cx="138" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="138" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="pyr">' +
+      '<rect x="156" y="14" width="172" height="114" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="242" y="33" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">能量金字塔 (遞減)</text>' +
+      '<polygon points="242,42 216,66 268,66" fill="#fca5a5" stroke="#d6455b" stroke-width="1.5"/>' +
+      '<text x="242" y="62" text-anchor="middle" font-size="10" font-weight="700" fill="#a32418">老鷹(1%)</text>' +
+      '<polygon points="212,68 272,68 292,92 192,92" fill="#fde68a" stroke="#e08a00" stroke-width="1.5"/>' +
+      '<text x="242" y="84" text-anchor="middle" font-size="10.5" font-weight="700" fill="#8a4d00">初級消費者 (10%)</text>' +
+      '<polygon points="188,94 296,94 316,118 168,118" fill="#6ee7b7" stroke="#159a6c" stroke-width="1.5"/>' +
+      '<text x="242" y="110" text-anchor="middle" font-size="11" font-weight="800" fill="#0d5c42">生產者：植物 (100%)</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="cycle">' +
+      '<rect x="156" y="136" width="172" height="44" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="242" y="155" text-anchor="middle" font-size="11" font-weight="800" fill="#8a4d00">分解者（細菌、真菌）</text>' +
+      '<text x="242" y="171" text-anchor="middle" font-size="10.5" fill="#5a6a8a">分解遺體 → 讓碳、氮循環</text>' +
+      '<circle class="vh-dot" cx="318" cy="144" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="148" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
