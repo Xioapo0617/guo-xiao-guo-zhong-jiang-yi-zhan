@@ -411,3 +411,384 @@ window.UNIT_DATA9.civ = [
     ]
   }
 ];
+
+
+window.VISUALS = window.VISUALS || {};
+
+window.VISUALS['g9-civ:0'] = {
+  title: '點點看：資源稀少性、選擇與機會成本',
+  def: 'opp',
+  spots: {
+    opp: ['機會成本 ＝ 被放棄的選項中「價值最高」的那一個', '因為資源有限（時間、金錢稀少），做了選擇就必須放棄其他選項。注意：只算「次佳被放棄的那 1 個」，不是把所有沒選的加起來！'],
+    ex: ['外顯成本 ＋ 隱藏成本（如放棄的薪資）', '例如辭掉月薪 4 萬元的工作去創業，除了店租材料（外顯成本），還必須計入原本可賺到的 4 萬元薪水（隱藏成本）。'],
+    sunk: ['沉沒成本（已經付出且無法收回）：決策時「不考慮」', '買了電影票發現不好看，票錢已經花掉拿不回來（沉沒成本），繼續看下去反而多浪費兩小時（未來的機會成本），因此應理性止損。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="選擇與機會成本圖解">' +
+    '<g class="vh" data-spot="opp">' +
+      '<rect x="12" y="14" width="316" height="66" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="170" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">資源稀少 → 選擇 → 機會成本</text>' +
+      '<text x="170" y="54" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">機會成本 ＝ 放棄選項中「價值最高」的那 1 個</text>' +
+      '<text x="170" y="70" text-anchor="middle" font-size="10" fill="#d63a2f">切記：不可將所有被放棄選項的價值相加！</text>' +
+      '<circle class="vh-dot" cx="316" cy="24" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="316" y="28" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="ex">' +
+      '<rect x="12" y="90" width="152" height="94" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="88" y="112" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">總機會成本計算</text>' +
+      '<text x="88" y="136" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">外顯成本（現金支出）</text>' +
+      '<text x="88" y="156" text-anchor="middle" font-size="11" font-weight="700" fill="#0d5c42">＋ 隱藏成本（放棄薪資）</text>' +
+      '<text x="88" y="174" text-anchor="middle" font-size="10" fill="#5a6a8a">看清時間與金錢的真實代價</text>' +
+      '<circle class="vh-dot" cx="154" cy="98" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="102" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="sunk">' +
+      '<rect x="176" y="90" width="152" height="94" rx="10" fill="#fee2e2" stroke="#d63a2f" stroke-width="2"/>' +
+      '<text x="252" y="112" text-anchor="middle" font-size="12" font-weight="800" fill="#a32418">沉沒成本（不計入）</text>' +
+      '<text x="252" y="136" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">已花出且無法收回</text>' +
+      '<text x="252" y="156" text-anchor="middle" font-size="10.5" fill="#a32418">理性決策只看未來成本</text>' +
+      '<text x="252" y="174" text-anchor="middle" font-size="10" fill="#5a6a8a">例：難看電影應提早離場</text>' +
+      '<circle class="vh-dot" cx="318" cy="98" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="102" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-civ:1'] = {
+  title: '點點看：絕對利益 vs 比較利益法則計算表',
+  def: 'table',
+  spots: {
+    table: ['題型判讀：先看表格給的是「產量」還是「時間」', '圖例為「每小時產量」：甲國做蛋糕和麵包都比乙國快（甲有雙重絕對利益），但兩人依然可以分工合作！'],
+    comp: ['比較利益：比誰的「機會成本」比較低', '甲做 1 麵包放棄 6÷3 ＝ 2 蛋糕；乙做 1 麵包放棄 2÷2 ＝ 1 蛋糕（乙較低！）。所以「乙專攻麵包、甲專攻蛋糕」。'],
+    trade: ['專業分工與自由貿易：突破生產可能限制', '透過各自生產「機會成本較低」的商品再互相交換，雙方都能消費到比單打獨鬥更多的產品，達成雙贏！']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="比較利益法則計算表格圖解">' +
+    '<g class="vh" data-spot="table">' +
+      '<rect x="14" y="14" width="312" height="72" rx="8" fill="#eef4fd" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<line x1="14" y1="38" x2="326" y2="38" stroke="#2d7ff9" stroke-width="1.5"/>' +
+      '<line x1="118" y1="14" x2="118" y2="86" stroke="#2d7ff9" stroke-width="1.5"/>' +
+      '<line x1="222" y1="14" x2="222" y2="86" stroke="#2d7ff9" stroke-width="1.5"/>' +
+      '<text x="66" y="30" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">每小時產量</text>' +
+      '<text x="170" y="30" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">蛋糕</text>' +
+      '<text x="274" y="30" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">麵包</text>' +
+      '<text x="66" y="56" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">甲國(全能)</text>' +
+      '<text x="170" y="56" text-anchor="middle" font-size="11.5" font-weight="800" fill="#159a6c">6 個</text>' +
+      '<text x="274" y="56" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">3 個</text>' +
+      '<text x="66" y="78" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">乙國</text>' +
+      '<text x="170" y="78" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">2 個</text>' +
+      '<text x="274" y="78" text-anchor="middle" font-size="11.5" font-weight="800" fill="#d63a2f">2 個</text>' +
+      '<circle class="vh-dot" cx="316" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="316" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="comp">' +
+      '<rect x="14" y="94" width="312" height="46" rx="8" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="170" y="113" text-anchor="middle" font-size="11.5" font-weight="800" fill="#8a4d00">比較機會成本：甲做1麵包=2蛋糕 vs 乙做1麵包=1蛋糕</text>' +
+      '<text x="170" y="131" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">結論：甲專攻蛋糕(成本0.5麵包) ｜ 乙專攻麵包(成本1蛋糕)</text>' +
+      '<circle class="vh-dot" cx="316" cy="102" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="316" y="106" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="trade">' +
+      '<rect x="14" y="148" width="312" height="38" rx="8" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="170" y="171" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0d5c42">專業分工 ＋ 自由貿易 ＝ 雙方總消費量都增加（雙贏）</text>' +
+      '<circle class="vh-dot" cx="316" cy="156" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="316" y="160" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-civ:2'] = {
+  title: '點點看：供給與需求曲線、市場均衡與失衡',
+  def: 'eq',
+  spots: {
+    eq: ['市場均衡 (P*, Q*)：供給量 ＝ 需求量', '買方願意買的價格與賣方願意賣的價格剛好一致，市場出清，沒有剩餘也沒有短缺。'],
+    surplus: ['P &gt; P*（價格過高）：供給量 &gt; 需求量（供過於求）', '商品賣不出去產生「超額供給」（剩餘），賣方只好降價促銷，價格會跌回 P*。'],
+    short: ['P &lt; P*（價格過低）：需求量 &gt; 供給量（供不應求）', '大家搶著買導致缺貨，產生「超額需求」（短缺），買方願意加價購買，價格會漲回 P*。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="供需曲線與市場均衡圖解">' +
+    '<line x1="36" y1="158" x2="176" y2="158" stroke="#22304d" stroke-width="2"/><text x="180" y="162" font-size="11" font-weight="700">Q</text>' +
+    '<line x1="36" y1="22" x2="36" y2="158" stroke="#22304d" stroke-width="2"/><text x="28" y="20" font-size="11" font-weight="700">P</text>' +
+    '<line x1="48" y1="36" x2="164" y2="146" stroke="#2d7ff9" stroke-width="3"/><text x="164" y="138" font-size="11" font-weight="800" fill="#20509e">D(需求)</text>' +
+    '<line x1="48" y1="146" x2="164" y2="36" stroke="#159a6c" stroke-width="3"/><text x="156" y="34" font-size="11" font-weight="800" fill="#0d5c42">S(供給)</text>' +
+    '<g class="vh" data-spot="eq">' +
+      '<circle cx="106" cy="91" r="6" fill="#d63a2f"/>' +
+      '<line x1="36" y1="91" x2="106" y2="91" stroke="#94a3b8" stroke-dasharray="3,2"/>' +
+      '<text x="22" y="95" font-size="10.5" font-weight="800" fill="#d63a2f">P*</text>' +
+      '<text x="106" y="176" text-anchor="middle" font-size="11" font-weight="800" fill="#d63a2f">均衡 (P*, Q*)</text>' +
+      '<circle class="vh-dot" cx="106" cy="72" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="106" y="76" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="surplus">' +
+      '<rect x="192" y="14" width="136" height="80" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="260" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">P &gt; P* 供過於求</text>' +
+      '<text x="260" y="54" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">超額供給（剩餘）</text>' +
+      '<text x="260" y="74" text-anchor="middle" font-size="10.5" fill="#8a4d00">市價將「下跌」回 P*</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="short">' +
+      '<rect x="192" y="104" width="136" height="80" rx="10" fill="#fee2e2" stroke="#d63a2f" stroke-width="2"/>' +
+      '<text x="260" y="124" text-anchor="middle" font-size="12" font-weight="800" fill="#a32418">P &lt; P* 供不應求</text>' +
+      '<text x="260" y="144" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">超額需求（短缺）</text>' +
+      '<text x="260" y="164" text-anchor="middle" font-size="10.5" fill="#a32418">市價將「上漲」回 P*</text>' +
+      '<circle class="vh-dot" cx="318" cy="112" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="116" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-civ:3'] = {
+  title: '點點看：貨幣功能、物價膨脹與外幣匯率變動',
+  def: 'fx1',
+  spots: {
+    fx1: ['台幣升值（如 1 美元從 32 元 → 30 元台幣）', '換 1 美元只需更少台幣！有利「進口商、出國留學／旅遊」；不利「出口商」（台灣商品賣到美國變貴了）。'],
+    fx2: ['台幣貶值（如 1 美元從 30 元 → 32 元台幣）', '有利「出口商」（外銷商品更具價格競爭力）與吸引外國觀光客來台；不利「進口商」（進口石油、小麥變貴，恐帶動物價上漲）。'],
+    inf: ['通貨膨脹（物價持續全面上漲）與貨幣功能', '通膨使「貨幣購買力下降」（錢變薄），有利債務人（借錢還錢較輕鬆）、不利債權人與固定薪資族。貨幣四大功能：交易媒介、計價標準、價值儲存、清償債務。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="匯率變動與通貨膨脹圖解">' +
+    '<g class="vh" data-spot="fx1">' +
+      '<rect x="12" y="14" width="152" height="114" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0d5c42">台幣升值 (32→30)</text>' +
+      '<text x="88" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">1 美元換較少台幣</text>' +
+      '<text x="88" y="78" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0d5c42">利：進口・出國旅遊</text>' +
+      '<text x="88" y="98" text-anchor="middle" font-size="10.5" font-weight="700" fill="#d63a2f">不利：出口產業</text>' +
+      '<text x="88" y="116" text-anchor="middle" font-size="10" fill="#5a6a8a">買外國貨變便宜</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="fx2">' +
+      '<rect x="176" y="14" width="152" height="114" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="252" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">台幣貶值 (30→32)</text>' +
+      '<text x="252" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">1 美元換更多台幣</text>' +
+      '<text x="252" y="78" text-anchor="middle" font-size="10.5" font-weight="700" fill="#20509e">利：出口商・外資來台</text>' +
+      '<text x="252" y="98" text-anchor="middle" font-size="10.5" font-weight="700" fill="#d63a2f">不利：進口・出國變貴</text>' +
+      '<text x="252" y="116" text-anchor="middle" font-size="10" fill="#5a6a8a">恐引發輸入性通膨</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="inf">' +
+      '<rect x="12" y="138" width="316" height="48" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="170" y="158" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">通貨膨脹：物價全面上漲 → 貨幣購買力下降</text>' +
+      '<text x="170" y="175" text-anchor="middle" font-size="10.5" fill="#22304d">貨幣功能：交易媒介、計價標準、價值儲存、清償債務</text>' +
+      '<circle class="vh-dot" cx="318" cy="146" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="150" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-civ:4'] = {
+  title: '點點看：個人理財金字塔與投資風險報酬原則',
+  def: 'low',
+  spots: {
+    high: ['高風險、高報酬：股票、期貨、外匯、加密資產', '價格波動劇烈，可能賺取高資本利得，但也可能面臨本金大幅虧損，須做好停損與資產配置。'],
+    mid: ['中風險、穩健分散：共同基金、ETF（指數型基金）', '由專業經理人或追蹤大盤指數投資一籃子股票／債券，「分散非系統性風險」，適合定期定額長期投資。'],
+    low: ['低風險、高流動性：銀行定存、政府公債（理財基石）', '幾乎保本且易變現，作為緊急預備金（建議留 3～6 個月生活費），但報酬率較低，可能跑輸通貨膨脹。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="投資風險報酬金字塔圖解">' +
+    '<g class="vh" data-spot="high">' +
+      '<polygon points="170,18 118,68 222,68" fill="#fee2e2" stroke="#d63a2f" stroke-width="2"/>' +
+      '<text x="170" y="54" text-anchor="middle" font-size="11" font-weight="800" fill="#a32418">股票・期貨</text>' +
+      '<text x="275" y="48" text-anchor="middle" font-size="10.5" font-weight="700" fill="#d63a2f">高風險・高報酬</text>' +
+      '<circle class="vh-dot" cx="222" cy="44" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="222" y="48" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="mid">' +
+      '<polygon points="114,74 226,74 258,122 82,122" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="170" y="103" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">共同基金・ETF・債券</text>' +
+      '<text x="292" y="102" text-anchor="middle" font-size="10.5" font-weight="700" fill="#8a4d00">分散風險</text>' +
+      '<circle class="vh-dot" cx="242" cy="96" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="242" y="100" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="low">' +
+      '<polygon points="78,128 262,128 298,176 42,176" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="170" y="156" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">銀行存款・定存・緊急預備金</text>' +
+      '<text x="170" y="191" text-anchor="middle" font-size="10.5" font-weight="700" fill="#20509e">原則：開源節流、量力而為、不要把雞蛋放同一個籃子</text>' +
+      '<circle class="vh-dot" cx="282" cy="148" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="282" y="152" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-civ:5'] = {
+  title: '點點看：政府經濟職能、外部性處理與租稅制度',
+  def: 'ext',
+  spots: {
+    ext: ['處理「外部性」：外部成本（罰）vs 外部效益（獎）', '工廠排放廢氣造成「外部成本」（污染由社會承擔），政府應課徵環保稅或罰鍰使其「外部成本內部化」；種樹或打疫苗具「外部效益」，政府應給予補助獎勵。'],
+    pub: ['提供「公共財」：具非排他性與非敵對性', '如國防、路燈、治安、公園，因民間無利可圖且有人想「搭便車」，故須由政府以稅收提供。'],
+    tax: ['租稅公平原則：量能課稅（累進稅率）vs 受益原則', '綜合所得稅採「累進稅率」（所得越高、稅率越高，縮短貧富差距）；燃料費、高速公路過路費採「受益原則」（使用者付費）。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="政府經濟職能與租稅制度圖解">' +
+    '<g class="vh" data-spot="ext">' +
+      '<rect x="12" y="14" width="316" height="62" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="170" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#8a4d00">政府修正市場失靈：處理「外部性」</text>' +
+      '<text x="170" y="54" text-anchor="middle" font-size="11" fill="#22304d">外部成本(排污) → <tspan font-weight="800" fill="#d63a2f">課稅／罰鍰</tspan> ｜ 外部效益(教育) → <tspan font-weight="800" fill="#159a6c">補助</tspan></text>' +
+      '<circle class="vh-dot" cx="316" cy="24" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="316" y="28" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="pub">' +
+      '<rect x="12" y="86" width="152" height="98" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="88" y="108" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">提供「公共財」</text>' +
+      '<text x="88" y="130" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">路燈・國防・治安</text>' +
+      '<text x="88" y="150" text-anchor="middle" font-size="10.5" fill="#20509e">無法排他・免搭便車</text>' +
+      '<text x="88" y="170" text-anchor="middle" font-size="10" fill="#5a6a8a">維持公平交易(反壟斷)</text>' +
+      '<circle class="vh-dot" cx="154" cy="94" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="98" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="tax">' +
+      '<rect x="176" y="86" width="152" height="98" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="252" y="108" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0d5c42">租稅兩大原則</text>' +
+      '<text x="252" y="130" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">量能課稅（累進稅）</text>' +
+      '<text x="252" y="150" text-anchor="middle" font-size="10.5" fill="#0d5c42">例：所得稅(縮減貧富)</text>' +
+      '<text x="252" y="170" text-anchor="middle" font-size="10.5" fill="#22304d">受益原則：使用者付費</text>' +
+      '<circle class="vh-dot" cx="318" cy="94" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="98" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-civ:6'] = {
+  title: '點點看：勞動力分類與《勞動基準法》權益保障',
+  def: 'pop',
+  spots: {
+    pop: ['15 歲以上民間人口 ＝ 勞動力 ＋ 非勞動力', '「勞動力」包含就業者與失業者（有工作意願且正在找工作）；「非勞動力」包含在學學生、專職家管、退休老人及放棄找工作者。失業率 ＝ 失業者 ÷ 勞動力！'],
+    lsa: ['《勞動基準法》：保障最低勞動條件', '規定基本工資、正常工時（每日8小時、每週40小時）、加班費計算、特休假與性別工作平等（禁止懷孕歧視）。'],
+    union: ['勞動三權：團結權、協商權、爭議權', '勞工可組織「工會」（團結權），與資方進行「團體協約」談判（協商權），談判破裂時可依法發動「罷工」（爭議權）。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="勞動力分類與勞工權益圖解">' +
+    '<g class="vh" data-spot="pop">' +
+      '<rect x="12" y="14" width="316" height="70" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="170" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">15歲以上民間人口分類（失業率 ＝ 失業者 ÷ 勞動力）</text>' +
+      '<rect x="24" y="44" width="142" height="30" rx="6" fill="#fff" stroke="#159a6c"/><text x="95" y="63" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0d5c42">勞動力：就業 ＋ 失業</text>' +
+      '<rect x="176" y="44" width="140" height="30" rx="6" fill="#fff" stroke="#94a3b8"/><text x="246" y="63" text-anchor="middle" font-size="10.5" font-weight="700" fill="#475569">非勞動力：學生/家管</text>' +
+      '<circle class="vh-dot" cx="316" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="316" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="lsa">' +
+      '<rect x="12" y="94" width="152" height="90" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="88" y="114" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0d5c42">《勞動基準法》</text>' +
+      '<text x="88" y="136" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">基本工資・工時上限</text>' +
+      '<text x="88" y="156" text-anchor="middle" font-size="10.5" fill="#0d5c42">加班費・特休・產假</text>' +
+      '<text x="88" y="174" text-anchor="middle" font-size="10" fill="#5a6a8a">勞動契約不得低於勞基法</text>' +
+      '<circle class="vh-dot" cx="154" cy="102" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="106" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="union">' +
+      '<rect x="176" y="94" width="152" height="90" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="252" y="114" text-anchor="middle" font-size="12.5" font-weight="800" fill="#8a4d00">勞動三權</text>' +
+      '<text x="252" y="136" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">1. 團結權（組工會）</text>' +
+      '<text x="252" y="156" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">2. 協商權（簽團體協約）</text>' +
+      '<text x="252" y="174" text-anchor="middle" font-size="11" font-weight="700" fill="#d63a2f">3. 爭議權（合法罷工）</text>' +
+      '<circle class="vh-dot" cx="318" cy="102" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="106" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-civ:7'] = {
+  title: '點點看：社會安全網（社會保險 vs 社會救助）',
+  def: 'ins',
+  spots: {
+    ins: ['社會保險（第一層防護）：需「繳交保費」、風險分攤', '強制納保、自助互助（如全民健保、勞工保險、國民年金、就業保險），發生生病、失業、老年時依法領取給付。'],
+    aid: ['社會救助（最後防線）：免繳保費，由政府稅收支應', '針對低收入戶、中低收入戶及遭遇急難災害者，提供基本生活津貼與醫療補助，協助維持最低生活水準。'],
+    wel: ['社會福利服務與津貼：針對特定弱勢群體', '包含身心障礙者輔具與無障礙環境、兒童及少年保護（家防中心）、老人長照 2.0 服務等。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="社會安全網比較圖解">' +
+    '<g class="vh" data-spot="ins">' +
+      '<rect x="12" y="14" width="152" height="114" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">社會保險（自助互助）</text>' +
+      '<text x="88" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#d63a2f">須繳交保費（權利義務）</text>' +
+      '<text x="88" y="78" text-anchor="middle" font-size="10.5" fill="#22304d">全民健保・勞保</text>' +
+      '<text x="88" y="98" text-anchor="middle" font-size="10.5" fill="#22304d">國民年金・就業保險</text>' +
+      '<text x="88" y="116" text-anchor="middle" font-size="10" fill="#20509e">強制納保・風險分攤</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="aid">' +
+      '<rect x="176" y="14" width="152" height="114" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="252" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0d5c42">社會救助（最後防線）</text>' +
+      '<text x="252" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#0d5c42">免繳保費（政府稅收）</text>' +
+      '<text x="252" y="78" text-anchor="middle" font-size="10.5" fill="#22304d">低收入戶生活扶助</text>' +
+      '<text x="252" y="98" text-anchor="middle" font-size="10.5" fill="#22304d">急難救助・災害救助</text>' +
+      '<text x="252" y="116" text-anchor="middle" font-size="10" fill="#0d5c42">保障基本生存尊嚴</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="wel">' +
+      '<rect x="12" y="138" width="316" height="48" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="170" y="158" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">福利服務與津貼：長照 2.0、身障輔具、兒少保護</text>' +
+      '<text x="170" y="175" text-anchor="middle" font-size="10.5" fill="#22304d">社福不是救濟施捨，而是保障憲法賦予的基本生活權</text>' +
+      '<circle class="vh-dot" cx="318" cy="146" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="150" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-civ:8'] = {
+  title: '點點看：國際組織（IGO vs NGO）與台灣參與現況',
+  def: 'igo',
+  spots: {
+    igo: ['政府間國際組織（IGO）：以「國家／經濟體」為會員', '如聯合國（UN）、世界貿易組織（WTO，降低關稅、台灣以「台澎金馬個別關稅領域」加入）、亞太經合會（APEC，台灣以「中華台北」參與）。'],
+    ngo: ['非政府國際組織（NGO）：民間發起、跨國人道關懷', '不受外交承認限制，台灣參與度高！如國際紅十字會、無國界醫生、綠色和平、世界展望會、台灣慈濟基金會。'],
+    cit: ['全球化下的世界公民責任', '關注跨國議題（氣候變遷、難民人權、反恐與流行病防治），理解文化多樣性並採取負責任的消費與行動。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="國際組織與世界公民圖解">' +
+    '<g class="vh" data-spot="igo">' +
+      '<rect x="12" y="14" width="152" height="114" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">政府間組織 (IGO)</text>' +
+      '<text x="88" y="56" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">UN（聯合國）・WHO</text>' +
+      '<text x="88" y="76" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0d5c42">WTO（台灣：關稅領域）</text>' +
+      '<text x="88" y="96" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0d5c42">APEC（中華台北）</text>' +
+      '<text x="88" y="116" text-anchor="middle" font-size="10" fill="#5a6a8a">具官方條約約束力</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="ngo">' +
+      '<rect x="176" y="14" width="152" height="114" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="252" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0d5c42">非政府組織 (NGO)</text>' +
+      '<text x="252" y="56" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">民間跨國人道／環保</text>' +
+      '<text x="252" y="76" text-anchor="middle" font-size="10.5" fill="#0d5c42">無國界醫生・紅十字會</text>' +
+      '<text x="252" y="96" text-anchor="middle" font-size="10.5" fill="#0d5c42">綠色和平・慈濟・展望會</text>' +
+      '<text x="252" y="116" text-anchor="middle" font-size="10" fill="#5a6a8a">台灣民間參與度極高</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="cit">' +
+      '<rect x="12" y="138" width="316" height="48" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="170" y="158" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">世界公民素養：全球視野 ＋ 在地行動</text>' +
+      '<text x="170" y="175" text-anchor="middle" font-size="10.5" fill="#22304d">尊重多元文化・關注人權、減碳、全球貧富差距</text>' +
+      '<circle class="vh-dot" cx="318" cy="146" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="150" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-civ:9'] = {
+  title: '點點看：科技倫理、資訊素養與永續發展',
+  def: 'media',
+  spots: {
+    media: ['資訊素養與媒體識讀：警覺「演算法同溫層」與假訊息', '社群平台演算法會推播你喜歡看的內容，形成「過濾氣泡（同溫層）」。收到轉傳消息應先查證來源、比對多方報導，不隨意轉傳。'],
+    ip: ['網路隱私權與智慧財產權（合理使用原則）', '不隨意散布他人個資或私密照；引用他人圖片文章須註明出處並符合「合理使用」（非營利、教學研究、比例適當），避免侵害《著作權法》。'],
+    sus: ['科技倫理與永續發展：AI 偏見與數位落差', 'AI 與大數據應用須兼顧演算法公平與個資保護；縮短城鄉「數位落差」，並以綠色科技推動能源轉型與環境永續。']
+  },
+  svg: '<svg viewBox="0 0 340 195" role="img" aria-label="科技倫理與資訊素養圖解">' +
+    '<g class="vh" data-spot="media">' +
+      '<rect x="14" y="14" width="312" height="52" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="28" y="34" font-size="12.5" font-weight="800" fill="#20509e">1. 媒體識讀與查證</text>' +
+      '<text x="28" y="53" font-size="11" fill="#22304d">跳出「演算法同溫層」・多方查證來源・拒傳假訊息</text>' +
+      '<circle class="vh-dot" cx="314" cy="24" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="314" y="28" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="ip">' +
+      '<rect x="14" y="74" width="312" height="52" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>' +
+      '<text x="28" y="94" font-size="12.5" font-weight="800" fill="#5b21b6">2. 隱私權與著作權</text>' +
+      '<text x="28" y="113" font-size="11" fill="#22304d">保護個人資料不肉搜・引用須註明出處並符「合理使用」</text>' +
+      '<circle class="vh-dot" cx="314" cy="84" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="314" y="88" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="sus">' +
+      '<rect x="14" y="134" width="312" height="50" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="28" y="154" font-size="12.5" font-weight="800" fill="#0d5c42">3. 科技倫理與永續</text>' +
+      '<text x="28" y="172" font-size="11" fill="#22304d">防範 AI 偏見・縮短數位落差・推動綠色消費與減碳</text>' +
+      '<circle class="vh-dot" cx="314" cy="144" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="314" y="148" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
