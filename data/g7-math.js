@@ -517,3 +517,515 @@ window.UNIT_DATA7.math = [
   ]
 }
 ];
+
+window.VISUALS = window.VISUALS || {};
+
+window.VISUALS['g7-math:0'] = {
+  title: '點點看：數線三要素與絕對值',
+  def: 'elem',
+  spots: {
+    elem: ['數線三要素：原點、正向、單位長', '原點 0 是正負數的分界；向右箭頭表示正向，越右邊越大；每一格的長度相等，稱為單位長。'],
+    neg: ['負數在原點左邊：左小右大', '-3 在 -1 的左邊，所以 -3 < -1。負數的數字部分越大，離 0 越遠、值反而越小。'],
+    abs: ['絕對值與相反數：到原點的距離', '|-3| = 3、|3| = 3，代表 -3 和 +3 到原點 0 的距離都是 3 個單位長；兩數分居原點兩側且距離相等，互為相反數。']
+  },
+  svg: '<svg viewBox="0 0 340 185" role="img" aria-label="數線與絕對值圖解">' +
+    '<g class="vh" data-spot="abs">' +
+      '<path d="M62 78 Q116 32 170 78" fill="none" stroke="#d6455b" stroke-width="2" stroke-dasharray="4 3"/>' +
+      '<path d="M170 78 Q224 32 278 78" fill="none" stroke="#d6455b" stroke-width="2" stroke-dasharray="4 3"/>' +
+      '<rect x="84" y="34" width="64" height="20" rx="6" fill="#ffe4e6" stroke="#d6455b" stroke-width="1.5"/>' +
+      '<text x="116" y="48" text-anchor="middle" font-size="11.5" font-weight="700" fill="#a32418">|-3| = 3</text>' +
+      '<rect x="192" y="34" width="64" height="20" rx="6" fill="#ffe4e6" stroke="#d6455b" stroke-width="1.5"/>' +
+      '<text x="224" y="48" text-anchor="middle" font-size="11.5" font-weight="700" fill="#a32418">|3| = 3</text>' +
+      '<circle class="vh-dot" cx="170" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="170" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="elem">' +
+      '<line x1="24" y1="96" x2="316" y2="96" stroke="#22304d" stroke-width="2.5"/>' +
+      '<polygon points="314,90 326,96 314,102" fill="#22304d"/>' +
+      '<line x1="62" y1="88" x2="62" y2="104" stroke="#22304d" stroke-width="2"/>' +
+      '<line x1="98" y1="90" x2="98" y2="102" stroke="#5a6a8a" stroke-width="1.8"/>' +
+      '<line x1="134" y1="90" x2="134" y2="102" stroke="#5a6a8a" stroke-width="1.8"/>' +
+      '<line x1="170" y1="86" x2="170" y2="106" stroke="#2d7ff9" stroke-width="3"/>' +
+      '<line x1="206" y1="90" x2="206" y2="102" stroke="#5a6a8a" stroke-width="1.8"/>' +
+      '<line x1="242" y1="90" x2="242" y2="102" stroke="#5a6a8a" stroke-width="1.8"/>' +
+      '<line x1="278" y1="88" x2="278" y2="104" stroke="#22304d" stroke-width="2"/>' +
+      '<circle cx="170" cy="96" r="5" fill="#2d7ff9"/>' +
+      '<text x="170" y="122" text-anchor="middle" font-size="13" font-weight="800" fill="#2d7ff9">0 (原點)</text>' +
+      '<text x="206" y="122" text-anchor="middle" font-size="12" font-weight="700" fill="#22304d">+1</text>' +
+      '<text x="242" y="122" text-anchor="middle" font-size="12" font-weight="700" fill="#22304d">+2</text>' +
+      '<text x="278" y="122" text-anchor="middle" font-size="12" font-weight="700" fill="#159a6c">+3</text>' +
+      '<text x="316" y="82" text-anchor="end" font-size="11" font-weight="700" fill="#22304d">正向 →</text>' +
+      '<circle class="vh-dot" cx="242" cy="155" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="242" y="159" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="neg">' +
+      '<rect x="36" y="107" width="108" height="26" rx="6" fill="#dbeafe" opacity="0.7"/>' +
+      '<circle cx="62" cy="96" r="4.5" fill="#d6455b"/>' +
+      '<text x="62" y="124" text-anchor="middle" font-size="12" font-weight="700" fill="#a32418">-3</text>' +
+      '<text x="98" y="124" text-anchor="middle" font-size="12" font-weight="700" fill="#22304d">-2</text>' +
+      '<text x="134" y="124" text-anchor="middle" font-size="12" font-weight="700" fill="#22304d">-1</text>' +
+      '<text x="90" y="159" text-anchor="middle" font-size="11.5" font-weight="700" fill="#20509e">越往左越小 (-3 &lt; -1)</text>' +
+      '<circle class="vh-dot" cx="18" cy="155" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="18" y="159" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-math:1'] = {
+  title: '點點看：整數四則運算與正負號規則',
+  def: 'mul',
+  spots: {
+    mul: ['乘除正負口訣：同號得正、異號得負', '正×正=正、負×負=正；正×負=負、負×正=負。奇數個負號相乘結果為負，偶數個負號相乘結果為正。'],
+    order: ['四則運算順序：括號 → 乘除 → 加減', '先算小括號，再算中括號；同一層先乘除、後加減，同級運算由左而右依序計算。'],
+    dist: ['分配律簡化計算：a×(b+c) = a×b + a×c', '把共同因數提出來或展開分配，例如 99×(-17) = (100-1)×(-17) = -1700 + 17 = -1683。']
+  },
+  svg: '<svg viewBox="0 0 340 190" role="img" aria-label="整數四則運算圖解">' +
+    '<g class="vh" data-spot="mul">' +
+      '<rect x="12" y="16" width="152" height="96" rx="10" fill="#eef4fd" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="88" y="36" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">乘除符號規則</text>' +
+      '<rect x="22" y="46" width="62" height="24" rx="6" fill="#d1fae5" stroke="#159a6c" stroke-width="1.5"/>' +
+      '<text x="53" y="62" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0d5c42">(+)×(+) = +</text>' +
+      '<rect x="92" y="46" width="62" height="24" rx="6" fill="#d1fae5" stroke="#159a6c" stroke-width="1.5"/>' +
+      '<text x="123" y="62" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0d5c42">(-)×(-) = +</text>' +
+      '<rect x="22" y="78" width="132" height="24" rx="6" fill="#ffe4e6" stroke="#d6455b" stroke-width="1.5"/>' +
+      '<text x="88" y="94" text-anchor="middle" font-size="11.5" font-weight="700" fill="#a32418">(+)×(-) 或 (-)×(+) = -</text>' +
+      '<circle class="vh-dot" cx="156" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="156" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="order">' +
+      '<rect x="176" y="16" width="152" height="96" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="252" y="36" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">運算優先順序</text>' +
+      '<rect x="190" y="45" width="124" height="18" rx="5" fill="#ffc93c"/>' +
+      '<text x="252" y="58" text-anchor="middle" font-size="11" font-weight="700" fill="#4a3200">1. 括號 ( ) [ ] 最先</text>' +
+      '<rect x="190" y="67" width="124" height="18" rx="5" fill="#ffe1a8"/>' +
+      '<text x="252" y="80" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">2. 先乘除（左→右）</text>' +
+      '<rect x="190" y="89" width="124" height="18" rx="5" fill="#fff9ec"/>' +
+      '<text x="252" y="102" text-anchor="middle" font-size="11" font-weight="700" fill="#5a6a8a">3. 後加減（左→右）</text>' +
+      '<circle class="vh-dot" cx="320" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="320" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="dist">' +
+      '<rect x="12" y="126" width="316" height="50" rx="10" fill="#ede9fe" stroke="#7c5cd6" stroke-width="2"/>' +
+      '<text x="170" y="147" text-anchor="middle" font-size="12.5" font-weight="800" fill="#4b2f8a">分配律：a × (b + c) ＝ a × b ＋ a × c</text>' +
+      '<text x="170" y="166" text-anchor="middle" font-size="11" fill="#5a6a8a">例：(-5)×18 + (-5)×82 ＝ (-5)×(18+82) ＝ -500</text>' +
+      '<circle class="vh-dot" cx="320" cy="132" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="320" y="136" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-math:2'] = {
+  title: '點點看：指數律與科學記號拆解',
+  def: 'sci',
+  spots: {
+    law: ['指數律三大公式（底數 a ≠ 0）', '同底相乘指數相加：a^m × a^n = a^(m+n)；次方再乘方指數相乘：(a^m)^n = a^(m×n)；任何非零數的 0 次方都等於 1（a^0 = 1）。'],
+    sci: ['科學記號格式：a × 10^n', '前面的 a 必須滿足 1 ≤ a < 10（小數點前只能有一位非零數字）；後面的 n 是整數，代表小數點移動的位數。'],
+    shift: ['大數與小數的指數正負', '大於 10 的數，小數點向左移幾位，n 就是正幾（如 35000 = 3.5×10^4）；小於 1 的正小數，向右移幾位，n 就是負幾（如 0.0042 = 4.2×10^-3）。']
+  },
+  svg: '<svg viewBox="0 0 340 195" role="img" aria-label="指數律與科學記號圖解">' +
+    '<g class="vh" data-spot="law">' +
+      '<rect x="12" y="14" width="316" height="56" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="24" y="35" font-size="12" font-weight="800" fill="#20509e">指數律：</text>' +
+      '<text x="82" y="35" font-size="12" font-weight="700" fill="#22304d">aᵐ × aⁿ = aᵐ⁺ⁿ</text>' +
+      '<text x="205" y="35" font-size="12" font-weight="700" fill="#22304d">(aᵐ)ⁿ = aᵐˣⁿ</text>' +
+      '<text x="82" y="57" font-size="11.5" font-weight="700" fill="#5a6a8a">aᵐ ÷ aⁿ = aᵐ⁻ⁿ</text>' +
+      '<text x="205" y="57" font-size="11.5" font-weight="700" fill="#d6455b">a⁰ = 1 (a≠0)</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="sci">' +
+      '<rect x="12" y="84" width="152" height="96" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="88" y="105" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">科學記號結構</text>' +
+      '<text x="88" y="136" text-anchor="middle" font-size="22" font-weight="800" fill="#22304d">a × 10ⁿ</text>' +
+      '<text x="46" y="162" text-anchor="middle" font-size="11" font-weight="700" fill="#d6455b">1 ≤ a &lt; 10</text>' +
+      '<text x="126" y="162" text-anchor="middle" font-size="11" font-weight="700" fill="#2d7ff9">n 為整數</text>' +
+      '<circle class="vh-dot" cx="154" cy="92" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="96" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="shift">' +
+      '<rect x="174" y="84" width="154" height="96" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="251" y="105" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">小數點移動方向</text>' +
+      '<text x="251" y="128" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">35000 → 3.5 × 10⁴</text>' +
+      '<text x="251" y="144" text-anchor="middle" font-size="10.5" fill="#5a6a8a">往左移 4 位（大數 n&gt;0）</text>' +
+      '<text x="251" y="164" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">0.0042 → 4.2 × 10⁻³</text>' +
+      '<circle class="vh-dot" cx="318" cy="92" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="96" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-math:3'] = {
+  title: '點點看：質因數分解與分數四則',
+  def: 'tree',
+  spots: {
+    tree: ['質因數分解：標準分解式 36 = 2² × 3²', '把合數拆成質數的連乘積，由小到大寫成次方形式，方便求最大公因數（取共有最小次方）與最小公倍數（取全部最大次方）。'],
+    add: ['分數加減：先通分，再加減分子', '異分母相加減時，先找分母的最小公倍數通分（如 1/2 + 1/3 = 3/6 + 2/6 = 5/6），負分數也要一起帶入符號。'],
+    div: ['分數乘除：除以分數＝乘以倒數', '帶分數先化為假分數；除法改成「乘以除數的倒數」後，先交叉約分再分子乘分子、分母乘分母。']
+  },
+  svg: '<svg viewBox="0 0 340 190" role="img" aria-label="質因數分解與分數四則圖解">' +
+    '<g class="vh" data-spot="tree">' +
+      '<rect x="12" y="14" width="136" height="162" rx="10" fill="#eef4fd" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="80" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">質因數樹狀圖</text>' +
+      '<circle cx="80" cy="54" r="13" fill="#2d7ff9"/><text x="80" y="59" text-anchor="middle" font-size="12" font-weight="800" fill="#fff">36</text>' +
+      '<line x1="70" y1="64" x2="50" y2="86" stroke="#5a6a8a" stroke-width="1.8"/>' +
+      '<line x1="90" y1="64" x2="110" y2="86" stroke="#5a6a8a" stroke-width="1.8"/>' +
+      '<circle cx="48" cy="96" r="11" fill="#159a6c"/><text x="48" y="100" text-anchor="middle" font-size="11" font-weight="800" fill="#fff">2</text>' +
+      '<circle cx="112" cy="96" r="12" fill="#fff" stroke="#2d7ff9" stroke-width="2"/><text x="112" y="100" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">18</text>' +
+      '<line x1="104" y1="106" x2="86" y2="128" stroke="#5a6a8a" stroke-width="1.8"/>' +
+      '<line x1="120" y1="106" x2="130" y2="128" stroke="#5a6a8a" stroke-width="1.8"/>' +
+      '<circle cx="84" cy="136" r="10" fill="#159a6c"/><text x="84" y="140" text-anchor="middle" font-size="10.5" font-weight="800" fill="#fff">2</text>' +
+      '<circle cx="130" cy="136" r="10" fill="#e08a00"/><text x="130" y="140" text-anchor="middle" font-size="10.5" font-weight="800" fill="#fff">3²</text>' +
+      '<text x="80" y="166" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">36 = 2² × 3²</text>' +
+      '<circle class="vh-dot" cx="138" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="138" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="add">' +
+      '<rect x="158" y="14" width="170" height="76" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="243" y="35" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">分數加減：先通分</text>' +
+      '<text x="243" y="58" text-anchor="middle" font-size="13" font-weight="700" fill="#22304d">1/2 + 1/3 ＝ 3/6 + 2/6</text>' +
+      '<text x="243" y="78" text-anchor="middle" font-size="12" font-weight="800" fill="#a32418">＝ 5/6（分母不變）</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="div">' +
+      '<rect x="158" y="100" width="170" height="76" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="243" y="121" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">分數除法：乘以倒數</text>' +
+      '<text x="243" y="144" text-anchor="middle" font-size="13" font-weight="700" fill="#22304d">(-3/4) ÷ (9/8)</text>' +
+      '<text x="243" y="164" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">＝ (-3/4) × (8/9) ＝ -2/3</text>' +
+      '<circle class="vh-dot" cx="318" cy="108" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="112" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-math:4'] = {
+  title: '點點看：代數式積木與同類項合併',
+  def: 'tiles',
+  spots: {
+    tiles: ['符號代表數：x 積木與常數積木', '藍色長條代表未知數 x，黃色小方塊代表常數 1。3x + 2 就代表 3 條 x 加上 2 個 1，它們不同類不能直接相加成 5x！'],
+    like: ['同類項合併：係數相加、文字符號不變', '(3x + 2) + (2x + 1) 中，3x 與 2x 合併成 5x，2 與 1 合併成 3，結果是 5x + 3。'],
+    exp: ['去括號與分配律：2(x + 3) = 2x + 6', '括號外面有數字或負號時，每一項都要乘到或變號：-(x - 3) = -x + 3，千萬不能只變第一項。']
+  },
+  svg: '<svg viewBox="0 0 340 190" role="img" aria-label="一元一次式積木圖解">' +
+    '<g class="vh" data-spot="tiles">' +
+      '<rect x="12" y="14" width="316" height="52" rx="10" fill="#eef4fd" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<rect x="24" y="26" width="46" height="26" rx="5" fill="#2d7ff9"/><text x="47" y="44" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">x</text>' +
+      '<rect x="74" y="26" width="46" height="26" rx="5" fill="#2d7ff9"/><text x="97" y="44" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">x</text>' +
+      '<rect x="124" y="26" width="46" height="26" rx="5" fill="#2d7ff9"/><text x="147" y="44" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">x</text>' +
+      '<text x="182" y="45" font-size="16" font-weight="800" fill="#22304d">+</text>' +
+      '<rect x="196" y="28" width="22" height="22" rx="4" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="207" y="44" text-anchor="middle" font-size="12" font-weight="800" fill="#4a3200">1</text>' +
+      '<rect x="222" y="28" width="22" height="22" rx="4" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="233" y="44" text-anchor="middle" font-size="12" font-weight="800" fill="#4a3200">1</text>' +
+      '<text x="276" y="44" text-anchor="middle" font-size="13" font-weight="800" fill="#20509e">= 3x + 2</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="like">' +
+      '<rect x="12" y="78" width="154" height="98" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="89" y="100" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">同類項才能合併</text>' +
+      '<text x="89" y="124" text-anchor="middle" font-size="12.5" font-weight="700" fill="#22304d">3x + 2x ＝ 5x</text>' +
+      '<text x="89" y="146" text-anchor="middle" font-size="12.5" font-weight="700" fill="#22304d">2 + 1 ＝ 3</text>' +
+      '<text x="89" y="166" text-anchor="middle" font-size="11" font-weight="700" fill="#a32418">5x + 3 不可再合！</text>' +
+      '<circle class="vh-dot" cx="156" cy="86" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="156" y="90" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="exp">' +
+      '<rect x="174" y="78" width="154" height="98" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="251" y="100" text-anchor="middle" font-size="12" font-weight="800" fill="#a32418">去括號兩大陷阱</text>' +
+      '<text x="251" y="124" text-anchor="middle" font-size="12" font-weight="700" fill="#22304d">2(x + 3) = 2x + 6</text>' +
+      '<text x="251" y="146" text-anchor="middle" font-size="12" font-weight="700" fill="#22304d">-(x - 3) = -x + 3</text>' +
+      '<text x="251" y="166" text-anchor="middle" font-size="11" fill="#5a6a8a">每一項都要乘或變號</text>' +
+      '<circle class="vh-dot" cx="318" cy="86" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="90" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-math:5'] = {
+  title: '點點看：等量公理天平與移項法則',
+  def: 'scale',
+  spots: {
+    scale: ['天平平衡：等號兩邊做相同運算仍相等', '2x + 3 = 11 就像天平兩端一樣重。兩邊同時減 3，天平依然平衡，變成 2x = 8。'],
+    move: ['移項法則：過等號要變號', '把 +3 從左邊移到右邊變成 -3（2x = 11 - 3 = 8）；把乘 2 移到右邊變成除以 2（x = 8 ÷ 2 = 4）。'],
+    word: ['應用問題四步驟：設→列→解→驗', '先設未知數 x，依題意列出等式，解出 x 後一定要代回原題檢查是否合理（如人數不能是負數或小數）。']
+  },
+  svg: '<svg viewBox="0 0 340 190" role="img" aria-label="一元一次方程式天平圖解">' +
+    '<g class="vh" data-spot="scale">' +
+      '<polygon points="170,118 154,142 186,142" fill="#5a6a8a"/>' +
+      '<line x1="46" y1="114" x2="294" y2="114" stroke="#22304d" stroke-width="4" stroke-linecap="round"/>' +
+      '<rect x="48" y="68" width="96" height="42" rx="8" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="96" y="94" text-anchor="middle" font-size="15" font-weight="800" fill="#20509e">2x + 3</text>' +
+      '<rect x="196" y="68" width="96" height="42" rx="8" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="244" y="94" text-anchor="middle" font-size="15" font-weight="800" fill="#8a4d00">11</text>' +
+      '<text x="170" y="94" text-anchor="middle" font-size="18" font-weight="900" fill="#22304d">＝</text>' +
+      '<circle class="vh-dot" cx="170" cy="54" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="170" y="58" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="move">' +
+      '<path d="M114 64 Q170 22 226 64" fill="none" stroke="#d6455b" stroke-width="2.2" stroke-dasharray="4 3"/>' +
+      '<polygon points="222,66 230,66 227,58" fill="#d6455b"/>' +
+      '<rect x="108" y="14" width="124" height="24" rx="6" fill="#ffe4e6" stroke="#d6455b" stroke-width="1.5"/>' +
+      '<text x="170" y="30" text-anchor="middle" font-size="11.5" font-weight="800" fill="#a32418">+3 移項變 -3 → x = 4</text>' +
+      '<circle class="vh-dot" cx="244" cy="26" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="244" y="30" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="word">' +
+      '<rect x="16" y="150" width="308" height="30" rx="8" fill="#d1fae5" stroke="#159a6c" stroke-width="1.8"/>' +
+      '<text x="170" y="169" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">應用題：1.設 x → 2.列等式 → 3.解 x → 4.驗算合理性</text>' +
+      '<circle class="vh-dot" cx="314" cy="165" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="314" y="169" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-math:6'] = {
+  title: '點點看：二元一次聯立方程式兩大解法',
+  def: 'elim',
+  spots: {
+    sub: ['代入消去法：把一個未知數換成另一個', '當某式已寫成 y = 2x + 1 的形式時，直接把 (2x + 1) 代入另一式的 y，消去 y 後就能先解出 x。'],
+    elim: ['加減消去法：對齊係數相加或相減', '將兩式的 x、y 係數變成相同或相反數，例如 x + y = 7 與 x - y = 3，兩式相加立刻消去 y，得 2x = 10 → x = 5。'],
+    sol: ['解的意義：同時滿足兩條方程式的 (x, y)', '聯立方程式通常有一組唯一解 (x, y)；若化簡後出現 0 = 5 則無解，出現 0 = 0 則有無限多組解。']
+  },
+  svg: '<svg viewBox="0 0 340 190" role="img" aria-label="聯立方程式解法圖解">' +
+    '<g class="vh" data-spot="sub">' +
+      '<rect x="12" y="14" width="152" height="114" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="88" y="35" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">① 代入消去法</text>' +
+      '<text x="88" y="58" text-anchor="middle" font-size="12" font-weight="700" fill="#22304d">y = 2x + 1</text>' +
+      '<text x="88" y="80" text-anchor="middle" font-size="12" font-weight="700" fill="#22304d">x + y = 7</text>' +
+      '<path d="M88 62 L88 68" stroke="#d6455b" stroke-width="2"/>' +
+      '<rect x="22" y="92" width="132" height="26" rx="6" fill="#fff"/>' +
+      '<text x="88" y="109" text-anchor="middle" font-size="11" font-weight="800" fill="#d6455b">x + (2x+1) = 7</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="elim">' +
+      '<rect x="176" y="14" width="152" height="114" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="252" y="35" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">② 加減消去法</text>' +
+      '<text x="252" y="58" text-anchor="middle" font-size="12" font-weight="700" fill="#22304d">x + y = 7</text>' +
+      '<text x="252" y="76" text-anchor="middle" font-size="12" font-weight="700" fill="#22304d">+) x - y = 3</text>' +
+      '<line x1="200" y1="84" x2="304" y2="84" stroke="#22304d" stroke-width="1.8"/>' +
+      '<text x="252" y="106" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0d5c42">2x = 10 → x = 5</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="sol">' +
+      '<rect x="12" y="140" width="316" height="38" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="170" y="163" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">解 (x, y) 必須同時代入兩式都成立！（記得驗算）</text>' +
+      '<circle class="vh-dot" cx="318" cy="159" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="163" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-math:7'] = {
+  title: '點點看：直角坐標平面與二元一次圖形',
+  def: 'quad',
+  spots: {
+    quad: ['四個象限與坐標正負號', 'x 軸右正左負、y 軸上正下負。第一象限 (+,+)、第二象限 (-,+)、第三象限 (-,-)、第四象限 (+,-)；軸上的點不屬於任何象限。'],
+    origin: ['原點 O(0, 0) 與坐標寫法 (x, y)', '先寫橫坐標 x（左右位置），再寫縱坐標 y（上下位置），兩者順序不可對調。'],
+    line: ['二元一次方程式的圖形是一條直線', '例如 y = 2x - 2，只要找出與兩軸交點 (1, 0) 和 (0, -2) 兩點連線，就能畫出整條直線。']
+  },
+  svg: '<svg viewBox="0 0 340 205" role="img" aria-label="直角坐標平面圖解">' +
+    '<g class="vh" data-spot="quad">' +
+      '<rect x="170" y="14" width="130" height="82" fill="#dbeafe" opacity="0.45"/>' +
+      '<rect x="40" y="14" width="130" height="82" fill="#fff3d6" opacity="0.45"/>' +
+      '<rect x="40" y="96" width="130" height="82" fill="#ede9fe" opacity="0.45"/>' +
+      '<rect x="170" y="96" width="130" height="82" fill="#d1fae5" opacity="0.45"/>' +
+      '<text x="235" y="46" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">第一象限 (+, +)</text>' +
+      '<text x="105" y="46" text-anchor="middle" font-size="12.5" font-weight="800" fill="#8a4d00">第二象限 (-, +)</text>' +
+      '<text x="105" y="152" text-anchor="middle" font-size="12.5" font-weight="800" fill="#4b2f8a">第三象限 (-, -)</text>' +
+      '<text x="235" y="152" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0d5c42">第四象限 (+, -)</text>' +
+      '<circle class="vh-dot" cx="292" cy="26" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="292" y="30" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<line x1="34" y1="96" x2="308" y2="96" stroke="#22304d" stroke-width="2"/>' +
+    '<polygon points="306,91 316,96 306,101" fill="#22304d"/>' +
+    '<text x="324" y="100" font-size="12" font-weight="800" fill="#22304d">x</text>' +
+    '<line x1="170" y1="184" x2="170" y2="16" stroke="#22304d" stroke-width="2"/>' +
+    '<polygon points="165,18 170,8 175,18" fill="#22304d"/>' +
+    '<text x="178" y="16" font-size="12" font-weight="800" fill="#22304d">y</text>' +
+    '<g class="vh" data-spot="origin">' +
+      '<circle cx="170" cy="96" r="5.5" fill="#22304d"/>' +
+      '<text x="154" y="88" text-anchor="end" font-size="11" font-weight="800" fill="#22304d">O(0,0)</text>' +
+      '<circle class="vh-dot" cx="148" cy="108" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="148" y="112" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="line">' +
+      '<line x1="140" y1="178" x2="240" y2="38" stroke="#d6455b" stroke-width="2.8"/>' +
+      '<circle cx="198" cy="96" r="4.5" fill="#d6455b"/>' +
+      '<circle cx="170" cy="136" r="4.5" fill="#d6455b"/>' +
+      '<text x="246" y="68" font-size="11.5" font-weight="800" fill="#a32418">y = 2x - 2</text>' +
+      '<text x="208" y="112" font-size="10.5" font-weight="700" fill="#a32418">(1, 0)</text>' +
+      '<text x="176" y="138" font-size="10.5" font-weight="700" fill="#a32418">(0, -2)</text>' +
+      '<circle class="vh-dot" cx="246" cy="84" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="246" y="88" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-math:8'] = {
+  title: '點點看：比例式外項積與連比對齊',
+  def: 'prop',
+  spots: {
+    prop: ['比例式：內項乘積 ＝ 外項乘積', '若 a : b = c : d，則 b × c = a × d。例如 2 : 3 = 6 : x，可得 2x = 18，解出 x = 9。'],
+    chain: ['連比計算：把重複項換成最小公倍數', '已知 x : y = 2 : 3、y : z = 4 : 5，重複的是 y（3 和 4 的最小公倍數是 12），上下各乘 4 與 3，得連比 x : y : z = 8 : 12 : 15。'],
+    dir: ['正比 vs 反比關係', '正比：y = kx（商固定，圖形為過原點的直線）；反比：xy = k（乘積固定，如距離固定時速率與時間成反比）。']
+  },
+  svg: '<svg viewBox="0 0 340 190" role="img" aria-label="比例與連比圖解">' +
+    '<g class="vh" data-spot="prop">' +
+      '<rect x="12" y="14" width="316" height="68" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="170" y="36" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">比例式：a : b ＝ c : d</text>' +
+      '<text x="170" y="62" text-anchor="middle" font-size="16" font-weight="800" fill="#22304d">a  :  b  ＝  c  :  d</text>' +
+      '<path d="M138 66 Q170 78 202 66" fill="none" stroke="#159a6c" stroke-width="2"/>' +
+      '<path d="M98 66 Q170 86 242 66" fill="none" stroke="#d6455b" stroke-width="2"/>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="chain">' +
+      '<rect x="12" y="92" width="178" height="86" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="101" y="112" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">連比對齊（LCM = 12）</text>' +
+      '<text x="101" y="132" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">x : y = 2 : 3  (×4)</text>' +
+      '<text x="101" y="149" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">y : z = 4 : 5  (×3)</text>' +
+      '<text x="101" y="169" text-anchor="middle" font-size="12" font-weight="800" fill="#a32418">→ 8 : 12 : 15</text>' +
+      '<circle class="vh-dot" cx="180" cy="100" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="180" y="104" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="dir">' +
+      '<rect x="198" y="92" width="130" height="86" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="263" y="112" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">正比 vs 反比</text>' +
+      '<text x="263" y="135" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">正比：y = kx</text>' +
+      '<text x="263" y="154" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">反比：xy = k</text>' +
+      '<text x="263" y="170" text-anchor="middle" font-size="10.5" fill="#5a6a8a">(k ≠ 0)</text>' +
+      '<circle class="vh-dot" cx="318" cy="100" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="104" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-math:9'] = {
+  title: '點點看：一元一次不等式與數線畫法',
+  def: 'open',
+  spots: {
+    open: ['空心圈 ○：不包含端點（> 或 <）', 'x > -1 表示比 -1 大的所有數，不包含 -1 本身，所以在 -1 上方畫空心圈 ○，並向右畫出射線。'],
+    closed: ['實心點 ●：包含端點（≥ 或 ≤）', 'x ≤ 3 表示小於或等於 3 的所有數，包含 3 本身，所以在 3 上方畫實心點 ●，並向左畫出射線。'],
+    flip: ['關鍵陷阱：同乘或同除負數要變號！', '例如 -2x < 6，兩邊同時除以 -2 時，不等號方向必須反轉，變成 x > -3。']
+  },
+  svg: '<svg viewBox="0 0 340 190" role="img" aria-label="不等式數線圖解">' +
+    '<g class="vh" data-spot="open">' +
+      '<line x1="24" y1="50" x2="314" y2="50" stroke="#22304d" stroke-width="2"/>' +
+      '<polygon points="312,45 322,50 312,55" fill="#22304d"/>' +
+      '<line x1="110" y1="34" x2="290" y2="34" stroke="#2d7ff9" stroke-width="4"/>' +
+      '<polygon points="288,28 298,34 288,40" fill="#2d7ff9"/>' +
+      '<line x1="110" y1="34" x2="110" y2="50" stroke="#2d7ff9" stroke-width="2.5"/>' +
+      '<circle cx="110" cy="34" r="5.5" fill="#fff" stroke="#2d7ff9" stroke-width="2.5"/>' +
+      '<text x="110" y="68" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">-1</text>' +
+      '<text x="210" y="25" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">x &gt; -1（空心不含 -1）</text>' +
+      '<circle class="vh-dot" cx="24" cy="26" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="24" y="30" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="closed">' +
+      '<line x1="24" y1="114" x2="314" y2="114" stroke="#22304d" stroke-width="2"/>' +
+      '<polygon points="312,109 322,114 312,119" fill="#22304d"/>' +
+      '<line x1="44" y1="98" x2="236" y2="98" stroke="#159a6c" stroke-width="4"/>' +
+      '<polygon points="46,92 36,98 46,104" fill="#159a6c"/>' +
+      '<line x1="236" y1="98" x2="236" y2="114" stroke="#159a6c" stroke-width="2.5"/>' +
+      '<circle cx="236" cy="98" r="5.5" fill="#159a6c"/>' +
+      '<text x="236" y="132" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">3</text>' +
+      '<text x="138" y="89" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">x ≤ 3（實心包含 3）</text>' +
+      '<circle class="vh-dot" cx="314" cy="90" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="314" y="94" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="flip">' +
+      '<rect x="14" y="144" width="312" height="36" rx="9" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="170" y="166" text-anchor="middle" font-size="12" font-weight="800" fill="#a32418">注意：-2x &lt; 6 同除 (-2) → x &gt; -3（方向反轉！）</text>' +
+      '<circle class="vh-dot" cx="316" cy="162" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="316" y="166" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-math:10'] = {
+  title: '點點看：統計圖表與三大集中趨勢量數',
+  def: 'stat',
+  spots: {
+    hist: ['長條圖 vs 直方圖：看資料是否連續', '長條圖用來比較不同類別，長條間有空隙；直方圖用來表示連續數值分組（如身高、成績），長條緊密相連。'],
+    line: ['折線圖：看隨時間變化的趨勢', '把各時間點的數值用線段連起來，能一眼看出成長、下降或波動的幅度。'],
+    stat: ['平均數、中位數、眾數的差別', '平均數 = 總和 ÷ 個數（易受極端值影響）；中位數 = 排好順序後正中間的數；眾數 = 出現次數最多的數。']
+  },
+  svg: '<svg viewBox="0 0 340 190" role="img" aria-label="統計圖表與資料分析圖解">' +
+    '<g class="vh" data-spot="hist">' +
+      '<rect x="12" y="14" width="152" height="104" rx="10" fill="#eef4fd" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="88" y="33" text-anchor="middle" font-size="11.5" font-weight="800" fill="#20509e">直方圖（緊密相連）</text>' +
+      '<line x1="28" y1="102" x2="148" y2="102" stroke="#22304d" stroke-width="1.8"/>' +
+      '<rect x="36" y="74" width="24" height="28" fill="#93c5fd" stroke="#2d7ff9" stroke-width="1.5"/>' +
+      '<rect x="60" y="52" width="24" height="50" fill="#60a5fa" stroke="#2d7ff9" stroke-width="1.5"/>' +
+      '<rect x="84" y="44" width="24" height="58" fill="#2d7ff9" stroke="#20509e" stroke-width="1.5"/>' +
+      '<rect x="108" y="66" width="24" height="36" fill="#93c5fd" stroke="#2d7ff9" stroke-width="1.5"/>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="line">' +
+      '<rect x="176" y="14" width="152" height="104" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="252" y="33" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0d5c42">折線圖（看變化趨勢）</text>' +
+      '<line x1="192" y1="102" x2="312" y2="102" stroke="#22304d" stroke-width="1.8"/>' +
+      '<polyline points="198,90 226,70 254,80 282,48 308,56" fill="none" stroke="#159a6c" stroke-width="2.5"/>' +
+      '<circle cx="198" cy="90" r="3.5" fill="#0d5c42"/>' +
+      '<circle cx="226" cy="70" r="3.5" fill="#0d5c42"/>' +
+      '<circle cx="254" cy="80" r="3.5" fill="#0d5c42"/>' +
+      '<circle cx="282" cy="48" r="3.5" fill="#0d5c42"/>' +
+      '<circle cx="308" cy="56" r="3.5" fill="#0d5c42"/>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="stat">' +
+      '<rect x="12" y="128" width="316" height="50" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="170" y="148" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">資料：2, 4, 5, 5, 9  (總和25, 共5筆)</text>' +
+      '<text x="170" y="168" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">平均數 = 5 ｜ 中位數 = 5 ｜ 眾數 = 5</text>' +
+      '<circle class="vh-dot" cx="318" cy="136" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="140" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g7-math:11'] = {
+  title: '點點看：線對稱圖形與立體三視圖',
+  def: 'sym',
+  spots: {
+    sym: ['線對稱圖形：對稱軸垂直平分對稱點連線', '沿虛線對稱軸對折會完全重合。對稱點到對稱軸的距離相等，且對稱軸垂直平分兩對稱點的連線段（中垂線性質）。'],
+    front: ['前視圖與右視圖：從正面與右側面水平看', '4 塊正方體堆成的 L 型積木，從前面看底層 2 格、左邊高 2 格（共 3 格）；從右邊看只看到高 2 格的 1 欄（共 2 格）。'],
+    top: ['上視圖：從正上方往下俯視', '從正上方往下看底層占了左右 2 格，所以上視圖是橫排 2 個正方形。']
+  },
+  svg: '<svg viewBox="0 0 340 195" role="img" aria-label="線對稱與三視圖圖解">' +
+    '<g class="vh" data-spot="sym">' +
+      '<rect x="12" y="14" width="136" height="166" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="80" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#a32418">線對稱性質</text>' +
+      '<polygon points="80,48 34,136 126,136" fill="#fff" stroke="#d6455b" stroke-width="2.2"/>' +
+      '<line x1="80" y1="42" x2="80" y2="148" stroke="#22304d" stroke-width="2" stroke-dasharray="5 3"/>' +
+      '<line x1="48" y1="110" x2="112" y2="110" stroke="#2d7ff9" stroke-width="1.8"/>' +
+      '<circle cx="48" cy="110" r="3.5" fill="#2d7ff9"/><circle cx="112" cy="110" r="3.5" fill="#2d7ff9"/>' +
+      '<text x="80" y="166" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">對稱軸＝中垂線</text>' +
+      '<circle class="vh-dot" cx="138" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="138" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="front">' +
+      '<rect x="158" y="14" width="170" height="86" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="243" y="33" text-anchor="middle" font-size="11.5" font-weight="800" fill="#20509e">前視圖 &amp; 右視圖（L型積木）</text>' +
+      '<rect x="182" y="44" width="20" height="20" fill="#2d7ff9" stroke="#fff" stroke-width="1.5"/>' +
+      '<rect x="182" y="64" width="20" height="20" fill="#2d7ff9" stroke="#fff" stroke-width="1.5"/>' +
+      '<rect x="202" y="64" width="20" height="20" fill="#2d7ff9" stroke="#fff" stroke-width="1.5"/>' +
+      '<text x="202" y="94" text-anchor="middle" font-size="10.5" font-weight="700" fill="#20509e">前視</text>' +
+      '<rect x="272" y="44" width="20" height="20" fill="#159a6c" stroke="#fff" stroke-width="1.5"/>' +
+      '<rect x="272" y="64" width="20" height="20" fill="#159a6c" stroke="#fff" stroke-width="1.5"/>' +
+      '<text x="282" y="94" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0d5c42">右視</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="top">' +
+      '<rect x="158" y="108" width="170" height="72" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="243" y="128" text-anchor="middle" font-size="11.5" font-weight="800" fill="#8a4d00">上視圖（從正上方俯視）</text>' +
+      '<rect x="223" y="138" width="20" height="20" fill="#e08a00" stroke="#fff" stroke-width="1.5"/>' +
+      '<rect x="243" y="138" width="20" height="20" fill="#e08a00" stroke="#fff" stroke-width="1.5"/>' +
+      '<circle class="vh-dot" cx="318" cy="116" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="120" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
