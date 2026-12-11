@@ -493,3 +493,467 @@ window.UNIT_DATA8.phy = [
     ]
   }
 ];
+
+
+window.VISUALS = window.VISUALS || {};
+
+window.VISUALS['g8-phy:0'] = {
+  title: '點點看：天平測量、估計值與密度 D ＝ M / V',
+  def: 'dens',
+  spots: {
+    bal: ['上皿天平：左物右砝碼，必含一位估計值', '測量長度、質量時，讀數須記到「最小刻度的下一位（估計值）」。天平歸零後左盤放物體、右盤放砝碼，在無重力太空無法使用。'],
+    dens: ['密度公式：D ＝ M / V（物質的特性，與大小無關）', '同種純物質密度固定（水 ＝ 1 g/cm³），將鐵塊切半，質量和體積各減半，密度不變！'],
+    mv: ['M-V 關係圖：斜率越大，密度越大', '質量（M）與體積（V）成正比，通過原點的直線越陡（越靠近 M 軸），代表該物質密度越大。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="天平與密度圖解">' +
+    '<g class="vh" data-spot="bal">' +
+      '<rect x="12" y="14" width="150" height="96" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="87" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">天平（左物右砝碼）</text>' +
+      '<line x1="36" y1="68" x2="138" y2="68" stroke="#22304d" stroke-width="2.5"/>' +
+      '<polygon points="87,68 79,86 95,86" fill="#64748b"/>' +
+      '<rect x="34" y="50" width="22" height="16" fill="#2d7ff9"/><text x="45" y="62" text-anchor="middle" font-size="9.5" fill="#fff">物</text>' +
+      '<rect x="116" y="52" width="18" height="14" fill="#e08a00"/><text x="125" y="63" text-anchor="middle" font-size="9" fill="#fff">砝</text>' +
+      '<text x="87" y="102" text-anchor="middle" font-size="10.5" fill="#5a6a8a">讀數＝準確值＋1位估計值</text>' +
+      '<circle class="vh-dot" cx="152" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="152" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="mv">' +
+      '<rect x="174" y="14" width="154" height="96" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<line x1="200" y1="94" x2="310" y2="94" stroke="#64748b" stroke-width="1.5"/>' +
+      '<line x1="200" y1="28" x2="200" y2="94" stroke="#64748b" stroke-width="1.5"/>' +
+      '<text x="192" y="34" font-size="10" fill="#5a6a8a">M</text><text x="312" y="98" font-size="10" fill="#5a6a8a">V</text>' +
+      '<line x1="200" y1="94" x2="252" y2="34" stroke="#d6455b" stroke-width="2.5"/>' +
+      '<text x="268" y="42" font-size="10.5" font-weight="800" fill="#a32418">D 大</text>' +
+      '<line x1="200" y1="94" x2="300" y2="62" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="288" y="80" font-size="10.5" font-weight="800" fill="#0d5c42">D 小</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="dens">' +
+      '<rect x="12" y="122" width="316" height="62" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="170" y="145" text-anchor="middle" font-size="13" font-weight="800" fill="#8a4d00">密度公式：D ＝ M / V（單位：g/cm³）</text>' +
+      '<text x="170" y="168" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">水＝1.0 ｜ 冰＝0.92 ｜ 同一純物質切半，密度不變</text>' +
+      '<circle class="vh-dot" cx="318" cy="130" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="134" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g8-phy:1'] = {
+  title: '點點看：物質分類、空氣成分與水溶液濃度',
+  def: 'pure',
+  spots: {
+    pure: ['純物質（有固定熔沸點）vs 混合物（無固定熔沸點）', '純物質包含「元素」（單一種原子，如 O₂、Fe）與「化合物」（固定比例化合，如 H₂O、CO₂）；空氣、糖水則是混合物。'],
+    air: ['乾燥空氣組成：氮氣 78% ＞ 氧氣 21% ＞ 氬氣 0.9%', '氮氣（N₂）最穩定，常用於食品防腐包裝；氧氣（O₂）具助燃性；二氧化碳（CO₂）佔約 0.04%，使澄清石灰水變混濁。'],
+    sol: ['重量百分濃度 P% ＝ (溶質重 / 溶液總重) × 100%', '溶液總重 ＝ 溶質重 ＋ 溶劑重！溫度升高，固體溶解度大多增加，但氣體溶解度反而降低。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="物質分類空氣與水溶液圖解">' +
+    '<g class="vh" data-spot="pure">' +
+      '<rect x="12" y="14" width="152" height="102" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">物質分類</text>' +
+      '<text x="88" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">純物質：固定熔沸點</text>' +
+      '<text x="88" y="74" text-anchor="middle" font-size="10.5" fill="#20509e">（元素 O₂ / 化合物 H₂O）</text>' +
+      '<text x="88" y="98" text-anchor="middle" font-size="11" font-weight="700" fill="#5a6a8a">混合物：無固定熔沸點</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="air">' +
+      '<rect x="176" y="14" width="152" height="102" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="252" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0d5c42">空氣成分比例</text>' +
+      '<rect x="190" y="48" width="96" height="18" fill="#2d7ff9"/><text x="238" y="61" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">N₂ 78%</text>' +
+      '<rect x="286" y="48" width="26" height="18" fill="#159a6c"/><text x="299" y="61" text-anchor="middle" font-size="9" font-weight="700" fill="#fff">O₂</text>' +
+      '<text x="252" y="84" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">O₂ 21% ・ Ar 0.9%</text>' +
+      '<text x="252" y="102" text-anchor="middle" font-size="10" fill="#5a6a8a">CO₂ 使石灰水混濁</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="sol">' +
+      '<rect x="12" y="126" width="316" height="58" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="170" y="147" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">濃度：P% ＝ [ 溶質 / (溶質＋溶劑) ] × 100%</text>' +
+      '<text x="170" y="168" text-anchor="middle" font-size="11" fill="#5a6a8a">飽和溶液降溫常析出晶體；氣體溶解度高溫低、低溫高</text>' +
+      '<circle class="vh-dot" cx="318" cy="134" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="138" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g8-phy:2'] = {
+  title: '點點看：橫波構造與聲音三要素',
+  def: 'wave',
+  spots: {
+    wave: ['波長 λ、波峰、波谷與波速公式 v ＝ f · λ', '相鄰兩波峰（或波谷）的距離叫「波長 λ」；波只傳遞能量，不傳遞介質！每秒振動次數叫「頻率 f（Hz）」，週期 T ＝ 1 / f。'],
+    amp: ['振幅 A 決定「響度」（單位：分貝 dB）', '從平衡位置到波峰（或波谷）的垂直高度叫「振幅」。振幅越大，聲音越響亮，傳遞能量越多。'],
+    pitch: ['頻率 f 決定「音調」・波形決定「音色」', '振動越快、頻率越高，音調越高（人耳聽覺範圍 20～20000 Hz，超過 20000 Hz 稱超音波）。聲速只與介質種類及溫度有關：固＞液＞氣。']
+  },
+  svg: '<svg viewBox="0 0 340 200" role="img" aria-label="波動波長振幅與聲音三要素圖解">' +
+    '<line x1="20" y1="74" x2="320" y2="74" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 3"/>' +
+    '<path d="M 28,74 Q 63,18 98,74 T 168,74 T 238,74 T 308,74" fill="none" stroke="#2d7ff9" stroke-width="3"/>' +
+    '<g class="vh" data-spot="wave">' +
+      '<line x1="63" y1="36" x2="203" y2="36" stroke="#d6455b" stroke-width="2"/>' +
+      '<circle cx="63" cy="46" r="4" fill="#d6455b"/><circle cx="203" cy="46" r="4" fill="#d6455b"/>' +
+      '<rect x="108" y="14" width="50" height="20" rx="5" fill="#ffe4e6" stroke="#d6455b" stroke-width="1.5"/>' +
+      '<text x="133" y="28" text-anchor="middle" font-size="11" font-weight="800" fill="#a32418">波長 λ</text>' +
+      '<circle class="vh-dot" cx="166" cy="20" r="8" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="166" y="24" text-anchor="middle" font-size="10.5" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="amp">' +
+      '<line x1="273" y1="74" x2="273" y2="102" stroke="#159a6c" stroke-width="2.5"/>' +
+      '<rect x="242" y="106" width="66" height="22" rx="5" fill="#d1fae5" stroke="#159a6c" stroke-width="1.5"/>' +
+      '<text x="275" y="121" text-anchor="middle" font-size="11" font-weight="800" fill="#0d5c42">振幅 → 響度</text>' +
+      '<circle class="vh-dot" cx="316" cy="112" r="8" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="316" y="116" text-anchor="middle" font-size="10.5" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="pitch">' +
+      '<rect x="12" y="138" width="316" height="50" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="170" y="158" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">聲音三要素：響度(振幅) ・ 音調(頻率) ・ 音色(波形)</text>' +
+      '<text x="170" y="176" text-anchor="middle" font-size="10.5" fill="#22304d">波速 v ＝ f × λ ｜ 聲速：固體 ＞ 液體 ＞ 氣體（溫度越高越快）</text>' +
+      '<circle class="vh-dot" cx="318" cy="144" r="8" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="148" text-anchor="middle" font-size="10.5" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g8-phy:3'] = {
+  title: '點點看：凸透鏡成像光路與成像規律',
+  def: 'rays',
+  spots: {
+    rays: ['兩條必畫光線：平行光過焦點 F・過鏡心不偏折', '從物體頂端畫兩條光線：(1) 平行主軸的光折射後通過另一側焦點 F；(2) 通過透鏡中心 O 的光直線前進，兩線交會處即為像！'],
+    real: ['物體在焦點 F 外（d ＞ F）：成「倒立實像」', '2F 外：縮小倒立實像（照相機）；2F 上：等大倒立實像；F 與 2F 間：放大倒立實像（投影機）。實像可用紙屏承接。'],
+    virt: ['物體在焦點 F 內（d ＜ F）：成「正立放大虛像」', '光線折射後發散，往反方向延長交會，在同側形成正立放大虛像（放大鏡），只能用眼睛看，不能成像於紙屏。']
+  },
+  svg: '<svg viewBox="0 0 340 200" role="img" aria-label="凸透鏡成像光路圖解">' +
+    '<line x1="16" y1="86" x2="324" y2="86" stroke="#94a3b8" stroke-width="1.5"/>' +
+    '<ellipse cx="170" cy="86" rx="10" ry="62" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+    '<circle cx="115" cy="86" r="3.5" fill="#22304d"/><text x="115" y="102" text-anchor="middle" font-size="10.5" fill="#5a6a8a">F</text>' +
+    '<circle cx="60" cy="86" r="3.5" fill="#22304d"/><text x="60" y="102" text-anchor="middle" font-size="10.5" fill="#5a6a8a">2F</text>' +
+    '<circle cx="225" cy="86" r="3.5" fill="#22304d"/><text x="225" y="102" text-anchor="middle" font-size="10.5" fill="#5a6a8a">F’</text>' +
+    '<circle cx="280" cy="86" r="3.5" fill="#22304d"/><text x="280" y="102" text-anchor="middle" font-size="10.5" fill="#5a6a8a">2F’</text>' +
+    '<line x1="82" y1="86" x2="82" y2="46" stroke="#159a6c" stroke-width="3"/>' +
+    '<polygon points="82,42 78,50 86,50" fill="#159a6c"/>' +
+    '<g class="vh" data-spot="rays">' +
+      '<polyline points="82,46 170,46 286,120" fill="none" stroke="#d6455b" stroke-width="2"/>' +
+      '<line x1="82" y1="46" x2="286" y2="120" stroke="#e08a00" stroke-width="2"/>' +
+      '<circle class="vh-dot" cx="170" cy="24" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="170" y="28" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="real">' +
+      '<line x1="258" y1="86" x2="258" y2="112" stroke="#7c3aed" stroke-width="3"/>' +
+      '<rect x="12" y="138" width="152" height="50" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>' +
+      '<text x="88" y="158" text-anchor="middle" font-size="11.5" font-weight="800" fill="#5b21b6">d ＞ F：倒立實像</text>' +
+      '<text x="88" y="176" text-anchor="middle" font-size="10.5" fill="#22304d">照相機(縮小) / 投影機(放大)</text>' +
+      '<circle class="vh-dot" cx="154" cy="144" r="8" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="148" text-anchor="middle" font-size="10.5" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="virt">' +
+      '<rect x="176" y="138" width="152" height="50" rx="8" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="252" y="158" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0d5c42">d ＜ F：正立放大虛像</text>' +
+      '<text x="252" y="176" text-anchor="middle" font-size="10.5" fill="#22304d">放大鏡（同側・不可呈紙屏）</text>' +
+      '<circle class="vh-dot" cx="318" cy="144" r="8" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="148" text-anchor="middle" font-size="10.5" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g8-phy:4'] = {
+  title: '點點看：加熱溫度曲線、比熱 H ＝ msΔT 與熱傳播',
+  def: 'curve',
+  spots: {
+    curve: ['加熱曲線：斜線升溫，水平線「狀態變化」', '斜線段（固、液、氣升溫）適用 H ＝ m · s · ΔT；水平線段（熔化 0℃、沸騰 100℃）雖然持續吸熱，但溫度維持不變！'],
+    spec: ['比熱 s：每克物質升溫 1℃ 所需熱量', '水的比熱最大（1 cal/g·℃），難熱也難冷，故沿海溫差比內陸小。熱平衡時：高溫放熱 ＝ 低溫吸熱（無熱散失）。'],
+    trans: ['熱傳播三方式：傳導・對流・輻射', '傳導（固體為主，金屬最快）、對流（流體熱升冷降）、輻射（不需介質，真空也能傳熱，如太陽熱能）。']
+  },
+  svg: '<svg viewBox="0 0 340 200" role="img" aria-label="加熱溫度曲線與熱傳播圖解">' +
+    '<g class="vh" data-spot="curve">' +
+      '<line x1="36" y1="130" x2="180" y2="130" stroke="#64748b" stroke-width="2"/>' +
+      '<line x1="36" y1="20" x2="36" y2="130" stroke="#64748b" stroke-width="2"/>' +
+      '<text x="22" y="28" font-size="10" fill="#5a6a8a">T℃</text><text x="176" y="144" font-size="10" fill="#5a6a8a">時間</text>' +
+      '<polyline points="36,120 62,96 96,96 130,44 168,44" fill="none" stroke="#d6455b" stroke-width="3"/>' +
+      '<text x="79" y="90" text-anchor="middle" font-size="10" font-weight="700" fill="#a32418">熔化</text>' +
+      '<text x="149" y="38" text-anchor="middle" font-size="10" font-weight="700" fill="#a32418">沸騰</text>' +
+      '<text x="108" y="158" text-anchor="middle" font-size="11" font-weight="800" fill="#a32418">水平線：吸熱但溫度不變</text>' +
+      '<circle class="vh-dot" cx="164" cy="24" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="164" y="28" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="spec">' +
+      '<rect x="194" y="16" width="134" height="76" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="261" y="38" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">比熱與熱平衡</text>' +
+      '<text x="261" y="58" text-anchor="middle" font-size="11.5" font-weight="800" fill="#22304d">H ＝ m · s · ΔT</text>' +
+      '<text x="261" y="78" text-anchor="middle" font-size="10.5" fill="#5a6a8a">水 s＝1（吸放熱最多）</text>' +
+      '<circle class="vh-dot" cx="318" cy="24" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="28" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="trans">' +
+      '<rect x="194" y="102" width="134" height="84" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="261" y="124" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">熱傳播三途徑</text>' +
+      '<text x="261" y="144" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">傳導（固體）</text>' +
+      '<text x="261" y="160" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">對流（液／氣）</text>' +
+      '<text x="261" y="176" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0d5c42">輻射（可經真空）</text>' +
+      '<circle class="vh-dot" cx="318" cy="110" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="114" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g8-phy:5'] = {
+  title: '點點看：原子結構模型與週期表分族',
+  def: 'atom',
+  spots: {
+    atom: ['原子結構：原子核（質子＋中子）與核外電子', '質子（p⁺，帶正電）與中子（n⁰，不帶電）擠在極小的原子核內；電子（e⁻，帶負電）在核外運動。電中性原子：質子數 ＝ 電子數。'],
+    mass: ['原子序 ＝ 質子數 ｜ 質量數 ＝ 質子數 ＋ 中子數', '決定元素種類的是「質子數（原子序）」！質子數相同、中子數不同的原子稱為「同位素」（如 ¹²C 與 ¹⁴C）。'],
+    table: ['週期表：同「族」（直行）化學性質相似', '第 1 族鹼金屬（Li, Na, K 遇水劇烈反應放 H₂）；第 2 族鹼土金屬；第 17 族鹵素；第 18 族鈍氣（He, Ne, Ar 極穩定）。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="原子結構與週期表圖解">' +
+    '<g class="vh" data-spot="atom">' +
+      '<ellipse cx="86" cy="84" rx="64" ry="26" fill="none" stroke="#93c5fd" stroke-width="1.8" transform="rotate(-25 86 84)"/>' +
+      '<ellipse cx="86" cy="84" rx="64" ry="26" fill="none" stroke="#93c5fd" stroke-width="1.8" transform="rotate(25 86 84)"/>' +
+      '<circle cx="86" cy="84" r="18" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="86" y="88" text-anchor="middle" font-size="10.5" font-weight="800" fill="#a32418">p⁺+n⁰</text>' +
+      '<circle cx="32" cy="60" r="6" fill="#2d7ff9"/><text x="32" y="48" text-anchor="middle" font-size="10" font-weight="700" fill="#20509e">e⁻</text>' +
+      '<circle cx="140" cy="108" r="6" fill="#2d7ff9"/>' +
+      '<text x="86" y="140" text-anchor="middle" font-size="11.5" font-weight="800" fill="#20509e">核內質子＋中子，核外電子</text>' +
+      '<circle class="vh-dot" cx="148" cy="24" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="148" y="28" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="mass">' +
+      '<rect x="176" y="16" width="152" height="76" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="252" y="38" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">原子序 vs 質量數</text>' +
+      '<text x="252" y="58" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">原子序 ＝ 質子數</text>' +
+      '<text x="252" y="76" text-anchor="middle" font-size="11" font-weight="700" fill="#8a4d00">質量數 ＝ 質子＋中子</text>' +
+      '<circle class="vh-dot" cx="318" cy="24" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="28" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="table">' +
+      '<rect x="176" y="102" width="152" height="84" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="252" y="124" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">週期表（同族化性相似）</text>' +
+      '<text x="252" y="144" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">1A 鹼金(活潑) ・ 2A 鹼土</text>' +
+      '<text x="252" y="162" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">7A 鹵素 ・ 8A 鈍氣(穩定)</text>' +
+      '<circle class="vh-dot" cx="318" cy="110" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="114" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g8-phy:6'] = {
+  title: '點點看：質量守恆定律與莫耳數換算中心',
+  def: 'mole',
+  spots: {
+    cons: ['質量守恆：密閉容器中，反應前後總質量必相等', '化學反應只是原子重新排列組合（原子種類、數目不變）。若開放容器中產生氣體逸散或吸收空氣，測得質量看似改變，其實仍遵守質量守恆！'],
+    mole: ['莫耳（mole）：1 莫耳 ＝ 6 × 10²³ 個粒子', '莫耳數 n ＝ 質量(g) / 原子量(或分子量) ＝ 粒子數 / (6×10²³)。先把「克」換成「莫耳」，才能做反應計算！'],
+    eq: ['平衡化學反應式：係數比 ＝ 分子數比 ＝ 莫耳數比', '注意：化學反應式的係數比「等於」莫耳數比與氣體體積比，但「不等於」質量比！']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="質量守恆與莫耳數換算圖解">' +
+    '<g class="vh" data-spot="mole">' +
+      '<rect x="12" y="14" width="316" height="74" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="170" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">莫耳數換算橋樑</text>' +
+      '<rect x="22" y="44" width="84" height="32" rx="6" fill="#fff"/><text x="64" y="64" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">質量 (g)</text>' +
+      '<text x="122" y="64" text-anchor="middle" font-size="10.5" font-weight="800" fill="#20509e">÷M ⇄</text>' +
+      '<rect x="138" y="44" width="76" height="32" rx="6" fill="#bfdbfe"/><text x="176" y="64" text-anchor="middle" font-size="11.5" font-weight="800" fill="#20509e">莫耳 (n)</text>' +
+      '<text x="230" y="64" text-anchor="middle" font-size="10.5" font-weight="800" fill="#20509e">⇄ ×6×10²³</text>' +
+      '<rect x="248" y="44" width="70" height="32" rx="6" fill="#fff"/><text x="283" y="64" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">粒子數</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="cons">' +
+      '<rect x="12" y="98" width="152" height="86" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="88" y="120" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">質量守恆定律</text>' +
+      '<text x="88" y="142" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">密閉反應前 ＝ 反應後</text>' +
+      '<text x="88" y="162" text-anchor="middle" font-size="10.5" fill="#5a6a8a">原子重排・種類數目不變</text>' +
+      '<circle class="vh-dot" cx="154" cy="106" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="110" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="eq">' +
+      '<rect x="176" y="98" width="152" height="86" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="252" y="120" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">平衡係數比</text>' +
+      '<text x="252" y="142" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">＝ 莫耳數比 ＝ 分子數比</text>' +
+      '<text x="252" y="162" text-anchor="middle" font-size="10.5" fill="#a32418">≠ 質量比（必先換莫耳）</text>' +
+      '<circle class="vh-dot" cx="318" cy="106" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="110" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g8-phy:7'] = {
+  title: '點點看：氧化還原反應與金屬活性順序',
+  def: 'redox',
+  spots: {
+    redox: ['氧化還原同時發生：得氧是氧化，失氧是還原', '物質得到氧（或失去電子）叫「氧化」，本身當「還原劑」；失去氧叫「還原」，本身當「氧化劑」。'],
+    act: ['金屬活性（對氧親和力）：活性大搶活性小的氧', '口訣：鉀鈉鈣鎂鋁，碳鋅鐵鉛氫，銅汞銀鉑金。活性大的金屬（如 Mg、C）可把活性小的金屬氧化物（如 CuO）還原出純金屬！'],
+    iron: ['高爐煉鐵：焦煤（C / CO）當還原劑還原氧化鐵', 'Fe₂O₃ ＋ 3CO → 2Fe ＋ 3CO₂。加入灰石（CaCO₃）可除去雜質泥沙形成熔渣，保護生鐵不再被氧化。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="氧化還原與金屬活性順序圖解">' +
+    '<g class="vh" data-spot="redox">' +
+      '<rect x="12" y="14" width="316" height="68" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="170" y="35" text-anchor="middle" font-size="12.5" font-weight="800" fill="#a32418">例：2Mg ＋ CO₂ → 2MgO ＋ C</text>' +
+      '<text x="92" y="60" text-anchor="middle" font-size="11" font-weight="700" fill="#20509e">Mg 得氧 → 氧化（還原劑）</text>' +
+      '<text x="248" y="60" text-anchor="middle" font-size="11" font-weight="700" fill="#0d5c42">CO₂ 失氧 → 還原（氧化劑）</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="act">' +
+      '<rect x="12" y="92" width="316" height="48" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="170" y="112" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">活性大小：K Na Ca Mg Al ＞ C ＞ Zn Fe Pb H ＞ Cu Ag Au</text>' +
+      '<text x="170" y="130" text-anchor="middle" font-size="10.5" fill="#5a6a8a">活性大易氧化（氧化物較安定），可搶走活性小金屬的氧</text>' +
+      '<circle class="vh-dot" cx="318" cy="100" r="8" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="104" text-anchor="middle" font-size="10.5" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="iron">' +
+      '<rect x="12" y="148" width="316" height="38" rx="8" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="170" y="172" text-anchor="middle" font-size="11.5" font-weight="800" fill="#8a4d00">高爐煉鐵：焦煤(C/CO)還原氧化鐵，灰石去雜質成熔渣</text>' +
+      '<circle class="vh-dot" cx="318" cy="154" r="8" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="158" text-anchor="middle" font-size="10.5" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g8-phy:8'] = {
+  title: '點點看：電解質、pH 尺標與酸鹼中和反應',
+  def: 'ph',
+  spots: {
+    elec: ['電解質：溶於水（或熔融）能解離出自由移動離子', '酸、鹼、鹽都是電解質（如 HCl、NaOH、NaCl）；酒精、蔗糖溶於水不導電，屬於「非電解質」。水溶液必電中性（正負電荷總數相等）。'],
+    ph: ['pH 值尺標（0 ～ 14）：判斷酸鹼強弱', '25℃ 時，pH ＜ 7 為酸性（[H⁺] ＞ [OH⁻]）；pH ＝ 7 為中性；pH ＞ 7 為鹼性（[OH⁻] ＞ [H⁺]）。pH 每差 1，[H⁺] 濃度差 10 倍！'],
+    neut: ['酸鹼中和：H⁺ ＋ OH⁻ → H₂O（放熱反應）', '酸與鹼中和必產生「水」與「鹽類」，且溫度會上升（放熱）。常見鹽類：NaCl（食鹽）、CaCO₃（大理石／貝殼）、NaHCO₃（小蘇打）。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="酸鹼pH尺標與中和圖解">' +
+    '<g class="vh" data-spot="ph">' +
+      '<rect x="18" y="34" width="110" height="26" rx="4" fill="#ffe4e6" stroke="#d6455b" stroke-width="1.5"/>' +
+      '<text x="73" y="51" text-anchor="middle" font-size="11" font-weight="800" fill="#a32418">酸性 pH ＜ 7</text>' +
+      '<rect x="132" y="34" width="76" height="26" rx="4" fill="#d1fae5" stroke="#159a6c" stroke-width="1.5"/>' +
+      '<text x="170" y="51" text-anchor="middle" font-size="11" font-weight="800" fill="#0d5c42">中性 ＝ 7</text>' +
+      '<rect x="212" y="34" width="110" height="26" rx="4" fill="#dbeafe" stroke="#2d7ff9" stroke-width="1.5"/>' +
+      '<text x="267" y="51" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">鹼性 pH ＞ 7</text>' +
+      '<text x="22" y="76" font-size="10.5" fill="#5a6a8a">0</text><text x="170" y="76" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0d5c42">7（純水）</text><text x="318" y="76" text-anchor="end" font-size="10.5" fill="#5a6a8a">14</text>' +
+      '<text x="170" y="22" text-anchor="middle" font-size="12" font-weight="800" fill="#22304d">pH 值每差 1，[H⁺] 濃度差 10 倍</text>' +
+      '<circle class="vh-dot" cx="318" cy="20" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="24" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="elec">' +
+      '<rect x="12" y="92" width="152" height="92" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="88" y="114" text-anchor="middle" font-size="12.5" font-weight="800" fill="#8a4d00">電解質 vs 非電解質</text>' +
+      '<text x="88" y="136" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">酸鹼鹽：解離出離子導電</text>' +
+      '<text x="88" y="156" text-anchor="middle" font-size="10.5" fill="#5a6a8a">酒精・蔗糖：不導電</text>' +
+      '<text x="88" y="174" text-anchor="middle" font-size="10.5" fill="#8a4d00">水溶液必呈電中性</text>' +
+      '<circle class="vh-dot" cx="154" cy="100" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="104" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="neut">' +
+      '<rect x="176" y="92" width="152" height="92" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="252" y="114" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0d5c42">酸鹼中和（放熱）</text>' +
+      '<text x="252" y="136" text-anchor="middle" font-size="11.5" font-weight="800" fill="#22304d">H⁺ ＋ OH⁻ → H₂O</text>' +
+      '<text x="252" y="156" text-anchor="middle" font-size="10.5" fill="#5a6a8a">酸 ＋ 鹼 → 鹽 ＋ 水</text>' +
+      '<text x="252" y="174" text-anchor="middle" font-size="10.5" fill="#0d5c42">廣用試劑：紅橙黃綠藍靛紫</text>' +
+      '<circle class="vh-dot" cx="318" cy="100" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="104" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g8-phy:9'] = {
+  title: '點點看：反應速率五大因素與可逆化學平衡',
+  def: 'rate',
+  spots: {
+    rate: ['影響反應速率：濃度、溫度、表面積、催化劑、本性', '濃度越高、溫度越高、顆粒磨越細（接觸面積大），有效碰撞次數越多，反應越快！'],
+    cat: ['催化劑（酶／二氧化錳）：只加快正逆速率，不改變產量', '催化劑本身在反應前後質量與化學性質不變，也不能讓原本不會發生的反應發生，更不會增加總產量！'],
+    eq: ['可逆化學平衡（密閉系）：正反應速率 ＝ 逆反應速率', '動態平衡時，反應並未停止，只是分子生成與消耗速度相等，因此各物質濃度與巨觀顏色維持不變。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="反應速率與化學平衡圖解">' +
+    '<g class="vh" data-spot="rate">' +
+      '<rect x="12" y="14" width="152" height="100" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">加快反應速率</text>' +
+      '<text x="88" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">↑ 溫度・↑ 濃度</text>' +
+      '<text x="88" y="76" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">↑ 表面積（磨成粉）</text>' +
+      '<text x="88" y="96" text-anchor="middle" font-size="10.5" fill="#5a6a8a">有效碰撞次數增加</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="cat">' +
+      '<rect x="176" y="14" width="152" height="100" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="252" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#8a4d00">催化劑特色</text>' +
+      '<text x="252" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">加快正・逆反應速率</text>' +
+      '<text x="252" y="76" text-anchor="middle" font-size="11" font-weight="800" fill="#a32418">總產量不變！</text>' +
+      '<text x="252" y="96" text-anchor="middle" font-size="10.5" fill="#5a6a8a">反應前後質量不變</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="eq">' +
+      '<rect x="12" y="124" width="316" height="60" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="170" y="146" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0d5c42">可逆平衡：正反應速率 ⇄ 逆反應速率（相等）</text>' +
+      '<text x="170" y="168" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">溫度/壓力/濃度改變會使平衡移動；催化劑不移動平衡</text>' +
+      '<circle class="vh-dot" cx="318" cy="132" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="136" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g8-phy:10'] = {
+  title: '點點看：有機化合物家族與酯化、皂化反應',
+  def: 'hc',
+  spots: {
+    hc: ['烴類（只含 C、H）：甲烷、乙烷、丙烷', '不溶於水、密度比水小，完全燃燒產生 CO₂ 與 H₂O。有機物必含碳（但 CO、CO₂、碳酸鹽是無機物）。'],
+    ester: ['酯化反應：有機酸 ＋ 醇 → 酯 ＋ 水（濃硫酸催化）', '乙酸（醋酸）＋ 乙醇（酒精）加熱產生具水果香味的「乙酸乙酯」，酯類難溶於水且浮在水面。'],
+    soap: ['皂化反應：油脂 ＋ 強鹼（NaOH）→ 肥皂 ＋ 甘油', '肥皂分子有「親油端」（抓油汙）與「親水端」（溶於水），利用「鹽析」（加飽和食鹽水）使肥皂浮出分離。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="有機化合物酯化與皂化圖解">' +
+    '<g class="vh" data-spot="hc">' +
+      '<rect x="12" y="14" width="152" height="86" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">烴（C、H）與醇／酸</text>' +
+      '<text x="88" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">烷類：CH₄、C₃H₈(液化石油氣)</text>' +
+      '<text x="88" y="76" text-anchor="middle" font-size="10.5" fill="#5a6a8a">酒精(中性) ・ 醋酸(弱酸)</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="ester">' +
+      '<rect x="176" y="14" width="152" height="86" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
+      '<text x="252" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#a32418">酯化反應（水果香）</text>' +
+      '<text x="252" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">有機酸 ＋ 醇 → 酯 ＋ 水</text>' +
+      '<text x="252" y="76" text-anchor="middle" font-size="10.5" fill="#5a6a8a">濃硫酸：催化＋吸水</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="soap">' +
+      '<rect x="12" y="112" width="316" height="72" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="170" y="134" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0d5c42">皂化反應：油脂 ＋ NaOH → 肥皂 ＋ 甘油</text>' +
+      '<text x="170" y="156" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">肥皂去汙：親油端(尾)抓油汙 ＋ 親水端(頭)溶於水</text>' +
+      '<text x="170" y="174" text-anchor="middle" font-size="10.5" fill="#5a6a8a">聚合物：澱粉、蛋白質、PE 塑膠（熱塑性 vs 熱固性）</text>' +
+      '<circle class="vh-dot" cx="318" cy="120" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="124" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g8-phy:11'] = {
+  title: '點點看：摩擦力、液體壓力與阿基米德浮力',
+  def: 'buoy',
+  spots: {
+    fric: ['靜摩擦力（隨外力變）vs 動摩擦力（定值）', '推動前，靜摩擦力永遠「等於」水平推力；達最大靜摩擦力後開始滑動，動摩擦力較小且只與「接觸面性質」和「正向力」有關（與接觸面積無關）。'],
+    pres: ['固體壓力 P ＝ F / A ｜ 液體壓力 P ＝ h × D', '固體受力面積越小、壓力越大（圖釘尖端）；液體壓力只看「垂直深度 h」與「液體密度 D」，與容器形狀無關！'],
+    buoy: ['阿基米德浮力原理：B ＝ V排 × D液（＝ 排開液重）', '浮體（浮在水面）：浮力 B ＝ 物重 W；沉體（沉入水底）：浮力 B ＝ V物 × D液 ＝ 空氣中重 － 水中重。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="摩擦力壓力與浮力圖解">' +
+    '<g class="vh" data-spot="fric">' +
+      '<rect x="12" y="14" width="152" height="86" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#8a4d00">摩擦力兩要素</text>' +
+      '<text x="88" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">1. 正向力（垂直壓力）</text>' +
+      '<text x="88" y="74" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">2. 接觸面粗糙程度</text>' +
+      '<text x="88" y="92" text-anchor="middle" font-size="10" fill="#a32418">與接觸面積大小無關</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="pres">' +
+      '<rect x="176" y="14" width="152" height="86" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="252" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">壓力公式</text>' +
+      '<text x="252" y="56" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">固體：P ＝ F / A</text>' +
+      '<text x="252" y="76" text-anchor="middle" font-size="11.5" font-weight="700" fill="#20509e">液體：P ＝ h × D液</text>' +
+      '<text x="252" y="92" text-anchor="middle" font-size="10" fill="#5a6a8a">1 atm ＝ 76 cmHg</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="buoy">' +
+      '<rect x="12" y="110" width="316" height="76" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="170" y="132" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0d5c42">浮力 B ＝ 排開液體重 ＝ V沒入液面下 × D液</text>' +
+      '<rect x="30" y="144" width="132" height="32" rx="6" fill="#fff"/><text x="96" y="164" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">浮體：B ＝ 物重 W</text>' +
+      '<rect x="178" y="144" width="132" height="32" rx="6" fill="#fff"/><text x="244" y="164" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">沉體：B ＝ 減輕重量</text>' +
+      '<circle class="vh-dot" cx="318" cy="118" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="122" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
