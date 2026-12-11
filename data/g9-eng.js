@@ -411,3 +411,380 @@ window.UNIT_DATA9.eng = [
     ]
   }
 ];
+
+
+window.VISUALS = window.VISUALS || {};
+
+window.VISUALS['g9-eng:0'] = {
+  title: '點點看：現在完成式時間軸與 since / for 辨析',
+  def: 'form',
+  spots: {
+    form: ['基本句型：have / has + p.p.（過去分詞）', '表示從過去持續到現在的動作或狀態，或到目前為止的經驗與結果。主詞為第三人稱單數用 has，其餘用 have。'],
+    since: ['since + 過去時間點（或過去式子句）', '標記動作「開始的那一刻」，例如 since 2020、since last Monday、since I was ten（注意 since 後面的子句要用過去式）。'],
+    for: ['for + 一段時間（長度）', '標記動作「持續了多久」，例如 for three years、for two hours、for a long time。問句常以 How long...? 提問。']
+  },
+  svg: '<svg viewBox="0 0 340 195" role="img" aria-label="現在完成式時間軸圖解">' +
+    '<line x1="24" y1="92" x2="316" y2="92" stroke="#94a3b8" stroke-width="3"/>' +
+    '<polygon points="316,87 326,92 316,97" fill="#94a3b8"/>' +
+    '<text x="45" y="112" text-anchor="middle" font-size="11" font-weight="700" fill="#5a6a8a">過去 (Past)</text>' +
+    '<text x="278" y="112" text-anchor="middle" font-size="11" font-weight="800" fill="#20509e">現在 (Now)</text>' +
+    '<g class="vh" data-spot="form">' +
+      '<rect x="76" y="14" width="188" height="44" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="170" y="34" text-anchor="middle" font-size="13" font-weight="800" fill="#20509e">have / has + p.p.</text>' +
+      '<text x="170" y="50" text-anchor="middle" font-size="10.5" fill="#22304d">過去發生 ── 持續影響到現在</text>' +
+      '<circle class="vh-dot" cx="254" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="254" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="since">' +
+      '<circle cx="72" cy="92" r="8" fill="#159a6c"/>' +
+      '<rect x="14" y="126" width="144" height="54" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="86" y="146" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">since + 時間點</text>' +
+      '<text x="86" y="164" text-anchor="middle" font-size="10.5" fill="#22304d">since 2021 / I was 10</text>' +
+      '<circle class="vh-dot" cx="148" cy="134" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="148" y="138" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="for">' +
+      '<path d="M72 78 L278 78" stroke="#e08a00" stroke-width="4" stroke-linecap="round"/>' +
+      '<circle cx="278" cy="92" r="7" fill="#2d7ff9"/>' +
+      '<rect x="176" y="126" width="150" height="54" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="251" y="146" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">for + 一段時間</text>' +
+      '<text x="251" y="164" text-anchor="middle" font-size="10.5" fill="#22304d">for 5 years / 2 hours</text>' +
+      '<circle class="vh-dot" cx="316" cy="134" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="316" y="138" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-eng:1'] = {
+  title: '點點看：been to vs gone to 與 already / yet',
+  def: 'been',
+  spots: {
+    been: ['have been to + 地點：曾經去過（人已回來）', '表示經驗，可搭配 once、twice、never 等字。因為人已經回來，第一、二人稱（I / you）也能用。'],
+    gone: ['have gone to + 地點：已經去了（人不在現場）', '表示人現在還在目的地或途中，還沒回來。因此主詞幾乎只用第三人稱（he / she / they），不能用 I 或 you。'],
+    adv: ['already（已經）／ yet（還沒／已經嗎）', 'already 用在肯定句；yet 用在否定句末（還沒）或疑問句末（已經…了嗎？）；ever（曾經）用於疑問句，never（從未）用於否定。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="been to 與 gone to 比較圖解">' +
+    '<g class="vh" data-spot="been">' +
+      '<rect x="12" y="14" width="152" height="106" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0d5c42">have been to</text>' +
+      '<circle cx="42" cy="70" r="10" fill="#159a6c"/><text x="42" y="74" text-anchor="middle" font-size="10" font-weight="800" fill="#fff">家</text>' +
+      '<circle cx="132" cy="70" r="10" fill="#60a5fa"/><text x="132" y="74" text-anchor="middle" font-size="10" font-weight="800" fill="#fff">東京</text>' +
+      '<path d="M54 62 Q87 44 120 62" fill="none" stroke="#0d5c42" stroke-width="2"/>' +
+      '<path d="M120 78 Q87 96 54 78" fill="none" stroke="#0d5c42" stroke-width="2"/>' +
+      '<polygon points="58,74 52,78 58,82" fill="#0d5c42"/>' +
+      '<text x="88" y="108" text-anchor="middle" font-size="11" font-weight="700" fill="#0d5c42">去過且「已回來」</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="gone">' +
+      '<rect x="176" y="14" width="152" height="106" rx="10" fill="#fee2e2" stroke="#d63a2f" stroke-width="2"/>' +
+      '<text x="252" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#a32418">have gone to</text>' +
+      '<circle cx="206" cy="70" r="10" fill="#94a3b8"/><text x="206" y="74" text-anchor="middle" font-size="10" font-weight="800" fill="#fff">家</text>' +
+      '<circle cx="296" cy="70" r="10" fill="#d63a2f"/><text x="296" y="74" text-anchor="middle" font-size="10" font-weight="800" fill="#fff">東京</text>' +
+      '<path d="M218 68 L280 68" fill="none" stroke="#d63a2f" stroke-width="2.5"/>' +
+      '<polygon points="278,63 286,68 278,73" fill="#d63a2f"/>' +
+      '<text x="252" y="108" text-anchor="middle" font-size="11" font-weight="700" fill="#a32418">去了「人不在這」</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="adv">' +
+      '<rect x="12" y="130" width="316" height="54" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="170" y="150" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">常用副詞：already / yet / ever / never</text>' +
+      '<text x="170" y="170" text-anchor="middle" font-size="11" fill="#22304d">肯定：already ｜ 否定／疑問句尾：yet ｜ 經驗：ever / never</text>' +
+      '<circle class="vh-dot" cx="318" cy="138" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="142" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-eng:2'] = {
+  title: '點點看：主動改被動語態（be + p.p.）轉換圖',
+  def: 'swap',
+  spots: {
+    swap: ['主詞與受詞交叉互換：O 變新主詞，S 變 by + 受詞', '原本的受詞（如 the cake）移到句首當主詞；原本的主詞（如 Amy）移到句尾寫成 by Amy（若為不特定人 someone 可省略）。'],
+    verb: ['動詞核心變化：be 動詞 + p.p.（過去分詞）', 'be 動詞必須配合「新主詞」的單複數與「原句的時態」變化（如 is/are、was/were、will be、has/have been）。'],
+    special: ['特殊被動：感官／使役動詞補回 to', '主動句「make / see + O + 原形V」省略了 to，但改成被動語態時，必須把「to」補回來！（如 He was made to clean the room.）']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="主動改被動語態轉換圖解">' +
+    '<g class="vh" data-spot="swap">' +
+      '<rect x="16" y="14" width="308" height="50" rx="10" fill="#eef4fd" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="58" y="44" text-anchor="middle" font-size="13" font-weight="800" fill="#20509e">Amy (S)</text>' +
+      '<text x="160" y="44" text-anchor="middle" font-size="13" font-weight="700" fill="#22304d">made</text>' +
+      '<text x="266" y="44" text-anchor="middle" font-size="13" font-weight="800" fill="#159a6c">the cake (O)</text>' +
+      '<circle class="vh-dot" cx="312" cy="24" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="312" y="28" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<path d="M266 66 L70 96" stroke="#159a6c" stroke-width="2.5" stroke-dasharray="4,3"/>' +
+    '<path d="M58 66 L276 96" stroke="#2d7ff9" stroke-width="2.5" stroke-dasharray="4,3"/>' +
+    '<g class="vh" data-spot="verb">' +
+      '<rect x="16" y="96" width="308" height="46" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="64" y="124" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0d5c42">The cake</text>' +
+      '<rect x="116" y="105" width="96" height="28" rx="6" fill="#fff" stroke="#159a6c" stroke-width="1.5"/>' +
+      '<text x="164" y="124" text-anchor="middle" font-size="12.5" font-weight="800" fill="#d63a2f">was made</text>' +
+      '<text x="268" y="124" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">by Amy.</text>' +
+      '<circle class="vh-dot" cx="312" cy="106" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="312" y="110" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="special">' +
+      '<rect x="16" y="150" width="308" height="36" rx="8" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="170" y="172" text-anchor="middle" font-size="11.5" font-weight="700" fill="#8a4d00">感官／使役被動必補 to：was made to V / was seen to V</text>' +
+      '<circle class="vh-dot" cx="312" cy="158" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="312" y="162" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-eng:3'] = {
+  title: '點點看：關係代名詞（who / which / that / whose）',
+  def: 'person',
+  spots: {
+    person: ['先行詞是「人」：who / that（受格可用 whom）', '主格不可省略（The boy who/that is running...）；當受格時可省略。'],
+    thing: ['先行詞是「事物／動物」：which / that', '例：The book which/that is on the desk...。注意非限定用法（逗號後）不可用 that！'],
+    mustthat: ['只能用 that 的五大時機', '先行詞含「人＋物」、有「最高級／序數」、或有「all / every / no / the only / the very」修飾時，優先或只能用 that。'],
+    whose: ['所有格關代：whose + 名詞（＝…的）', '無論先行詞是人還是物，只要表示「他的／它的…」，就用 whose + N（如 The girl whose hair is long...）。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="關係代名詞選擇樹狀圖">' +
+    '<g class="vh" data-spot="person">' +
+      '<rect x="12" y="12" width="152" height="82" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">先行詞：人</text>' +
+      '<text x="88" y="56" text-anchor="middle" font-size="12" font-weight="700" fill="#22304d">who / that / whom</text>' +
+      '<text x="88" y="76" text-anchor="middle" font-size="10.5" fill="#5a6a8a">The girl who/that...</text>' +
+      '<circle class="vh-dot" cx="154" cy="20" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="24" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="thing">' +
+      '<rect x="176" y="12" width="152" height="82" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="252" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0d5c42">先行詞：物／動物</text>' +
+      '<text x="252" y="56" text-anchor="middle" font-size="12" font-weight="700" fill="#22304d">which / that</text>' +
+      '<text x="252" y="76" text-anchor="middle" font-size="10.5" fill="#5a6a8a">逗號後禁用 that</text>' +
+      '<circle class="vh-dot" cx="318" cy="20" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="24" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="mustthat">' +
+      '<rect x="12" y="104" width="152" height="82" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="88" y="126" text-anchor="middle" font-size="12.5" font-weight="800" fill="#8a4d00">必用 that 條件</text>' +
+      '<text x="88" y="148" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">人＋物 ／ 最高級</text>' +
+      '<text x="88" y="168" text-anchor="middle" font-size="10.5" fill="#5a6a8a">序數 ／ all, the only</text>' +
+      '<circle class="vh-dot" cx="154" cy="112" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="116" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="whose">' +
+      '<rect x="176" y="104" width="152" height="82" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>' +
+      '<text x="252" y="126" text-anchor="middle" font-size="12.5" font-weight="800" fill="#5b21b6">所有格：whose + N</text>' +
+      '<text x="252" y="148" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">表示「…的（人／物）」</text>' +
+      '<text x="252" y="168" text-anchor="middle" font-size="10.5" fill="#5a6a8a">whose roof is red</text>' +
+      '<circle class="vh-dot" cx="318" cy="112" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="116" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">4</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-eng:4'] = {
+  title: '點點看：關代省略、介系詞提前與複合關代 what',
+  def: 'omit',
+  spots: {
+    omit: ['受格關代可省略（主格不可隨意省）', '當關代後面緊接著「主詞＋動詞」時，關代就是受格，可以省略（如 The movie (which) we saw was great.）。'],
+    prep: ['介系詞提前：in which / with whom（禁用 that）', '介系詞從子句尾移到關代前面時，後面只能接 which（物）或 whom（人），絕對不可用 that，也不能省略關代。'],
+    what: ['複合關代 what ＝ 先行詞 ＋ 關代（the thing which）', 'what 前面「不能」再有先行詞！例：Tell me what you want. ＝ Tell me the thing that you want.']
+  },
+  svg: '<svg viewBox="0 0 340 192" role="img" aria-label="關係子句進階用法圖解">' +
+    '<g class="vh" data-spot="omit">' +
+      '<rect x="14" y="14" width="312" height="50" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="28" y="35" font-size="12" font-weight="800" fill="#20509e">1. 受格省略</text>' +
+      '<text x="118" y="35" font-size="11.5" font-weight="700" fill="#22304d">The book <tspan fill="#d63a2f">(which)</tspan> I bought</text>' +
+      '<text x="28" y="52" font-size="10.5" fill="#5a6a8a">關代後接「S + V」即為受格，可省略</text>' +
+      '<circle class="vh-dot" cx="314" cy="24" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="314" y="28" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="prep">' +
+      '<rect x="14" y="72" width="312" height="50" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="28" y="93" font-size="12" font-weight="800" fill="#8a4d00">2. 介系詞提前</text>' +
+      '<text x="128" y="93" font-size="11.5" font-weight="700" fill="#22304d">the house <tspan fill="#d63a2f">in which</tspan> I live</text>' +
+      '<text x="28" y="110" font-size="10.5" fill="#5a6a8a">介系詞後只能用 which / whom（禁用 that）</text>' +
+      '<circle class="vh-dot" cx="314" cy="82" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="314" y="86" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="what">' +
+      '<rect x="14" y="130" width="312" height="50" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="28" y="151" font-size="12" font-weight="800" fill="#0d5c42">3. 複合關代 what</text>' +
+      '<text x="148" y="151" font-size="11.5" font-weight="700" fill="#22304d">what ＝ the thing(s) which</text>' +
+      '<text x="28" y="168" font-size="10.5" fill="#5a6a8a">本身已包含先行詞，前面「不可」再加名詞</text>' +
+      '<circle class="vh-dot" cx="314" cy="140" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="314" y="144" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-eng:5'] = {
+  title: '點點看：名詞子句與間接問句語序（不倒裝！）',
+  def: 'that',
+  spots: {
+    that: ['that 引導名詞子句：當主詞或受詞', 'I know (that) he is honest. 當受詞時 that 常省略；當主詞時（That he won surprised us.）that 不可省略，常改用虛主詞 It 代替。'],
+    wh: ['wh- 間接問句：疑問詞 + S + V（直述語序）', '直接問句「Where does he live?」放入大句子變成受詞時，必須還原成「I don\'t know where he lives.」，不可再有 do/does/did 倒裝！'],
+    ifw: ['if / whether（是否）：由 Yes/No 問句改寫', '例：Do you know if / whether he will come? 注意句首當主詞或與 or not 連用時，只能用 whether，不能用 if。']
+  },
+  svg: '<svg viewBox="0 0 340 195" role="img" aria-label="名詞子句與間接問句結構圖">' +
+    '<g class="vh" data-spot="that">' +
+      '<rect x="14" y="14" width="312" height="50" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="28" y="34" font-size="12" font-weight="800" fill="#20509e">that + S + V（陳述事實）</text>' +
+      '<text x="28" y="52" font-size="11" fill="#22304d">I think <tspan font-weight="700" fill="#20509e">(that) he is right.</tspan>（當受詞可省）</text>' +
+      '<circle class="vh-dot" cx="314" cy="24" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="314" y="28" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="wh">' +
+      '<rect x="14" y="72" width="312" height="54" rx="10" fill="#fee2e2" stroke="#d63a2f" stroke-width="2"/>' +
+      '<text x="28" y="92" font-size="12" font-weight="800" fill="#a32418">wh- 間接問句：疑問詞 + 主詞 + 動詞</text>' +
+      '<text x="28" y="112" font-size="11" fill="#22304d">Tell me <tspan font-weight="800" fill="#a32418">where he lives</tspan>.（切忌 where does he live）</text>' +
+      '<circle class="vh-dot" cx="314" cy="82" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="314" y="86" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="ifw">' +
+      '<rect x="14" y="134" width="312" height="48" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="28" y="154" font-size="12" font-weight="800" fill="#0d5c42">if / whether（是否）+ S + V</text>' +
+      '<text x="28" y="172" font-size="11" fill="#22304d">whether 可放句首或搭 or not；if 僅能當受詞</text>' +
+      '<circle class="vh-dot" cx="314" cy="144" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="314" y="148" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-eng:6'] = {
+  title: '點點看：附加問句（Tag Questions）正反平衡法則',
+  def: 'pos',
+  spots: {
+    pos: ['前肯定，後否定：He is a student, isn\'t he?', '後面必須用「助動詞／be動詞的否定縮寫 ＋ 主詞代名詞」，不可直接放原名詞（如 Tom 要變 he）。'],
+    neg: ['前否定，後肯定（小心隱藏否定字！）', '句中若出現 never、seldom、hardly、little、few、nothing 等字，前面已經算「否定」，後面附加問句必須用「肯定」！'],
+    imp: ['祈使句與 Let\'s 的特例', '一般祈使句（Open the door, ...）後面用 will you?；「Let\'s + V」用 shall we?；「Let us + V」則用 will you?。']
+  },
+  svg: '<svg viewBox="0 0 340 195" role="img" aria-label="附加問句正反平衡圖解">' +
+    '<g class="vh" data-spot="pos">' +
+      '<rect x="14" y="14" width="312" height="52" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<rect x="24" y="24" width="134" height="32" rx="6" fill="#fff"/><text x="91" y="45" text-anchor="middle" font-size="12" font-weight="800" fill="#159a6c">前肯定 (+)</text>' +
+      '<text x="170" y="45" text-anchor="middle" font-size="14" font-weight="900" fill="#22304d">,</text>' +
+      '<rect x="182" y="24" width="134" height="32" rx="6" fill="#fee2e2"/><text x="249" y="45" text-anchor="middle" font-size="12" font-weight="800" fill="#d63a2f">後否定 (-)：isn\'t he?</text>' +
+      '<circle class="vh-dot" cx="314" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="314" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="neg">' +
+      '<rect x="14" y="74" width="312" height="58" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="28" y="95" font-size="12" font-weight="800" fill="#8a4d00">前否定 (-)，後肯定 (+)</text>' +
+      '<text x="28" y="116" font-size="11" fill="#22304d">含 <tspan font-weight="800" fill="#d63a2f">seldom / never / little / few</tspan> → 後用肯定！</text>' +
+      '<circle class="vh-dot" cx="314" cy="84" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="314" y="88" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="imp">' +
+      '<rect x="14" y="140" width="312" height="44" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="170" y="159" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">祈使句：will you? ｜ Let\'s：shall we?</text>' +
+      '<text x="170" y="175" text-anchor="middle" font-size="10.5" fill="#22304d">I am... 的否定附加問句固定用 aren\'t I?</text>' +
+      '<circle class="vh-dot" cx="314" cy="148" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="314" y="152" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-eng:7'] = {
+  title: '點點看：倒裝句（So / Neither 附和與地方副詞倒裝）',
+  def: 'so',
+  spots: {
+    so: ['肯定附和：So + 助動詞／be動詞 + 主詞', '表示「……也一樣」。助動詞必須跟前句時態與詞性一致（如前句是一般動詞過去式，後面就用 did）。'],
+    neither: ['否定附和：Neither / Nor + 助動詞／be動詞 + 主詞', '表示「……也不」。注意 Neither 本身已含否定意味，後面的助動詞不可再加 not！'],
+    place: ['地方副詞放句首的倒裝：名詞要倒裝，代名詞不倒裝', '例：Here comes the bus.（名詞倒裝：V + S）；但若主詞是代名詞 it/he/she，則寫 Here it comes.（不倒裝：S + V）。']
+  },
+  svg: '<svg viewBox="0 0 340 195" role="img" aria-label="英文倒裝句型圖解">' +
+    '<g class="vh" data-spot="so">' +
+      '<rect x="12" y="14" width="152" height="86" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">肯定附和（也一樣）</text>' +
+      '<text x="88" y="58" text-anchor="middle" font-size="12" font-weight="700" fill="#22304d">So + be/助動詞 + S</text>' +
+      '<text x="88" y="80" text-anchor="middle" font-size="10.5" fill="#20509e">Tom ran, and so did I.</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="neither">' +
+      '<rect x="176" y="14" width="152" height="86" rx="10" fill="#fee2e2" stroke="#d63a2f" stroke-width="2"/>' +
+      '<text x="252" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#a32418">否定附和（也不）</text>' +
+      '<text x="252" y="58" text-anchor="middle" font-size="12" font-weight="700" fill="#22304d">Neither + be/助 + S</text>' +
+      '<text x="252" y="80" text-anchor="middle" font-size="10.5" fill="#a32418">助動詞不可再加 not</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="place">' +
+      '<rect x="12" y="110" width="316" height="72" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="170" y="132" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0d5c42">地方副詞（Here / There / On the hill）倒裝規則</text>' +
+      '<text x="170" y="153" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">名詞主詞 → 倒裝：Here comes <tspan fill="#0d5c42">the bus</tspan>.</text>' +
+      '<text x="170" y="171" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">代名詞主詞 → 不倒裝：Here <tspan fill="#d63a2f">it</tspan> comes.</text>' +
+      '<circle class="vh-dot" cx="318" cy="118" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="122" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-eng:8'] = {
+  title: '點點看：現在分詞（V-ing）vs 過去分詞（p.p.）與使役感官',
+  def: 'ving',
+  spots: {
+    ving: ['現在分詞 V-ing：主動、進行、令人感到…', '修飾事物或情緒來源（The movie is exciting.）；也可當形容詞表示正在進行的動作（a sleeping baby）。'],
+    pp: ['過去分詞 p.p.：被動、完成、自己感到…', '修飾人的感受（I am excited about the movie.）；或表示已經完成／被動的狀態（a broken window 被打破的窗戶）。'],
+    caus: ['感官與使役動詞受詞補語：V / V-ing / p.p.', '使役動詞（make/have/let）主動接原形 V，被動接 p.p.（have my hair cut）；感官動詞（see/hear）接原形 V（事實）或 V-ing（正在進行）或 p.p.（被動）。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="分詞與感官使役動詞圖解">' +
+    '<g class="vh" data-spot="ving">' +
+      '<rect x="12" y="14" width="152" height="92" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="88" y="36" text-anchor="middle" font-size="13" font-weight="800" fill="#20509e">V-ing（現在分詞）</text>' +
+      '<text x="88" y="58" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">主動・進行・令人…</text>' +
+      '<text x="88" y="78" text-anchor="middle" font-size="10.5" fill="#20509e">a barking dog</text>' +
+      '<text x="88" y="95" text-anchor="middle" font-size="10.5" fill="#5a6a8a">The game is exciting.</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="pp">' +
+      '<rect x="176" y="14" width="152" height="92" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="252" y="36" text-anchor="middle" font-size="13" font-weight="800" fill="#8a4d00">p.p.（過去分詞）</text>' +
+      '<text x="252" y="58" text-anchor="middle" font-size="11.5" font-weight="700" fill="#22304d">被動・完成・感到…</text>' +
+      '<text x="252" y="78" text-anchor="middle" font-size="10.5" fill="#8a4d00">a broken cup</text>' +
+      '<text x="252" y="95" text-anchor="middle" font-size="10.5" fill="#5a6a8a">I am excited.</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="caus">' +
+      '<rect x="12" y="116" width="316" height="68" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="170" y="138" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0d5c42">感官／使役動詞 ＋ 受詞 ＋ 補語</text>' +
+      '<text x="170" y="157" text-anchor="middle" font-size="11" fill="#22304d">主動：make/let/have + O + <tspan font-weight="800">V</tspan> ｜ see/hear + O + <tspan font-weight="800">V / V-ing</tspan></text>' +
+      '<text x="170" y="174" text-anchor="middle" font-size="11" fill="#d63a2f" font-weight="700">被動補語一律用 p.p.（如 I had my bike fixed.）</text>' +
+      '<circle class="vh-dot" cx="318" cy="124" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="128" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-eng:9'] = {
+  title: '點點看：條件句 vs 假設語氣與長篇閱讀策略',
+  def: 'real',
+  spots: {
+    real: ['真實條件句：If + 現在簡單式, 主詞 + will + V', '談論未來「有可能發生」的事。口訣：時間／條件副詞子句用「現在式代替未來式」（If it rains tomorrow, I will stay home.）。'],
+    unreal: ['與現在事實相反的假設：If + 過去式 (were), would + V', '表示現在「不可能或與事實相反」的想像。注意無論主詞為何，be動詞一律用「were」（如 If I were you, I would go.）。'],
+    read: ['會考長篇閱讀三步驟：Skim → Scan → Infer', '先看首尾段抓主旨（Skimming），再依題目關鍵字回文定位（Scanning），最後結合轉折詞（however / although）推論作者態度。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="條件句假設語氣與閱讀策略圖解">' +
+    '<g class="vh" data-spot="real">' +
+      '<rect x="14" y="14" width="312" height="52" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="28" y="34" font-size="12" font-weight="800" fill="#0d5c42">真實條件（未來可能）</text>' +
+      '<text x="28" y="54" font-size="11.5" font-weight="700" fill="#22304d">If + <tspan fill="#159a6c">現在式</tspan>, S + <tspan fill="#20509e">will + V</tspan>（現在代未來）</text>' +
+      '<circle class="vh-dot" cx="314" cy="24" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="314" y="28" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="unreal">' +
+      '<rect x="14" y="74" width="312" height="54" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>' +
+      '<text x="28" y="94" font-size="12" font-weight="800" fill="#5b21b6">假設語氣（與現在事實相反）</text>' +
+      '<text x="28" y="114" font-size="11.5" font-weight="700" fill="#22304d">If + <tspan fill="#7c3aed">過去式 / were</tspan>, S + <tspan fill="#d63a2f">would + V</tspan></text>' +
+      '<circle class="vh-dot" cx="314" cy="84" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="314" y="88" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="read">' +
+      '<rect x="14" y="136" width="312" height="48" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="28" y="156" font-size="12" font-weight="800" fill="#20509e">長篇閱讀解題流：Skim → Scan → Infer</text>' +
+      '<text x="28" y="174" font-size="10.5" fill="#22304d">看首尾段抓大意 → 關鍵字回文定位 → 留意轉折詞推論</text>' +
+      '<circle class="vh-dot" cx="314" cy="146" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="314" y="150" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
