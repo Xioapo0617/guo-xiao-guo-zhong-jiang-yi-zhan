@@ -186,6 +186,7 @@ footer{text-align:left;color:var(--muted);font-size:13.5px;padding:28px 0 4px;bo
 .viz-stage text{font-family:"Noto Sans TC",sans-serif}
 .vh{cursor:pointer;transition:opacity .18s ease}
 .vh.off{opacity:.55}
+.vh.on{filter:drop-shadow(0 0 3px rgba(47,111,221,.35))}
 .vh-dot{animation:vizPulse 1.8s ease-in-out infinite}
 @keyframes vizPulse{0%,100%{opacity:1}50%{opacity:.45}}
 .viz-info{margin-top:12px;border-radius:10px;padding:12px 15px;background:var(--surface2);min-height:60px}
@@ -1477,7 +1478,7 @@ function gridDots(rows,cols,x0,y0,dx,dy,r,fill){var s='';for(var i=0;i<rows;i++)
 function renderVisual(){
   var root=document.getElementById('vizRoot'); if(!root)return; root.innerHTML='';
   var g=window.CUR_GRADE||5;
-  var vkey=(g>5?'g'+g+'-':'')+cur.subj+':'+cur.idx;
+  var vkey=(g===5)?(cur.subj+':'+cur.idx):('g'+g+'-'+cur.subj+':'+cur.idx);
   var v=window.VISUALS&&window.VISUALS[vkey]; if(!v)return;
   var card=document.createElement('div'); card.className='viz-card';
   card.innerHTML='<div class="viz-head"><span class="viz-badge">圖像記憶</span><h3>'+v.title+'</h3></div><p class="viz-hint">點圖上的圖形，看說明。</p><div class="viz-stage">'+v.svg+'</div><div class="viz-info" aria-live="polite"><b></b><p></p></div>';
@@ -1706,14 +1707,90 @@ window.VISUALS={
  cond:['傳導：熱在固體裡一個傳一個','金屬棒的一端加熱，熱會沿著棒子傳到另一端。金屬傳熱快（鍋子），木頭和塑膠傳熱慢（鍋鏟的柄），所以炒菜鍋配木柄。'],
  conv:['對流：熱空氣和熱水會往上跑','水壺加熱時，下面的水先熱、變輕往上升，冷水往下沉，形成循環，整壺水才會一起熱。冷氣裝在高處，也是因為冷空氣會往下沉。'],
  rad:['輻射：不用碰到也能傳熱','太陽的熱穿過太空傳到地球，中間沒有東西可以「傳導」。站在火爐旁邊臉覺得熱，也是輻射。深色衣服吸熱快，就是吸收輻射多。']},
- svg:'<svg viewBox="0 0 340 190" role="img" aria-label="熱傳播圖解"><g class="vh" data-spot="cond"><rect x="18" y="86" width="88" height="11" rx="5" fill="#b9c4d4" stroke="#48608c" stroke-width="2"/><rect x="18" y="86" width="34" height="11" rx="5" fill="#f59e0c"/><path d="M30 118 q7 -10 0 -18 q-7 8 0 18 Z" fill="#f59e0c"/><path d="M52 118 q7 -10 0 -18 q-7 8 0 18 Z" fill="#f59e0c"/><text x="62" y="146" text-anchor="middle" font-size="13" font-weight="700" fill="#22304d">傳導</text><text x="62" y="164" text-anchor="middle" font-size="11.5" fill="#5a6a8a">金屬棒加熱</text></g><g class="vh" data-spot="conv"><path d="M140 62 h64 l-8 66 a10 10 0 0 1 -10 9 h-28 a10 10 0 0 1 -10 -9 Z" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/><path d="M160 118 q12 -14 0 -28 M184 118 q12 -14 0 -28" fill="none" stroke="#d6455b" stroke-width="2.5" stroke-linecap="round"/><path d="M156 92 l4 -8 5 7 M180 92 l4 -8 5 7" fill="#d6455b"/><text x="172" y="164" text-anchor="middle" font-size="13" font-weight="700" fill="#22304d">對流</text><text x="172" y="182" text-anchor="middle" font-size="11.5" fill="#5a6a8a">熱水往上升</text></g><g class="vh" data-spot="rad"><circle cx="282" cy="52" r="21" fill="#ffd76a" stroke="#e0a92e" stroke-width="2"/><path d="M282 20 v-10 M282 94 v8 M250 52 h-10 M324 52 h-8 M259 29 l-7 -7 M305 29 l7 -7 M259 75 l-7 7 M305 75 l7 7" stroke="#e0a92e" stroke-width="3" stroke-linecap="round"/><circle cx="282" cy="128" r="10" fill="#ffe3c2" stroke="#e08a00" stroke-width="2"/><path d="M272 138 q10 -6 20 0 v18 h-20 Z" fill="#7fc9c8"/><text x="282" y="182" text-anchor="middle" font-size="13" font-weight="700" fill="#22304d">輻射</text></g></svg>'}
+ svg:'<svg viewBox="0 0 340 190" role="img" aria-label="熱傳播圖解"><g class="vh" data-spot="cond"><rect x="18" y="86" width="88" height="11" rx="5" fill="#b9c4d4" stroke="#48608c" stroke-width="2"/><rect x="18" y="86" width="34" height="11" rx="5" fill="#f59e0c"/><path d="M30 118 q7 -10 0 -18 q-7 8 0 18 Z" fill="#f59e0c"/><path d="M52 118 q7 -10 0 -18 q-7 8 0 18 Z" fill="#f59e0c"/><text x="62" y="146" text-anchor="middle" font-size="13" font-weight="700" fill="#22304d">傳導</text><text x="62" y="164" text-anchor="middle" font-size="11.5" fill="#5a6a8a">金屬棒加熱</text></g><g class="vh" data-spot="conv"><path d="M140 62 h64 l-8 66 a10 10 0 0 1 -10 9 h-28 a10 10 0 0 1 -10 -9 Z" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/><path d="M160 118 q12 -14 0 -28 M184 118 q12 -14 0 -28" fill="none" stroke="#d6455b" stroke-width="2.5" stroke-linecap="round"/><path d="M156 92 l4 -8 5 7 M180 92 l4 -8 5 7" fill="#d6455b"/><text x="172" y="164" text-anchor="middle" font-size="13" font-weight="700" fill="#22304d">對流</text><text x="172" y="182" text-anchor="middle" font-size="11.5" fill="#5a6a8a">熱水往上升</text></g><g class="vh" data-spot="rad"><circle cx="282" cy="52" r="21" fill="#ffd76a" stroke="#e0a92e" stroke-width="2"/><path d="M282 20 v-10 M282 94 v8 M250 52 h-10 M324 52 h-8 M259 29 l-7 -7 M305 29 l7 -7 M259 75 l-7 7 M305 75 l7 7" stroke="#e0a92e" stroke-width="3" stroke-linecap="round"/><circle cx="282" cy="128" r="10" fill="#ffe3c2" stroke="#e08a00" stroke-width="2"/><path d="M272 138 q10 -6 20 0 v18 h-20 Z" fill="#7fc9c8"/><text x="282" y="182" text-anchor="middle" font-size="13" font-weight="700" fill="#22304d">輻射</text></g></svg>'},
+'chi:1':{title:'點點看：語詞積累與數位辭典',def:'s1',spots:{
+ s1:['近義詞與反義詞：語意分辨','「欣喜」和「快樂」意思相近是近義詞；「謙虛」和「驕傲」意思相反是反義詞。造句時選對詞，句子才精準。'],
+ s2:['成語四字格：抓住典故與關鍵字','成語常來自歷史故事或寓言，例如「畫蛇添足」比喻多此一舉。先懂意思，才不會用錯場合。'],
+ s3:['數位辭典：三步驟查出正確詞義','查教育部《國語辭典簡編本》：1. 輸入字詞或部首、2. 看詞性與例句、3. 對照上下文選最適合的解釋。']},
+ svg:'<svg viewBox="0 0 340 190" role="img" aria-label="語詞積累與辭典圖解"><g class="vh" data-spot="s1"><rect x="12" y="24" width="96" height="122" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/><text x="60" y="52" text-anchor="middle" font-size="13.5" font-weight="800" fill="#20509e">近義・反義</text><rect x="22" y="64" width="76" height="26" rx="6" fill="#fff"/><text x="60" y="82" text-anchor="middle" font-size="12" font-weight="700" fill="#159a6c">欣喜 ≈ 快樂</text><rect x="22" y="98" width="76" height="26" rx="6" fill="#fff"/><text x="60" y="116" text-anchor="middle" font-size="12" font-weight="700" fill="#d6455b">謙虛 ↔ 驕傲</text><circle class="vh-dot" cx="60" cy="166" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="60" y="171" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">1</text></g><g class="vh" data-spot="s2"><rect x="122" y="24" width="96" height="122" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/><text x="170" y="52" text-anchor="middle" font-size="13.5" font-weight="800" fill="#8a4d00">成語運用</text><rect x="132" y="66" width="76" height="30" rx="6" fill="#fff"/><text x="170" y="86" text-anchor="middle" font-size="13" font-weight="700" fill="#22304d">畫蛇添足</text><text x="170" y="122" text-anchor="middle" font-size="12" fill="#5a6a8a">多此一舉</text><circle class="vh-dot" cx="170" cy="166" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="170" y="171" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">2</text></g><g class="vh" data-spot="s3"><rect x="232" y="24" width="96" height="122" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/><text x="280" y="52" text-anchor="middle" font-size="13.5" font-weight="800" fill="#0d5c42">數位辭典</text><rect x="242" y="64" width="76" height="22" rx="6" fill="#fff" stroke="#159a6c" stroke-width="1.2"/><text x="280" y="79" text-anchor="middle" font-size="11.5" fill="#22304d">① 輸入詞彙</text><text x="280" y="106" text-anchor="middle" font-size="11.5" fill="#22304d">② 讀例句</text><text x="280" y="126" text-anchor="middle" font-size="11.5" fill="#22304d">③ 對照語境</text><circle class="vh-dot" cx="280" cy="166" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="280" y="171" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">3</text></g></svg>'},
+'chi:5':{title:'點點看：抒情文的兩種表達法',def:'s1',spots:{
+ s1:['直接抒情：直接把感受說出來','用「我好難過」「真令人感動」直接表達內心情感，語氣真誠強烈，一眼就能看出作者的心情。'],
+ s2:['間接抒情（借景／借物抒情）','不直接寫「我好想念」，而是寫「月亮好圓，風吹過樹梢」，把情感寄託在景物或動作裡，更有餘韻。'],
+ s3:['童詩與散文的節奏與意象','童詩善用分行與比喻讓畫面跳出來；抒情散文則用五感細節（看、聽、聞、觸）讓讀者身歷其境。']},
+ svg:'<svg viewBox="0 0 340 190" role="img" aria-label="抒情文表達法圖解"><g class="vh" data-spot="s1"><rect x="14" y="28" width="96" height="114" rx="12" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/><text x="62" y="58" text-anchor="middle" font-size="13.5" font-weight="800" fill="#a32418">直接抒情</text><text x="62" y="88" text-anchor="middle" font-size="12.5" font-weight="700" fill="#22304d">「我好感動！」</text><text x="62" y="114" text-anchor="middle" font-size="11.5" fill="#5a6a8a">直白說出心意</text><circle class="vh-dot" cx="62" cy="164" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="62" y="169" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">1</text></g><g class="vh" data-spot="s2"><rect x="122" y="28" width="96" height="114" rx="12" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/><text x="170" y="58" text-anchor="middle" font-size="13.5" font-weight="800" fill="#20509e">借景抒情</text><circle cx="170" cy="84" r="12" fill="#ffc93c"/><text x="170" y="116" text-anchor="middle" font-size="11.5" fill="#22304d">託物言志・含蓄</text><circle class="vh-dot" cx="170" cy="164" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="170" y="169" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">2</text></g><g class="vh" data-spot="s3"><rect x="230" y="28" width="96" height="114" rx="12" fill="#ede9fe" stroke="#7c5cd6" stroke-width="2"/><text x="278" y="58" text-anchor="middle" font-size="13.5" font-weight="800" fill="#4b2f8a">童詩・散文</text><text x="278" y="88" text-anchor="middle" font-size="12" font-weight="700" fill="#22304d">五感＋比喻</text><text x="278" y="114" text-anchor="middle" font-size="11.5" fill="#5a6a8a">畫面感與節奏</text><circle class="vh-dot" cx="278" cy="164" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="278" y="169" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">3</text></g></svg>'},
+'chi:8':{title:'點點看：應用文的格式與重點',def:'s1',spots:{
+ s1:['書信五大結構：稱謂到日期','書信包含：稱謂（頂格）＋問候語＋正文＋祝福語（祝／敬祝）＋署名與日期，對長輩要用敬詞。'],
+ s2:['便條與通知：清楚交代人時地事','便條重簡明，通知要寫清楚「誰、何時、何地、做什麼事、注意事項」，才不會讓人漏看。'],
+ s3:['日記與讀書心得：寫出真實觀察','日記記錄當天印象最深的事與反思；讀書心得要有「書名摘要＋最喜歡的一段＋自己的想法」。']},
+ svg:'<svg viewBox="0 0 340 190" role="img" aria-label="應用文格式圖解"><g class="vh" data-spot="s1"><rect x="14" y="24" width="98" height="122" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/><text x="63" y="48" text-anchor="middle" font-size="13.5" font-weight="800" fill="#8a4d00">標準書信</text><text x="24" y="70" font-size="11.5" fill="#22304d">親愛的老師：</text><text x="34" y="88" font-size="11.5" fill="#5a6a8a">您好！正文…</text><text x="34" y="106" font-size="11.5" fill="#5a6a8a">敬祝 平安</text><text x="66" y="128" font-size="11.5" font-weight="700" fill="#22304d">學生 敬上</text><circle class="vh-dot" cx="63" cy="166" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="63" y="171" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">1</text></g><g class="vh" data-spot="s2"><rect x="122" y="24" width="96" height="122" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/><text x="170" y="48" text-anchor="middle" font-size="13.5" font-weight="800" fill="#20509e">通知／便條</text><text x="170" y="76" text-anchor="middle" font-size="12" font-weight="700" fill="#22304d">時・地・事</text><text x="170" y="100" text-anchor="middle" font-size="11.5" fill="#5a6a8a">簡潔明瞭</text><text x="170" y="122" text-anchor="middle" font-size="11.5" fill="#5a6a8a">不遺漏重點</text><circle class="vh-dot" cx="170" cy="166" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="170" y="171" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">2</text></g><g class="vh" data-spot="s3"><rect x="228" y="24" width="98" height="122" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/><text x="277" y="48" text-anchor="middle" font-size="13.5" font-weight="800" fill="#0d5c42">日記／心得</text><text x="277" y="78" text-anchor="middle" font-size="12" font-weight="700" fill="#22304d">摘要＋感受</text><text x="277" y="104" text-anchor="middle" font-size="11.5" fill="#5a6a8a">真實觀察</text><text x="277" y="124" text-anchor="middle" font-size="11.5" fill="#5a6a8a">生活反思</text><circle class="vh-dot" cx="277" cy="166" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="277" y="171" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">3</text></g></svg>'},
+'chi:9':{title:'點點看：古典詩文的三個切入點',def:'s1',spots:{
+ s1:['絕句與律詩：字數與押韻','五言絕句每句 5 字共 20 字，七言絕句每句 7 字共 28 字；偶數句最後一字通常押韻，讀起來朗朗上口。'],
+ s2:['對仗與意象：畫面對稱','詩詞常把「山對水」「紅對綠」並排，讓畫面更鮮明。先找出詩裡的景物，就能推敲詩人的心情。'],
+ s3:['古今詞義不同：不能望文生義','文言文裡的「走」常指「跑」，「湯」常指「熱水」。配合注釋與前後文，就能讀懂古人的智慧。']},
+ svg:'<svg viewBox="0 0 340 190" role="img" aria-label="古典詩文圖解"><g class="vh" data-spot="s1"><rect x="14" y="26" width="96" height="118" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/><text x="62" y="52" text-anchor="middle" font-size="13.5" font-weight="800" fill="#8a4d00">格律押韻</text><text x="62" y="80" text-anchor="middle" font-size="12" font-weight="700" fill="#22304d">五言／七言</text><text x="62" y="104" text-anchor="middle" font-size="11.5" fill="#5a6a8a">二、四句押韻</text><text x="62" y="126" text-anchor="middle" font-size="11.5" fill="#5a6a8a">音韻和諧</text><circle class="vh-dot" cx="62" cy="166" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="62" y="171" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">1</text></g><g class="vh" data-spot="s2"><rect x="122" y="26" width="96" height="118" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/><text x="170" y="52" text-anchor="middle" font-size="13.5" font-weight="800" fill="#20509e">意象對仗</text><text x="170" y="82" text-anchor="middle" font-size="12" font-weight="700" fill="#22304d">白日 ↔ 黃河</text><text x="170" y="108" text-anchor="middle" font-size="11.5" fill="#5a6a8a">借景寄情</text><circle class="vh-dot" cx="170" cy="166" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="170" y="171" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">2</text></g><g class="vh" data-spot="s3"><rect x="230" y="26" width="96" height="118" rx="10" fill="#ede9fe" stroke="#7c5cd6" stroke-width="2"/><text x="278" y="52" text-anchor="middle" font-size="13.5" font-weight="800" fill="#4b2f8a">古今詞義</text><text x="278" y="82" text-anchor="middle" font-size="12" font-weight="700" fill="#22304d">走 ＝ 奔跑</text><text x="278" y="106" text-anchor="middle" font-size="12" font-weight="700" fill="#22304d">湯 ＝ 熱水</text><circle class="vh-dot" cx="278" cy="166" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="278" y="171" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">3</text></g></svg>'},
+'eng:1':{title:'Tap the numbers: 60 to 1,000',def:'s1',spots:{
+ s1:['Tens: 60, 70, 80, 90 (-ty)','sixty (60), seventy (70), eighty (80), ninety (90) 都是 -ty 結尾，重音在第一音節。'],
+ s2:['Compound: 65 = sixty-five','十位數和個位數中間加連字號「-」，例如 74 是 seventy-four，99 是 ninety-nine。'],
+ s3:['Hundreds & 1,000: hundred / thousand','100 是 one hundred，350 是 three hundred (and) fifty，1,000 是 one thousand。']},
+ svg:'<svg viewBox="0 0 340 190" role="img" aria-label="英語數字60到1000圖解"><g class="vh" data-spot="s1"><rect x="14" y="28" width="96" height="114" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/><text x="62" y="64" text-anchor="middle" font-size="24" font-weight="900" fill="#20509e">60–90</text><text x="62" y="96" text-anchor="middle" font-size="13" font-weight="700" fill="#22304d">sixty ~ ninety</text><text x="62" y="120" text-anchor="middle" font-size="11.5" fill="#5a6a8a">-ty 結尾</text><circle class="vh-dot" cx="62" cy="164" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="62" y="169" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">1</text></g><g class="vh" data-spot="s2"><rect x="122" y="28" width="96" height="114" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/><text x="170" y="64" text-anchor="middle" font-size="26" font-weight="900" fill="#8a4d00">65</text><text x="170" y="96" text-anchor="middle" font-size="13" font-weight="700" fill="#22304d">sixty-five</text><text x="170" y="120" text-anchor="middle" font-size="11.5" fill="#5a6a8a">十位 - 個位</text><circle class="vh-dot" cx="170" cy="164" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="170" y="169" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">2</text></g><g class="vh" data-spot="s3"><rect x="230" y="28" width="96" height="114" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/><text x="278" y="64" text-anchor="middle" font-size="22" font-weight="900" fill="#0d5c42">100~1000</text><text x="278" y="96" text-anchor="middle" font-size="12.5" font-weight="700" fill="#22304d">hundred</text><text x="278" y="118" text-anchor="middle" font-size="12.5" font-weight="700" fill="#22304d">thousand</text><circle class="vh-dot" cx="278" cy="164" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="278" y="169" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">3</text></g></svg>'},
+'eng:4':{title:'Tap the cards: Animals & How many',def:'s1',spots:{
+ s1:['How many + 複數名詞?','問數量用 How many，後面名詞要加 s：How many lions are there?'],
+ s2:['Regular Plural (+s / +es)','大部分動物直接加 s（dogs, cats, tigers）；字尾 s/x/ch/sh 加 es（foxes）。'],
+ s3:['There are + 複數數量','回答兩隻以上用 There are：There are three monkeys / five elephants.']},
+ svg:'<svg viewBox="0 0 340 190" role="img" aria-label="動物與數量英語圖解"><g class="vh" data-spot="s1"><rect x="14" y="28" width="96" height="114" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/><text x="62" y="58" text-anchor="middle" font-size="13.5" font-weight="800" fill="#20509e">問數量</text><text x="62" y="88" text-anchor="middle" font-size="13" font-weight="700" fill="#22304d">How many</text><text x="62" y="112" text-anchor="middle" font-size="12" fill="#5a6a8a">lions / cats?</text><circle class="vh-dot" cx="62" cy="164" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="62" y="169" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">1</text></g><g class="vh" data-spot="s2"><rect x="122" y="28" width="96" height="114" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/><text x="170" y="58" text-anchor="middle" font-size="13.5" font-weight="800" fill="#8a4d00">複數變化</text><text x="170" y="88" text-anchor="middle" font-size="13" font-weight="700" fill="#22304d">dog → dogs</text><text x="170" y="112" text-anchor="middle" font-size="13" font-weight="700" fill="#22304d">fox → foxes</text><circle class="vh-dot" cx="170" cy="164" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="170" y="169" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">2</text></g><g class="vh" data-spot="s3"><rect x="230" y="28" width="96" height="114" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/><text x="278" y="58" text-anchor="middle" font-size="13.5" font-weight="800" fill="#0d5c42">回答句型</text><text x="278" y="88" text-anchor="middle" font-size="12.5" font-weight="700" fill="#22304d">There are</text><text x="278" y="112" text-anchor="middle" font-size="12" fill="#5a6a8a">three tigers.</text><circle class="vh-dot" cx="278" cy="164" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="278" y="169" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">3</text></g></svg>'},
+'eng:7':{title:'Tap the cards: Whose & Possessives',def:'s1',spots:{
+ s1:['Whose ... is this?（這是誰的？）','問物品屬於誰用 Whose，例如：Whose pencil is this? / Whose shoes are these?'],
+ s2:['所有格代名詞 my / your / his / her','my bag（我的）、your book（你的）、his cap（他的）、her pen（她的）。'],
+ s3:['人名加 \'s 表示「……的」','在人名後加 \'s 就是所有格：It is Amy\'s ruler.（這是 Amy 的尺。）']},
+ svg:'<svg viewBox="0 0 340 190" role="img" aria-label="物品與所有格英語圖解"><g class="vh" data-spot="s1"><rect x="14" y="28" width="96" height="114" rx="10" fill="#ede9fe" stroke="#7c5cd6" stroke-width="2"/><text x="62" y="58" text-anchor="middle" font-size="13.5" font-weight="800" fill="#4b2f8a">問句開頭</text><text x="62" y="88" text-anchor="middle" font-size="14" font-weight="800" fill="#22304d">Whose...?</text><text x="62" y="114" text-anchor="middle" font-size="11.5" fill="#5a6a8a">這是誰的？</text><circle class="vh-dot" cx="62" cy="164" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="62" y="169" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">1</text></g><g class="vh" data-spot="s2"><rect x="122" y="28" width="96" height="114" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/><text x="170" y="58" text-anchor="middle" font-size="13.5" font-weight="800" fill="#20509e">所有格</text><text x="170" y="84" text-anchor="middle" font-size="12.5" font-weight="700" fill="#22304d">my / your</text><text x="170" y="108" text-anchor="middle" font-size="12.5" font-weight="700" fill="#22304d">his / her</text><circle class="vh-dot" cx="170" cy="164" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="170" y="169" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">2</text></g><g class="vh" data-spot="s3"><rect x="230" y="28" width="96" height="114" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/><text x="278" y="58" text-anchor="middle" font-size="13.5" font-weight="800" fill="#8a4d00">人名所有格</text><text x="278" y="88" text-anchor="middle" font-size="14" font-weight="800" fill="#22304d">Amy\'s</text><text x="278" y="114" text-anchor="middle" font-size="11.5" fill="#5a6a8a">人名 ＋ \'s</text><circle class="vh-dot" cx="278" cy="164" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="278" y="169" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">3</text></g></svg>'},
+'eng:8':{title:'Tap the steps: Reading Stories & Chants',def:'s1',spots:{
+ s1:['1. Who & Where（人物與地點）','讀故事先圈出主角是誰（Who）和故事發生的地點（Where），立刻掌握背景。'],
+ s2:['2. What happened（發生什麼事）','找出動詞與關鍵句，了解主角想做什麼、遇到什麼問題。'],
+ s3:['3. Rhythm & Rhyme（歌謠押韻）','歌謠和韻文常有重複句型與押韻字（如 cat / hat），大聲念出來更有語感。']},
+ svg:'<svg viewBox="0 0 340 190" role="img" aria-label="英語短文故事閱讀圖解"><g class="vh" data-spot="s1"><rect x="14" y="28" width="92" height="114" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/><text x="60" y="58" text-anchor="middle" font-size="13.5" font-weight="800" fill="#20509e">Who / Where</text><text x="60" y="88" text-anchor="middle" font-size="12" font-weight="700" fill="#22304d">先找人物地點</text><text x="60" y="114" text-anchor="middle" font-size="11.5" fill="#5a6a8a">建立場景</text><circle class="vh-dot" cx="60" cy="164" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="60" y="169" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">1</text></g><polygon points="111,85 119,80 119,90" fill="#5a6a8a" transform="rotate(180 115 85)"/><g class="vh" data-spot="s2"><rect x="124" y="28" width="92" height="114" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/><text x="170" y="58" text-anchor="middle" font-size="13.5" font-weight="800" fill="#0d5c42">What</text><text x="170" y="88" text-anchor="middle" font-size="12" font-weight="700" fill="#22304d">抓出關鍵動詞</text><text x="170" y="114" text-anchor="middle" font-size="11.5" fill="#5a6a8a">看懂事件經過</text><circle class="vh-dot" cx="170" cy="164" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="170" y="169" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">2</text></g><polygon points="221,85 229,80 229,90" fill="#5a6a8a" transform="rotate(180 225 85)"/><g class="vh" data-spot="s3"><rect x="234" y="28" width="92" height="114" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/><text x="280" y="58" text-anchor="middle" font-size="13.5" font-weight="800" fill="#8a4d00">Rhyme</text><text x="280" y="88" text-anchor="middle" font-size="12.5" font-weight="700" fill="#22304d">cat / hat</text><text x="280" y="114" text-anchor="middle" font-size="11.5" fill="#5a6a8a">朗讀抓押韻</text><circle class="vh-dot" cx="280" cy="164" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="280" y="169" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">3</text></g></svg>'},
+'soc:3':{title:'點點看：生活中的三種規範',def:'s1',spots:{
+ s1:['風俗習慣：傳統禮節','如過年圍爐、端午掛艾草，大家約定俗成，不遵守不會被罰錢，但能凝聚情感。'],
+ s2:['倫理道德：內心良心','如讓座給長輩、誠實不說謊，靠自我約束與社會讚美或輿論來維持。'],
+ s3:['法律：國家強制力','由立法院制定，人人都必須遵守，違反會受到罰鍰、徒刑等公權力處罰。']},
+ svg:'<svg viewBox="0 0 340 190" role="img" aria-label="生活規範三層次圖解"><g class="vh" data-spot="s1"><rect x="14" y="28" width="96" height="114" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/><text x="62" y="58" text-anchor="middle" font-size="13.5" font-weight="800" fill="#8a4d00">風俗習慣</text><text x="62" y="88" text-anchor="middle" font-size="12" font-weight="700" fill="#22304d">過年・節慶</text><text x="62" y="114" text-anchor="middle" font-size="11.5" fill="#5a6a8a">約定俗成</text><circle class="vh-dot" cx="62" cy="164" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="62" y="169" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">1</text></g><g class="vh" data-spot="s2"><rect x="122" y="28" width="96" height="114" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/><text x="170" y="58" text-anchor="middle" font-size="13.5" font-weight="800" fill="#0d5c42">倫理道德</text><text x="170" y="88" text-anchor="middle" font-size="12" font-weight="700" fill="#22304d">讓座・誠實</text><text x="170" y="114" text-anchor="middle" font-size="11.5" fill="#5a6a8a">良心自我約束</text><circle class="vh-dot" cx="170" cy="164" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="170" y="169" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">2</text></g><g class="vh" data-spot="s3"><rect x="230" y="28" width="96" height="114" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/><text x="278" y="58" text-anchor="middle" font-size="13.5" font-weight="800" fill="#a32418">國家法律</text><text x="278" y="88" text-anchor="middle" font-size="12" font-weight="700" fill="#22304d">交通・刑法</text><text x="278" y="114" text-anchor="middle" font-size="11.5" fill="#5a6a8a">具強制處罰力</text><circle class="vh-dot" cx="278" cy="164" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="278" y="169" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">3</text></g></svg>'},
+'soc:4':{title:'點點看：人民的權利與義務',def:'s1',spots:{
+ s1:['四大基本權利：平等、自由、受益、參政','憲法保障人民享有平等權、言論與居住自由權、受教育與工作權，以及滿 20 歲投票的參政權。'],
+ s2:['三大基本義務：納稅、服兵役、受國民教育','享權利也要盡義務：依法繳稅建設國家、役男服兵役保衛家園，而受國民教育同時是權利也是義務。'],
+ s3:['兒童權利公約：被保護與表意權','兒童有受保護、受教育、遊戲與表達意見的權利，大人應傾聽孩子的聲音。']},
+ svg:'<svg viewBox="0 0 340 190" role="img" aria-label="權利與義務圖解"><g class="vh" data-spot="s1"><rect x="14" y="26" width="98" height="118" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/><text x="63" y="54" text-anchor="middle" font-size="13.5" font-weight="800" fill="#20509e">基本權利</text><text x="63" y="82" text-anchor="middle" font-size="12" font-weight="700" fill="#22304d">平等・自由</text><text x="63" y="106" text-anchor="middle" font-size="12" font-weight="700" fill="#22304d">受益・參政</text><circle class="vh-dot" cx="63" cy="166" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="63" y="171" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">1</text></g><g class="vh" data-spot="s2"><rect x="122" y="26" width="98" height="118" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/><text x="171" y="54" text-anchor="middle" font-size="13.5" font-weight="800" fill="#8a4d00">基本義務</text><text x="171" y="82" text-anchor="middle" font-size="12" font-weight="700" fill="#22304d">納稅・服兵役</text><text x="171" y="106" text-anchor="middle" font-size="12" font-weight="700" fill="#22304d">受國民教育</text><circle class="vh-dot" cx="171" cy="166" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="171" y="171" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">2</text></g><g class="vh" data-spot="s3"><rect x="230" y="26" width="96" height="118" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/><text x="278" y="54" text-anchor="middle" font-size="13.5" font-weight="800" fill="#0d5c42">兒童權利</text><text x="278" y="82" text-anchor="middle" font-size="12" font-weight="700" fill="#22304d">受保護與教育</text><text x="278" y="106" text-anchor="middle" font-size="12" font-weight="700" fill="#22304d">表達意見</text><circle class="vh-dot" cx="278" cy="166" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="278" y="171" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">3</text></g></svg>'},
+'soc:7':{title:'點點看：鄭氏時期到清帝國時期',def:'s1',spots:{
+ s1:['鄭氏時期（1661–1683）：軍屯與文教','鄭成功擊退荷蘭人後，推行「寓兵於農」屯墾並建全臺首學「臺南孔廟」，漢人大量移墾。'],
+ s2:['清領前期：消極治臺與渡臺禁令','清朝初期頒布渡臺禁令限制攜眷，但漢人仍冒險渡海，並興建八堡圳、瑠公圳等水利設施。'],
+ s3:['清領後期：開港通商與現代化建設','開港後茶、糖、樟腦外銷；沈葆楨、劉銘傳推動建鐵路、設電報與郵政，開啟臺灣現代化。']},
+ svg:'<svg viewBox="0 0 340 190" role="img" aria-label="鄭氏與清領時期時間軸"><line x1="24" y1="90" x2="316" y2="90" stroke="#5a6a8a" stroke-width="3"/><g class="vh" data-spot="s1"><rect x="14" y="24" width="94" height="54" rx="8" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/><text x="61" y="46" text-anchor="middle" font-size="13" font-weight="800" fill="#a32418">鄭氏時期</text><text x="61" y="65" text-anchor="middle" font-size="11.5" fill="#22304d">屯墾・孔廟</text><circle cx="61" cy="90" r="6" fill="#d6455b"/><circle class="vh-dot" cx="61" cy="126" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="61" y="131" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">1</text></g><g class="vh" data-spot="s2"><rect x="123" y="24" width="94" height="54" rx="8" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/><text x="170" y="46" text-anchor="middle" font-size="13" font-weight="800" fill="#8a4d00">清領前期</text><text x="170" y="65" text-anchor="middle" font-size="11.5" fill="#22304d">水圳・移墾</text><circle cx="170" cy="90" r="6" fill="#e08a00"/><circle class="vh-dot" cx="170" cy="126" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="170" y="131" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">2</text></g><g class="vh" data-spot="s3"><rect x="232" y="24" width="94" height="54" rx="8" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/><text x="279" y="46" text-anchor="middle" font-size="13" font-weight="800" fill="#20509e">清領後期</text><text x="279" y="65" text-anchor="middle" font-size="11.5" fill="#22304d">開港・鐵路</text><circle cx="279" cy="90" r="6" fill="#2d7ff9"/><circle class="vh-dot" cx="279" cy="126" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="279" y="131" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">3</text></g><text x="170" y="168" text-anchor="middle" font-size="12" fill="#5a6a8a">1661 ──────▶ 1683 ──────▶ 1895</text></svg>'},
+'sci:1':{title:'點點看：動物的繁殖與遺傳',def:'s1',spots:{
+ s1:['卵生動物：靠卵裡的養分長大','鳥類、爬蟲類、兩棲類和大多數魚類都是卵生，受精卵在母體外孵化。'],
+ s2:['胎生動物：在母體子宮長大','哺乳類（人、狗、鯨魚）大多是胎生，胎兒透過臍帶從母體獲得養分，出生後喝母乳長大。'],
+ s3:['性狀遺傳：像爸爸也像媽媽','雙眼皮、酒窩、捲舌等特徵會透過基因遺傳給下一代，但兄弟姊妹的組合仍各有不同。']},
+ svg:'<svg viewBox="0 0 340 190" role="img" aria-label="動物繁殖與遺傳圖解"><g class="vh" data-spot="s1"><rect x="14" y="26" width="96" height="118" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/><ellipse cx="62" cy="74" rx="18" ry="24" fill="#fff" stroke="#e08a00" stroke-width="2"/><text x="62" y="46" text-anchor="middle" font-size="13.5" font-weight="800" fill="#8a4d00">卵生</text><text x="62" y="122" text-anchor="middle" font-size="11.5" fill="#5a6a8a">鳥・蛙・魚・龜</text><circle class="vh-dot" cx="62" cy="166" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="62" y="171" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">1</text></g><g class="vh" data-spot="s2"><rect x="122" y="26" width="96" height="118" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/><text x="170" y="46" text-anchor="middle" font-size="13.5" font-weight="800" fill="#a32418">胎生</text><circle cx="170" cy="76" r="20" fill="#ffd9e2" stroke="#d6455b" stroke-width="2"/><text x="170" y="81" text-anchor="middle" font-size="12" font-weight="700" fill="#a32418">哺乳類</text><text x="170" y="122" text-anchor="middle" font-size="11.5" fill="#5a6a8a">子宮・臍帶</text><circle class="vh-dot" cx="170" cy="166" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="170" y="171" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">2</text></g><g class="vh" data-spot="s3"><rect x="230" y="26" width="96" height="118" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/><text x="278" y="46" text-anchor="middle" font-size="13.5" font-weight="800" fill="#20509e">性狀遺傳</text><text x="278" y="78" text-anchor="middle" font-size="12" font-weight="700" fill="#22304d">雙眼皮・捲舌</text><text x="278" y="104" text-anchor="middle" font-size="11.5" fill="#5a6a8a">親代傳給子代</text><circle class="vh-dot" cx="278" cy="166" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="278" y="171" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">3</text></g></svg>'},
+'sci:2':{title:'點點看：聲音的產生與三要素',def:'s1',spots:{
+ s1:['聲音由物體振動產生','拍鼓、撥吉他弦或說話時聲帶振動，都能產生聲音；聲音需靠空氣、水或固體等介質傳播。'],
+ s2:['響度（大小聲）看振幅','用力敲鼓振幅大，聲音就大聲（分貝數高）；輕輕敲振幅小，聲音就小聲。'],
+ s3:['音調（高低音）看快慢與長短','弦越短、越細、越緊，振動越快，音調越高；反之越長、越粗、越鬆，音調越低。']},
+ svg:'<svg viewBox="0 0 340 190" role="img" aria-label="聲音三要素圖解"><g class="vh" data-spot="s1"><rect x="14" y="26" width="96" height="118" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/><text x="62" y="50" text-anchor="middle" font-size="13.5" font-weight="800" fill="#20509e">振動發聲</text><path d="M26 84 Q42 62 58 84 T90 84" fill="none" stroke="#2d7ff9" stroke-width="2.5"/><text x="62" y="122" text-anchor="middle" font-size="11.5" fill="#5a6a8a">需介質傳播</text><circle class="vh-dot" cx="62" cy="166" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="62" y="171" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">1</text></g><g class="vh" data-spot="s2"><rect x="122" y="26" width="96" height="118" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/><text x="170" y="50" text-anchor="middle" font-size="13.5" font-weight="800" fill="#8a4d00">響度(大小)</text><path d="M134 86 Q152 54 170 86 T206 86" fill="none" stroke="#e08a00" stroke-width="3"/><text x="170" y="122" text-anchor="middle" font-size="11.5" fill="#5a6a8a">振幅越大越大聲</text><circle class="vh-dot" cx="170" cy="166" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="170" y="171" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">2</text></g><g class="vh" data-spot="s3"><rect x="230" y="26" width="96" height="118" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/><text x="278" y="50" text-anchor="middle" font-size="13.5" font-weight="800" fill="#0d5c42">音調(高低)</text><path d="M242 86 Q251 68 260 86 T278 86 T296 86 T314 86" fill="none" stroke="#159a6c" stroke-width="2.5"/><text x="278" y="122" text-anchor="middle" font-size="11.5" fill="#5a6a8a">短細緊 → 音調高</text><circle class="vh-dot" cx="278" cy="166" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="278" y="171" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">3</text></g></svg>'},
+'sci:5':{title:'點點看：鐵生鏽的條件與防鏽',def:'s1',spots:{
+ s1:['鐵生鏽需要「水＋空氣(氧氣)」','鐵釘放在同時有水與空氣的環境最容易生鏽；只接觸乾燥空氣或煮沸隔絕空氣的水中，都不易生鏽。'],
+ s2:['酸性物質會加速生鏽','沾到醋或鹽水會讓鐵生鏽得更快，所以海邊的鐵欄杆特別容易鏽蝕。'],
+ s3:['防鏽方法：隔絕水與空氣','擦乾保持乾燥、上油漆、塗抹防鏽油或電鍍，都是把鐵和水分、空氣隔開的方法。']},
+ svg:'<svg viewBox="0 0 340 190" role="img" aria-label="生鏽條件與防鏽圖解"><g class="vh" data-spot="s1"><rect x="14" y="26" width="96" height="118" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/><text x="62" y="52" text-anchor="middle" font-size="13.5" font-weight="800" fill="#a32418">生鏽條件</text><text x="62" y="84" text-anchor="middle" font-size="13" font-weight="700" fill="#22304d">水 ＋ 空氣</text><text x="62" y="114" text-anchor="middle" font-size="11.5" fill="#5a6a8a">缺一就難生鏽</text><circle class="vh-dot" cx="62" cy="166" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="62" y="171" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">1</text></g><g class="vh" data-spot="s2"><rect x="122" y="26" width="96" height="118" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/><text x="170" y="52" text-anchor="middle" font-size="13.5" font-weight="800" fill="#8a4d00">加速因素</text><text x="170" y="84" text-anchor="middle" font-size="12.5" font-weight="700" fill="#22304d">酸性・鹽水</text><text x="170" y="114" text-anchor="middle" font-size="11.5" fill="#5a6a8a">氧化反應加快</text><circle class="vh-dot" cx="170" cy="166" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="170" y="171" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">2</text></g><g class="vh" data-spot="s3"><rect x="230" y="26" width="96" height="118" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/><text x="278" y="52" text-anchor="middle" font-size="13.5" font-weight="800" fill="#0d5c42">防鏽方法</text><text x="278" y="84" text-anchor="middle" font-size="12.5" font-weight="700" fill="#22304d">油漆・上油</text><text x="278" y="114" text-anchor="middle" font-size="11.5" fill="#5a6a8a">隔絕水與氧氣</text><circle class="vh-dot" cx="278" cy="166" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="278" y="171" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">3</text></g></svg>'},
+'sci:8':{title:'點點看：岩石、礦物與地表變動',def:'s1',spots:{
+ s1:['三大岩類：火成、沉積、變質岩','岩漿冷卻變火成岩（花崗岩）；泥沙堆積壓實變沉積岩（砂岩、頁岩）；高溫高壓變質成變質岩（大理岩）。'],
+ s2:['風化、侵蝕與搬運堆積','風與流水會把岩石磨碎（風化）、帶走（侵蝕搬運），在下游或海邊堆積成三角洲與沙灘。'],
+ s3:['地震與板塊運動','臺灣位於板塊交界處，地震頻繁；地震發生時應立即「趴下、掩護、穩住」。']},
+ svg:'<svg viewBox="0 0 340 190" role="img" aria-label="岩石與地表變動圖解"><g class="vh" data-spot="s1"><rect x="14" y="26" width="96" height="118" rx="10" fill="#ede9fe" stroke="#7c5cd6" stroke-width="2"/><text x="62" y="50" text-anchor="middle" font-size="13.5" font-weight="800" fill="#4b2f8a">三大岩類</text><text x="62" y="78" text-anchor="middle" font-size="12" font-weight="700" fill="#22304d">火成岩・沉積岩</text><text x="62" y="102" text-anchor="middle" font-size="12" font-weight="700" fill="#22304d">變質岩</text><circle class="vh-dot" cx="62" cy="166" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="62" y="171" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">1</text></g><g class="vh" data-spot="s2"><rect x="122" y="26" width="96" height="118" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/><text x="170" y="50" text-anchor="middle" font-size="13.5" font-weight="800" fill="#20509e">外營力作用</text><text x="170" y="78" text-anchor="middle" font-size="12" font-weight="700" fill="#22304d">風化 → 侵蝕</text><text x="170" y="102" text-anchor="middle" font-size="12" font-weight="700" fill="#22304d">搬運 → 堆積</text><circle class="vh-dot" cx="170" cy="166" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="170" y="171" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">2</text></g><g class="vh" data-spot="s3"><rect x="230" y="26" width="96" height="118" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/><text x="278" y="50" text-anchor="middle" font-size="13.5" font-weight="800" fill="#a32418">地震防災</text><text x="278" y="78" text-anchor="middle" font-size="12" font-weight="700" fill="#22304d">趴下・掩護</text><text x="278" y="102" text-anchor="middle" font-size="12" font-weight="700" fill="#22304d">穩住</text><circle class="vh-dot" cx="278" cy="166" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="278" y="171" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">3</text></g></svg>'}
 };
 </script>
 <script>
 /* ============ 每個觀念的「看範例圖」：自繪 SVG，預設隱藏，點了才打開 ============ */
 function figSvg(h,inner,label){return '<svg viewBox="0 0 340 '+h+'" role="img" aria-label="'+label+'">'+inner+'</svg>';}
+window.figSvg=figSvg;
 function figDots(rows,cols,x0,y0,dx,dy,r,fill){var s='';for(var i=0;i<rows;i++){for(var j=0;j<cols;j++){s+='<circle cx="'+(x0+j*dx)+'" cy="'+(y0+i*dy)+'" r="'+r+'" fill="'+fill+'"/>';}}return s;}
-var FIG={
+var FIG=window.FIG=window.FIG||{
 quad360:function(){return {cap:'四邊形畫一條對角線，就被分成兩個三角形，每個三角形內角和 180°，所以四邊形內角和 ＝ 180° × 2 ＝ 360°。',svg:figSvg(205,'<polygon points="70,150 95,50 275,42 255,155" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2.5" stroke-linejoin="round"/><polygon points="95,50 275,42 255,155" fill="#ffe1a8" opacity="0.75"/><line x1="95" y1="50" x2="255" y2="155" stroke="#d6455b" stroke-width="2.5" stroke-dasharray="6 4"/><text x="120" y="105" font-size="13" font-weight="700" fill="#20509e">三角形 ①</text><text x="205" y="95" font-size="13" font-weight="700" fill="#8a4d00">三角形 ②</text><text x="82" y="140" font-size="12.5" font-weight="700" fill="#22304d">80°</text><text x="102" y="66" font-size="12.5" font-weight="700" fill="#22304d">100°</text><text x="238" y="58" font-size="12.5" font-weight="700" fill="#22304d">80°</text><text x="228" y="146" font-size="12.5" font-weight="700" fill="#22304d">100°</text><text x="170" y="188" text-anchor="middle" font-size="14" font-weight="700" fill="#22304d">80°＋100°＋80°＋100° ＝ 360°</text>','四邊形內角和範例圖')};},
 tri:function(){return {cap:'三角形三個角加起來永遠是 180°：60°＋70°＋50°＝180°。',svg:figSvg(185,'<polygon points="60,150 280,150 150,45" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2.5" stroke-linejoin="round"/><text x="80" y="140" font-size="13" font-weight="700" fill="#20509e">60°</text><text x="238" y="140" font-size="13" font-weight="700" fill="#20509e">50°</text><text x="150" y="72" text-anchor="middle" font-size="13" font-weight="700" fill="#20509e">70°</text><text x="170" y="172" text-anchor="middle" font-size="13.5" font-weight="700" fill="#22304d">三個角和 ＝ 180°</text>','三角形內角和範例圖')};},
 sector:function(){return {cap:'扇形像一塊披薩：兩條半徑加一段圓弧。90° 的扇形是 1/4 個圓，180° 是半圓。',svg:figSvg(185,'<circle cx="105" cy="95" r="62" fill="#eef4fd" stroke="#8aa5c4" stroke-width="2"/><path d="M105 95 L105 33 A62 62 0 0 1 167 95 Z" fill="#ffe1a8" stroke="#e08a00" stroke-width="2.5" stroke-linejoin="round"/><text x="122" y="86" font-size="12.5" font-weight="700" fill="#8a4d00">90°</text><text x="105" y="175" text-anchor="middle" font-size="13" font-weight="700" fill="#22304d">扇形（圓心角 90°）</text><path d="M235 130 A55 55 0 0 1 235 40 Z" fill="#ffd9e2" stroke="#d6455b" stroke-width="2.5" stroke-linejoin="round"/><line x1="235" y1="130" x2="235" y2="40" stroke="#d6455b" stroke-width="2"/><text x="262" y="90" font-size="12.5" font-weight="700" fill="#a32418">180°</text><text x="262" y="175" text-anchor="middle" font-size="13" font-weight="700" fill="#22304d">半圓</text>','扇形範例圖')};},
@@ -1783,7 +1860,7 @@ generic:function(subj){if(subj==='sci')return FIG.animal();if(subj==='soc')retur
 /* 範例圖配對表：逐觀念人工核定（去重複版）。
    規則：同一個單元裡，同一張圖只能出現一次，只放在跟它最直接相關的那一個觀念；
    其他觀念即使主題相近也不重複貼同一張圖，沒有合適又不同的圖就留 null，不顯示範例圖。 */
-var FIGMAP={
+var FIGMAP=window.FIGMAP=window.FIGMAP||{
 math:[['place','numline',null,'round',null],
 ['factor',null,null,null],
 ['fraction',null,null,null],
@@ -1839,18 +1916,19 @@ sci:[['animal',null,null],
 ['heat',null,null]]
 };
 function getGradeFigMap(g){
-  if(g===6) return window.FIGMAP6;
-  if(g===7) return window.FIGMAP7;
-  if(g===8) return window.FIGMAP8;
-  if(g===9) return window.FIGMAP9;
-  return FIGMAP;
+  g=g||5;
+  if(g===5) return window.FIGMAP||FIGMAP;
+  return window['FIGMAP'+g]||null;
 }
 function conceptFigure(subj,uidx,ci,title,text){
-  var map=getGradeFigMap(window.CUR_GRADE||5);
+  var g=window.CUR_GRADE||5;
+  var map=getGradeFigMap(g);
   var m=map&&map[subj]; if(!m)return null;
   var row=m[uidx]; if(!row)return null;
-  var name=row[ci]; if(!name||!FIG[name])return null;
-  return FIG[name]();
+  var name=row[ci]; if(!name)return null;
+  var fn=(typeof name==='function')?name:((window.FIG&&window.FIG[name])||FIG[name]);
+  if(typeof fn!=='function')return null;
+  return fn(subj,uidx,ci,title,text);
 }
 window.conceptFigure=conceptFigure;
 </script>
@@ -2762,6 +2840,282 @@ window.VISUALS['g6-math:11']={title:'點點看：柱體體積和圓形圖',def:'
  pr:['三角柱：底面是三角形','底面是直角三角形（6×8÷2 ＝ 24），乘以柱長 10 ＝ 240。先認出哪個面是底面，是柱體題的第一步。'],
  pi:['圓形圖：百分率 × 360°','零用錢占 40%，圓心角 ＝ 40% × 360° ＝ 144°。畫圓形圖先算角度，再用量角器畫。']},
  svg:'<svg viewBox="0 0 340 190" role="img" aria-label="柱體與圓形圖圖解"><g class="vh" data-spot="cy"><path d="M28 52 L28 128 A34 9 0 0 0 96 128 L96 52" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2.5"/><ellipse cx="62" cy="52" rx="34" ry="9" fill="#bcd7fb" stroke="#2d7ff9" stroke-width="2.5"/><text x="62" y="156" text-anchor="middle" font-size="12.5" font-weight="700" fill="#22304d">圓柱</text><circle class="vh-dot" cx="62" cy="174" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="62" y="179" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">1</text></g><g class="vh" data-spot="pr"><polygon points="150,128 196,128 150,74" fill="#ffd9a0" stroke="#e08a00" stroke-width="2.5" stroke-linejoin="round"/><polygon points="182,106 228,106 182,52" fill="#e8eefb" stroke="#8aa5c4" stroke-width="2"/><line x1="150" y1="128" x2="182" y2="106" stroke="#8aa5c4" stroke-width="2"/><line x1="196" y1="128" x2="228" y2="106" stroke="#8aa5c4" stroke-width="2"/><line x1="150" y1="74" x2="182" y2="52" stroke="#8aa5c4" stroke-width="2"/><text x="188" y="156" text-anchor="middle" font-size="12.5" font-weight="700" fill="#22304d">三角柱</text><circle class="vh-dot" cx="188" cy="174" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="188" y="179" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">2</text></g><g class="vh" data-spot="pi"><path d="M282 92 L282 44 A48 48 0 0 1 311 128 Z" fill="#ffd9a0" stroke="#e08a00" stroke-width="2"/><path d="M282 92 L311 128 A48 48 0 0 1 241 106 Z" fill="#bfe3c8" stroke="#159a6c" stroke-width="2"/><path d="M282 92 L241 106 A48 48 0 0 1 282 44 Z" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/><text x="282" y="156" text-anchor="middle" font-size="12.5" font-weight="700" fill="#22304d">圓形圖</text><circle class="vh-dot" cx="282" cy="174" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="282" y="179" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">3</text></g></svg>'};
+
+(function(){
+  var PAL=[
+    {bg:'#dbeafe',bd:'#2d7ff9',hd:'#20509e'},
+    {bg:'#fff3d6',bd:'#e08a00',hd:'#8a4d00'},
+    {bg:'#d1fae5',bd:'#159a6c',hd:'#0d5c42'},
+    {bg:'#ffe4e6',bd:'#d6455b',hd:'#a32418'},
+    {bg:'#ede9fe',bd:'#7c5cd6',hd:'#4b2f8a'}
+  ];
+  function estW(s,fs){
+    var w=0;
+    for(var i=0;i<s.length;i++) w+=(s.charCodeAt(i)>127?1:0.58)*fs;
+    return w;
+  }
+  function fitFs(s,maxW,baseFs){
+    var w=estW(s,baseFs);
+    return w>maxW?Math.max(8.5,Math.floor(baseFs*(maxW/w)*10)/10):baseFs;
+  }
+  function triViz(title,c1,c2,c3,arrow){
+    var cs=[c1,c2,c3], spots={}, svg='<svg viewBox="0 0 340 190" role="img" aria-label="'+title+'">';
+    cs.forEach(function(c,idx){
+      var x=10+idx*110, cx=x+50, p=PAL[c.p||idx];
+      var k='s'+(idx+1);
+      spots[k]=[c.h,c.d];
+      svg+='<g class="vh" data-spot="'+k+'">';
+      svg+='<rect x="'+x+'" y="26" width="100" height="118" rx="10" fill="'+p.bg+'" stroke="'+p.bd+'" stroke-width="2"/>';
+      svg+='<text x="'+cx+'" y="52" text-anchor="middle" font-size="'+fitFs(c.t,90,13)+'" font-weight="800" fill="'+p.hd+'">'+c.t+'</text>';
+      svg+='<text x="'+cx+'" y="84" text-anchor="middle" font-size="'+fitFs(c.l1,90,12)+'" font-weight="700" fill="#22304d">'+c.l1+'</text>';
+      if(c.l2) svg+='<text x="'+cx+'" y="108" text-anchor="middle" font-size="'+fitFs(c.l2,90,11.5)+'" fill="#5a6a8a">'+c.l2+'</text>';
+      svg+='<circle class="vh-dot" cx="'+cx+'" cy="166" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>';
+      svg+='<text x="'+cx+'" y="171" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">'+(idx+1)+'</text></g>';
+      if(arrow&&idx<2){
+        var ax=x+101;
+        svg+='<polygon points="'+ax+',81 '+(ax+8)+',85 '+ax+',89" fill="#5a6a8a"/>';
+      }
+    });
+    svg+='</svg>';
+    return {title:title,def:'s1',spots:spots,svg:svg};
+  }
+  var V=window.VISUALS;
+
+  /* ---- 小六國語 g6-chi:0..9 ---- */
+  V['g6-chi:0']=triViz('點點看：識字、部首與字形分辨',
+    {t:'部首表義',l1:'木・氵・心',l2:'猜字的大方向',h:'部首表義：先看字的意思類別',d:'木部多與樹木相關，氵多與水相關，心/忄多與心情相關；遇到不認識的字先看部首。',p:0},
+    {t:'聲旁表音',l1:'青→清・晴',l2:'讀音有線索',h:'聲旁表音：形聲字占大多數',d:'「清、晴、情、請」都以「青」為聲旁，讀音相近但部首不同、意思就不同。',p:1},
+    {t:'形近字辨析',l1:'辯・辨・瓣',l2:'中間部件不同',h:'形近字：比對微小筆畫差異',d:'「言」字旁為辯論，「刀」字旁為分辨，「瓜」字旁為花瓣；寫前先想字義就不寫錯。',p:2},false);
+  V['g6-chi:1']=triViz('點點看：多音字、多義字與詞類',
+    {t:'多音字',l1:'長(zhǎng/cháng)',l2:'依詞義選讀音',h:'多音字：同一個字有不同讀音',d:'「長大」讀 zhǎng，「長短」讀 cháng；「重複」讀 chóng，「重量」讀 zhòng，要看整個詞語來判斷。',p:0},
+    {t:'一字多義',l1:'「打」電話',l2:'「打」球・打掃',h:'多義字：放進句子看語境',d:'同一個「打」在不同詞語裡意思不同，查字典時要對照例句選出最符合上下文的解釋。',p:1},
+    {t:'詞類分辨',l1:'名・動・形・副',l2:'各自扮演角色',h:'詞類：看詞在句子裡的工作',d:'名詞是人地物，動詞表動作，形容詞修飾名詞（紅花），副詞修飾動詞或形容詞（跑得很快）。',p:2},false);
+  V['g6-chi:2']=triViz('點點看：成語、辭典與語詞擴充',
+    {t:'成語典故',l1:'守株待兔',l2:'抓核心比喻',h:'成語：理解背後的故事與寓意',d:'成語多來自歷史故事或寓言，懂典故才知道適用情境，避免望文生義用錯地方。',p:1},
+    {t:'查字典兩法',l1:'部首檢字',l2:'注音／筆畫檢字',h:'查字典：依需求選對檢字法',d:'知道讀音可用注音檢字；不知道讀音時，先算部首筆畫再算剩餘筆畫數。',p:0},
+    {t:'詞語擴充',l1:'近義換詞',l2:'句子更生動',h:'語詞擴充：替換精準詞彙',d:'把「很好」換成「出色」「卓越」「令人讚歎」，文章的畫面感與說服力會立刻提升。',p:2},false);
+  V['g6-chi:3']=triViz('點點看：句型、複句與標點',
+    {t:'四大句型',l1:'敘・疑・祈・感',l2:'語氣決定標點',h:'句型：看句子表達的語氣',d:'敘述句用「。」；疑問句用「？」；祈使句表請求命令；感嘆句抒發強烈情緒用「！」。',p:0},
+    {t:'關聯複句',l1:'因為…所以…',l2:'雖然…但是…',h:'複句：用關聯詞串起兩件事',d:'因果（因為…所以）、轉折（雖然…但是）、條件（只要…就）、遞進（不但…而且）能讓邏輯更清楚。',p:2},
+    {t:'標點分工',l1:'、 ， ； ：',l2:'停頓長短不同',h:'標點符號：控制呼吸與層次',d:'並列詞語用頓號「、」；句中停頓用逗號「，」；並列分句用分號「；」；引出說明或引語用冒號「：」。',p:1},false);
+  V['g6-chi:4']=triViz('點點看：篇章結構與摘取大意',
+    {t:'劃分意義段',l1:'時間・地點轉折',l2:'合併相關自然段',h:'意義段：把講同一件事的段落合起來',d:'一篇文章可能有 6 個自然段，但只講「起因、經過、結果」3 個意義段。',p:0},
+    {t:'段落大意',l1:'人 ＋ 事 ＋ 結果',l2:'刪掉細節留主幹',h:'摘大意：誰做了什麼、結果如何',d:'去掉修飾語與對話細節，只保留「主角＋主要行動＋結果」，就是簡潔的大意。',p:1},
+    {t:'文章主旨',l1:'作者想說的道理',l2:'看開頭與結尾',h:'找主旨：作者寫這篇文章的目的',d:'主旨常藏在最後一段的感想或反覆出現的關鍵句裡，是整篇文章的中心思想。',p:2},true);
+  V['g6-chi:5']=triViz('點點看：記敘與抒情寫作手法',
+    {t:'順敘 vs 倒敘',l1:'照時間 / 先結局',l2:'製造懸疑感',h:'敘事順序：順敘清楚、倒敘吸引人',d:'順敘按時間先後寫最清楚；倒敘先把最精彩或結果放開頭，再回頭交代原因。',p:0},
+    {t:'直接抒情',l1:'直白表達感受',l2:'「我好高興！」',h:'直接抒情：把心裡的話直接說出來',d:'情感濃烈時直接寫出喜怒哀樂，讓讀者立刻感受到作者的心情。',p:3},
+    {t:'間接抒情',l1:'借景・借物寄情',l2:'含蓄更有餘韻',h:'間接抒情：透過景物與動作傳達感情',d:'不直說難過，而是寫「雨滴敲在窗上，屋裡安靜得聽見鐘聲」，讓畫面替你說話。',p:4},false);
+  V['g6-chi:6']=triViz('點點看：說明文本與圖表輔助',
+    {t:'說明結構',l1:'總說 → 分說 → 總結',l2:'先講全貌再細節',h:'說明文結構：條理分明介紹知識',d:'先用一段總起介紹主題，中間分點說明特徵或步驟，最後總結重點或提醒。',p:0},
+    {t:'說明手法',l1:'舉例・數字・比較',l2:'把抽象變具體',h:'說明手法：讓讀者一眼看懂',d:'「鯨魚體重可達 150 公噸，相當於 25 頭大象」同時用了舉數字與作比較，非常生動。',p:1},
+    {t:'圖表輔助',l1:'流程圖・統計圖',l2:'搭配文字看更準',h:'圖表輔助：快速對照數據與步驟',d:'閱讀說明文時，把文字和旁邊的表格、圖示對照來看，最能抓準關鍵資訊。',p:2},true);
+  V['g6-chi:7']=triViz('點點看：議論文的事實、意見與論證',
+    {t:'事實 vs 意見',l1:'事實：可查證',l2:'意見：個人看法',h:'分辨事實與意見：閱讀思辨第一步',d:'「臺灣最高峰是玉山」是可查證的事實；「玉山風景最美」是個人感受的意見。',p:0},
+    {t:'論點與論據',l1:'主張 ＋ 證據',l2:'數據・事例・名言',h:'論據：用來支撐主張的理由',d:'只有主張沒有證據沒有說服力；加上實驗數據、歷史故事或專家名言，論點才站得住腳。',p:1},
+    {t:'正反論證',l1:'正面舉例＋反面推論',l2:'思考更周全',h:'論證方法：從正反兩面說明',d:'先講「這麼做的好處」，再講「不這麼做的壞處」，能讓議論文更有力量。',p:2},true);
+  V['g6-chi:8']=triViz('點點看：四大應用文本',
+    {t:'說明書・通知',l1:'步驟・時間地點',l2:'準確不遺漏',h:'說明書與通知：實用資訊要完整',d:'看說明書注意警告標語與步驟順序；寫通知要寫清日期、時間、地點、對象與事項。',p:0},
+    {t:'廣告文本',l1:'標題吸睛・訴求',l2:'分辨誇張宣傳',h:'廣告：看懂說服技巧與真實資訊',d:'廣告常利用情感訴求或限時優惠吸引人，閱讀時要冷靜分辨實際規格與宣傳詞。',p:1},
+    {t:'演講稿',l1:'問候→主題→呼籲',l2:'口語化有感染力',h:'演講稿：寫給聽眾聽的稿子',d:'開頭先問候聽眾，用生活故事引出主題，最後提出具體行動呼籲，句子要簡短好念。',p:2},false);
+  V['g6-chi:9']=triViz('點點看：寫作進階與修改潤飾',
+    {t:'童詩與故事',l1:'意象・起承轉合',l2:'想像與衝突',h:'童詩與故事：創造生動畫面',d:'童詩善用比喻與擬人；寫故事要有「主角遇見困難→設法解決」的轉折才精彩。',p:4},
+    {t:'說明與議論',l1:'先列大綱再下筆',l2:'立場明確有證據',h:'知性寫作：邏輯清楚最重要',d:'寫說明或議論文前先用條列式列好 3 個重點，每段只講一個核心概念。',p:0},
+    {t:'修改潤飾',l1:'刪贅字・換精準詞',l2:'大聲朗讀檢查',h:'修改潤飾：好文章是改出來的',d:'寫完後大聲念一遍，把卡頓的長句拆短、刪掉重複的「然後」，並檢查錯別字與標點。',p:2},true);
+
+  /* ---- 小六英語 g6-eng:0..9 ---- */
+  V['g6-eng:0']=triViz('Tap the phonics: Consonants, Vowels & Stress',
+    {t:'Consonants & Vowels',l1:'子音 ＋ 母音',l2:'a, e, i, o, u',h:'母音與子音：拼讀的基本積木',d:'a, e, i, o, u 是 5 個母音，決定音節核心；子音搭配母音組合出單字發音。',p:0},
+    {t:'Word Stress',l1:'重音節唸高又長',l2:'BA-na-na / com-PU-ter',h:'重音：多音節字要注意重音位置',d:'重音節音量較大、音調較高，其他音節輕輕帶過，發音就會自然標準。',p:1},
+    {t:'Intonation',l1:'Yes/No ↗ 上揚',l2:'Wh- 問句 ↘ 下降',h:'語調：問句語調大不同',d:'Do/Can 開頭的 Yes/No 問句句尾語調上揚；What/Where 等 Wh- 問句句尾語調下降。',p:2},false);
+  V['g6-eng:1']=triViz('Tap the cards: Core Vocabulary Skills',
+    {t:'Listen & Say',l1:'先聽懂再跟著唸',l2:'模仿語調與連音',h:'聽與說：建立聲音記憶',d:'學新單字先聽發音再開口朗讀 3 遍，把聲音和意思直接連起來。',p:0},
+    {t:'Read & Match',l1:'字形 ↔ 圖像語意',l2:'認出字根與拼法',h:'讀：看到單字就能想到畫面',d:'把單字放進短句或圖片情境裡記（例如 eat an apple），比單背字母快得多。',p:1},
+    {t:'Spell by Sound',l1:'用自然發音拼寫',l2:'c-a-k-e → cake',h:'拼寫：聽音拆解音節',d:'邊念邊拆音節拼寫，例如 Fri-day、sun-ny，不用死記字母順序。',p:2},true);
+  V['g6-eng:2']=triViz('Tap the signs: Classroom & School English',
+    {t:'Classroom Orders',l1:'Open your book.',l2:'Raise your hand.',h:'教室指令：動詞原形開頭',d:'祈使句用原形動詞開頭：Listen carefully. / Line up, please. 禮貌加上 please。',p:0},
+    {t:'Asking for Help',l1:'May I go to...?',l2:'Excuse me.',h:'禮貌詢問：May I / Can I',d:'要借東西或去洗手間，用 May I go to the restroom? 或 Excuse me, how do you say this?',p:1},
+    {t:'School Signs',l1:'Keep Quiet',l2:'No Running / Exit',h:'校園標示：看懂簡短提示',d:'Keep Quiet（保持安靜）、No Eating（禁止飲食）、Exit（出口）、Push / Pull（推／拉）。',p:3},false);
+  V['g6-eng:3']=triViz('Tap the bubbles: Daily Conversations',
+    {t:'Greetings',l1:'How are you?',l2:'Nice to meet you!',h:'問候語：打招呼與回應',d:'別人問 How are you? 可回答 I\'m great, thank you. And you? 展現友善互動。',p:0},
+    {t:'Daily Q & A',l1:'What time / Where...?',l2:'How much is it?',h:'日常問答：抓出關鍵疑問詞',d:'問時間用 What time、問地點用 Where、問價錢用 How much、問方法用 How。',p:1},
+    {t:'Polite Replies',l1:'Sure! / Sounds good!',l2:'No problem.',h:'自然回應：接話讓對話延續',d:'對方道謝 Thank you! 回答 You\'re welcome! 或 No problem! 邀請時可回 Sounds great!',p:2},true);
+  V['g6-eng:4']=triViz('Tap the cards: Describing People, Time & Places',
+    {t:'Who & What',l1:'tall / kind / wearing',l2:'描述人物與物品',h:'描述人與物：形容詞與外觀',d:'He is tall and friendly. / She has long hair. 描述特徵讓聽者馬上認出來。',p:0},
+    {t:'When (Time)',l1:'at 7:00 / on Monday',l2:'in summer / in May',h:'時間介系詞：at / on / in',d:'at 接幾點鐘（at 8:30）；on 接星期或特定日期（on Sunday）；in 接月份、季節或年份（in July）。',p:1},
+    {t:'Where (Place)',l1:'in / on / under',l2:'next to / behind',h:'地點介系詞：清楚指出位置',d:'in（在裡面）、on（在上面）、under（在下面）、next to（在旁邊）、in front of（在前面）。',p:2},false);
+  V['g6-eng:5']=triViz('Tap the steps: Reading Short Passages',
+    {t:'Read Aloud',l1:'意群斷句朗讀',l2:'注意逗號與句號',h:'朗讀：照意群停頓更流暢',d:'不要一個字一個字斷開念，試著把主詞、動詞、受詞連成小片段一起念出。',p:0},
+    {t:'Find Keywords',l1:'5W1H 抓重點',l2:'Who・When・Where',h:'抓關鍵字：先看懂主旨',d:'遇到不懂的單字先別停下來，用前後文線索猜猜看，先抓出主角做了什麼事。',p:1},
+    {t:'Story Sequence',l1:'First → Next → Finally',l2:'掌握事件先後',h:'故事順序：留意時間轉折詞',d:'First（首先）、Then / Next（接著）、Finally（最後）能幫你快速理清故事發展。',p:2},true);
+  V['g6-eng:6']=triViz('Tap the stage: Songs, Rhymes & Skits',
+    {t:'Rhythm & Beat',l1:'拍手打節拍',l2:'重音落在拍點上',h:'歌謠節奏：跟著拍子記句型',d:'英文歌謠的重音常剛好落在拍點上，邊拍手邊唱能自然記住片語與語調。',p:1},
+    {t:'Rhyming Words',l1:'star / far, day / play',l2:'字尾發音相同',h:'押韻：訓練音韻覺識',d:'找出詩句尾端押韻的字（如 cat / hat / mat），能同時複習同一組自然發音規則。',p:4},
+    {t:'Role-Play Skit',l1:'表情＋動作＋台詞',l2:'輪流對話演出',h:'短劇：把英文放進真實情境',d:'分角色唸台詞時加上手勢與語氣變化，練習在真實對話中自然開口說英語。',p:0},false);
+  V['g6-eng:7']=triViz('Tap the desk: Writing Simple Sentences',
+    {t:'Capital & Period',l1:'句首大寫 A–Z',l2:'句尾加 . ? !',h:'書寫規範：大小寫與標點',d:'句子第一個字母、人名（Tom）、星期（Monday）都要大寫，句尾記得加上標點符號。',p:0},
+    {t:'Word Spacing',l1:'單字之間空一格',l2:'字母對齊格線',h:'字距與格線：書寫整潔清楚',d:'單字和單字之間留一個字母寬的空白，注意 b, d, p, q, g, y 的上下格位置。',p:1},
+    {t:'S + V + O Order',l1:'主詞 ＋ 動詞 ＋ 受詞',l2:'I like apples.',h:'基本句構：誰＋做什麼＋對象',d:'英文基本語序是「主詞 + 動詞 + 受詞／地點／時間」，例如：She plays basketball after school.',p:2},true);
+  V['g6-eng:8']=triViz('Tap the tools: Dictionary & Learning Strategies',
+    {t:'Word Family',l1:'sun → sunny / sunlight',l2:'聯想字群記憶',h:'聯想記憶：一次記住一群字',d:'把主題相關或同字根的字畫成心智圖（例如 weather: sunny, rainy, cloudy, windy），記憶更快。',p:0},
+    {t:'A–Z Order',l1:'依字母順序查字',l2:'apple → banana → cat',h:'查字典：從第 1 個字母比到第 3 個',d:'開頭字母相同時比第 2 個字母（如 ant 在 apple 前面），善用頁首導引字快速翻頁。',p:1},
+    {t:'Check POS & Ex',l1:'n. 名詞 / v. 動詞',l2:'看例句學用法',h:'看詞性與例句：學會怎麼用',d:'查到單字後注意它是 n.（名詞）、v.（動詞）還是 adj.（形容詞），並讀一遍例句。',p:2},false);
+  V['g6-eng:9']=triViz('Tap the globe: Cultures & Festivals',
+    {t:'Greetings Around World',l1:'握手・鞠躬・合十',l2:'尊重各地禮儀',h:'打招呼方式：各國文化不同',d:'歐美常見握手或擁抱，日本韓國行鞠躬禮，泰國雙手合十說 Sawasdee，各有特色。',p:0},
+    {t:'Western Festivals',l1:'Halloween / Thanksgiving',l2:'Christmas (Dec. 25)',h:'西方節慶：認識習俗與單字',d:'萬聖節（Oct. 31）Trick or treat，感恩節吃火雞，聖誕節（Dec. 25）交換禮物。',p:1},
+    {t:'Local Traditions',l1:'Lunar New Year / Moon Fest',l2:'用英語介紹臺灣',h:'在地節慶：用英文分享家鄉文化',d:'學會用英文說 Dragon Boat Festival（端午節）、Moon Festival（中秋節）、rice dumplings（粽子）。',p:3},false);
+
+  /* ---- 小六數學 g6-math:0..8, 10 ---- */
+  V['g6-math:0']={title:'點點看：質數、合數與質因數分解',def:'s1',spots:{
+    s1:['質數：只有 1 和自己兩個因數','2 是最小的質數，也是唯一的偶數質數；常見質數還有 2, 3, 5, 7, 11, 13, 17, 19。注意：1 不是質數也不是合數！'],
+    s2:['合數：有 3 個以上的因數','像 4（因數 1, 2, 4）、6（1, 2, 3, 6）、9（1, 3, 9）都是合數，都能拆成更小的質數相乘。'],
+    s3:['質因數分解：樹狀圖或短除法','把 36 一路除以質數：36 ＝ 2 × 2 × 3 × 3，底層全都是質數才算分解完成。']},
+    svg:'<svg viewBox="0 0 340 190" role="img" aria-label="質數合數與質因數分解圖解"><g class="vh" data-spot="s1"><rect x="12" y="24" width="96" height="120" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/><text x="60" y="50" text-anchor="middle" font-size="13.5" font-weight="800" fill="#20509e">質數</text><text x="60" y="80" text-anchor="middle" font-size="14" font-weight="800" fill="#22304d">2, 3, 5, 7</text><text x="60" y="106" text-anchor="middle" font-size="11.5" fill="#5a6a8a">只有 1 和自己</text><text x="60" y="128" text-anchor="middle" font-size="11.5" font-weight="700" fill="#d6455b">1 不是質數</text><circle class="vh-dot" cx="60" cy="166" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="60" y="171" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">1</text></g><g class="vh" data-spot="s2"><rect x="118" y="24" width="96" height="120" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/><text x="166" y="50" text-anchor="middle" font-size="13.5" font-weight="800" fill="#8a4d00">合數</text><text x="166" y="80" text-anchor="middle" font-size="14" font-weight="800" fill="#22304d">4, 6, 8, 9</text><text x="166" y="106" text-anchor="middle" font-size="11.5" fill="#5a6a8a">因數 ≧ 3 個</text><text x="166" y="128" text-anchor="middle" font-size="11.5" fill="#5a6a8a">可繼續分解</text><circle class="vh-dot" cx="166" cy="166" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="166" y="171" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">2</text></g><g class="vh" data-spot="s3"><rect x="224" y="24" width="104" height="120" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/><text x="276" y="48" text-anchor="middle" font-size="13" font-weight="800" fill="#0d5c42">質因數分解</text><circle cx="276" cy="68" r="12" fill="#fff" stroke="#159a6c" stroke-width="1.5"/><text x="276" y="72" text-anchor="middle" font-size="12" font-weight="800" fill="#22304d">36</text><line x1="268" y1="78" x2="252" y2="96" stroke="#159a6c" stroke-width="1.5"/><line x1="284" y1="78" x2="300" y2="96" stroke="#159a6c" stroke-width="1.5"/><text x="248" y="110" text-anchor="middle" font-size="12" font-weight="700" fill="#22304d">4</text><text x="302" y="110" text-anchor="middle" font-size="12" font-weight="700" fill="#22304d">9</text><text x="276" y="134" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0d5c42">2×2×3×3</text><circle class="vh-dot" cx="276" cy="166" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="276" y="171" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">3</text></g></svg>'};
+
+  V['g6-math:1']=triViz('點點看：最大公因數與最小公倍數',
+    {t:'最大公因數',l1:'(12, 18) ＝ 6',l2:'平分・裝袋問題',h:'最大公因數：取「共同」質因數的乘積',d:'用短除法同時整除 12 和 18，左邊公因數乘起來就是最大公因數 2 × 3 ＝ 6。',p:0},
+    {t:'最小公倍數',l1:'[12, 18] ＝ 36',l2:'同時遇見・排正方形',h:'最小公倍數：左邊乘下面（L 形全乘）',d:'短除法做到兩數互質後，把左邊和最下面的數全部乘起來：2 × 3 × 2 × 3 ＝ 36。',p:1},
+    {t:'互質關係',l1:'公因數只有 1',l2:'(8, 15) ＝ 1',h:'互質：兩數沒有大於 1 的公因數',d:'8 和 15 雖然本身都是合數，但最大公因數是 1 所以互質，最小公倍數直接相乘 8 × 15 ＝ 120。',p:2},false);
+
+  V['g6-math:2']={title:'點點看：分數的除法（倒數相乘）',def:'s2',spots:{
+    s1:['先保留被除數不動','除法算式「前面」的被除數（例如 3/4）維持原本樣子，千萬不要顛倒！'],
+    s2:['除號變乘號，除數變倒數','除以 2/5 就等於乘以它的倒數 5/2（分子分母互換），帶分數要先換成假分數。'],
+    s3:['看除數大小判斷商比原本大還小','除以「小於 1」的真分數，商會變大（越分越多份）；除以「大於 1」的數，商會變小。']},
+    svg:'<svg viewBox="0 0 340 190" role="img" aria-label="分數除法倒數相乘圖解"><g class="vh" data-spot="s1"><rect x="14" y="34" width="90" height="96" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/><text x="59" y="64" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">被除數不動</text><text x="59" y="102" text-anchor="middle" font-size="22" font-weight="900" fill="#22304d">3 / 4</text><circle class="vh-dot" cx="59" cy="162" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="59" y="167" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">1</text></g><text x="114" y="90" text-anchor="middle" font-size="20" font-weight="900" fill="#5a6a8a">÷</text><g class="vh" data-spot="s2"><rect x="124" y="34" width="102" height="96" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/><text x="175" y="58" text-anchor="middle" font-size="12.5" font-weight="800" fill="#8a4d00">變 × 倒數</text><text x="175" y="88" text-anchor="middle" font-size="18" font-weight="900" fill="#22304d">2/5 → × 5/2</text><text x="175" y="114" text-anchor="middle" font-size="11.5" fill="#5a6a8a">分子分母顛倒</text><circle class="vh-dot" cx="175" cy="162" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="175" y="167" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">2</text></g><text x="234" y="90" text-anchor="middle" font-size="20" font-weight="900" fill="#5a6a8a">＝</text><g class="vh" data-spot="s3"><rect x="242" y="34" width="84" height="96" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/><text x="284" y="64" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0d5c42">約分後乘</text><text x="284" y="102" text-anchor="middle" font-size="20" font-weight="900" fill="#22304d">15 / 8</text><circle class="vh-dot" cx="284" cy="162" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="284" y="167" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">3</text></g></svg>'};
+
+  V['g6-math:3']=triViz('點點看：小數的除法三步驟',
+    {t:'① 移動小數點',l1:'除數變成整數',l2:'0.25 → 25（×100）',h:'步驟一：把除數的小數點往右移成整數',d:'例如 3.5 ÷ 0.25，先把 0.25 往右移 2 位變整數 25，被除數 3.5 也要同步右移 2 位變 350。',p:0},
+    {t:'② 對齊商的小數點',l1:'商點對齊「新」位置',l2:'不是原本位置',h:'步驟二：商的小數點對齊移動後的位置',d:'直式計算時，商的小數點要對齊「被除數移動後的新小數點」，才不會差 10 倍。',p:1},
+    {t:'③ 餘數看「原」位置',l1:'餘數點對齊原位',l2:'最容易錯的陷阱！',h:'步驟三：若有餘數，小數點要對齊「原本」位置',d:'求商到整數位時，剩下的餘數小數點要回到被除數「原本的小數點」位置落下來。',p:3},true);
+
+  V['g6-math:4']=triViz('點點看：四則混合計算原則',
+    {t:'統一格式',l1:'小數 ↔ 分數',l2:'分數常更好約分',h:'先統一格式：分數與小數混算',d:'遇到 0.25 ÷ 1/3 時，把小數 0.25 換成 1/4（遇到除不盡時全部用分數最準確）。',p:0},
+    {t:'運算順序',l1:'括號 → 乘除 → 加減',l2:'由左而右計算',h:'括號最優先，先乘除後加減',d:'小括號 ( ) 先算，再算中括號 [ ]；同級的乘除或加減由左而右依序算。',p:1},
+    {t:'分配律巧算',l1:'a×c + b×c',l2:'＝ (a + b) × c',h:'善用分配律簡化計算',d:'看到 3.6×7 + 3.6×3，把共同的 3.6 提出來，變成 3.6 × (7 + 3) ＝ 36，又快又不易錯。',p:2},true);
+
+  V['g6-math:5']=triViz('點點看：比、比值與相等的比',
+    {t:'比（a : b）',l1:'前項 : 後項',l2:'後項不可為 0',h:'比：表示兩個數量的關係',d:'紅茶 3 杯配牛奶 2 杯，記為 3 : 2，讀作 3 比 2。',p:0},
+    {t:'比值（a ÷ b）',l1:'前項 ÷ 後項 ＝ a/b',l2:'比值是一個數',h:'比值：前項除以後項的商',d:'3 : 2 的比值是 3 ÷ 2 ＝ 3/2 ＝ 1.5；比值相等的兩個比就是相等的比。',p:1},
+    {t:'最簡整數比',l1:'同乘或同除公因數',l2:'互質的整數比',h:'化為最簡整數比',d:'把 12 : 18 同除以最大公因數 6，得到 2 : 3；分數或小數比先同乘分母公倍數或 10 倍變整數。',p:2},false);
+
+  V['g6-math:6']={title:'點點看：速度、距離與時間三角公式',def:'s1',spots:{
+    s1:['距離 ＝ 速度 × 時間','三角圖上面是距離，下面左右是速度與時間。求上面的距離，把下面兩個乘起來！'],
+    s2:['速度 ＝ 距離 ÷ 時間','求速度就把速度蓋住，剩下「距離在時間上面」，就是距離 ÷ 時間。注意秒速、分速、時速單位要統一。'],
+    s3:['時間 ＝ 距離 ÷ 速度','求時間就把時間蓋住，剩下「距離 ÷ 速度」。遇到相向或追趕問題，先算速度和或速度差。']},
+    svg:'<svg viewBox="0 0 340 190" role="img" aria-label="速度距離時間三角公式"><polygon points="170,22 72,146 268,146" fill="#eef4fd" stroke="#2d7ff9" stroke-width="2.5" stroke-linejoin="round"/><line x1="121" y1="84" x2="219" y2="84" stroke="#2d7ff9" stroke-width="2"/><line x1="170" y1="84" x2="170" y2="146" stroke="#2d7ff9" stroke-width="2"/><g class="vh" data-spot="s1"><rect x="136" y="42" width="68" height="34" rx="6" fill="#dbeafe" stroke="#2d7ff9" stroke-width="1.5"/><text x="170" y="64" text-anchor="middle" font-size="14" font-weight="800" fill="#20509e">距離</text><circle class="vh-dot" cx="170" cy="24" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="170" y="29" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">1</text></g><g class="vh" data-spot="s2"><rect x="92" y="98" width="66" height="36" rx="6" fill="#fff3d6" stroke="#e08a00" stroke-width="1.5"/><text x="125" y="121" text-anchor="middle" font-size="14" font-weight="800" fill="#8a4d00">速度</text><circle class="vh-dot" cx="110" cy="166" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="110" y="171" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">2</text></g><g class="vh" data-spot="s3"><rect x="182" y="98" width="66" height="36" rx="6" fill="#d1fae5" stroke="#159a6c" stroke-width="1.5"/><text x="215" y="121" text-anchor="middle" font-size="14" font-weight="800" fill="#0d5c42">時間</text><circle class="vh-dot" cx="230" cy="166" r="9" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/><text x="230" y="171" text-anchor="middle" font-size="12" font-weight="900" fill="#4a3200">3</text></g><text x="170" y="119" text-anchor="middle" font-size="14" font-weight="900" fill="#5a6a8a">×</text></svg>'};
+
+  V['g6-math:7']=triViz('點點看：基準量與比較量',
+    {t:'基準量（當作 1）',l1:'「的」前面・「比」後面',l2:'永遠當成 1 倍',h:'找基準量：「是／比」的對象就是 1',d:'「紅繩是藍繩的 1.5 倍」→ 藍繩是基準量（1）；「甲比乙多 20%」→ 乙是基準量（1）。',p:0},
+    {t:'兩量和（母子和）',l1:'基準量 × (1 + 比值)',l2:'線段接起來',h:'母子和：兩者加起來一共多少',d:'已知基準量為 A，比較量是 A 的 r 倍，兩者和就是 A × (1 + r)；反求基準量就除以 (1 + r)。',p:1},
+    {t:'兩量差（母子差）',l1:'基準量 × |1 - 比值|',l2:'線段比長短',h:'母子差：兩者相差多少',d:'兩量相差 A × (r - 1) 或 A × (1 - r)；打八折（0.8）省下的錢就是原價 × (1 - 0.8)。',p:2},false);
+
+  V['g6-math:8']=triViz('點點看：規律與解題策略',
+    {t:'列算式找規律',l1:'1, 4, 7, 10…',l2:'每次增加固定數',h:'圖形與數列規律：先看相鄰差多少',d:'把第 1、2、3 個圖的數量寫成數字列，觀察「每次多幾個」或「第 n 個 ＝ 首項＋(n-1)×公差」。',p:0},
+    {t:'雞兔同籠假設法',l1:'先全部當成雞',l2:'少幾隻腳換幾隻兔',h:'雞兔同籠：用「差額」換數量',d:'每把 1 隻雞換成 1 隻兔會多 2 隻腳，把「總腳數差 ÷ 2」就是兔子的數量。',p:1},
+    {t:'間隔問題',l1:'兩端都種：＋1',l2:'封閉圓形：不加不減',h:'間隔與植樹問題：畫簡圖確認',d:'兩端都種樹：棵數 ＝ 間隔數 + 1；兩端都不種：棵數 ＝ 間隔數 - 1；圓形跑道：棵數 ＝ 間隔數。',p:2},false);
+
+  V['g6-math:10']=triViz('點點看：放大、縮小與比例尺',
+    {t:'邊長倍數變化',l1:'角度永遠不變！',l2:'邊長同乘倍率',h:'放大縮小圖：形狀不變、大小變',d:'把圖放大 2 倍，所有邊長變 2 倍，但每個角的大小完全不變；面積則變為 2×2 ＝ 4 倍！',p:0},
+    {t:'比例尺三寫法',l1:'1 : 50000',l2:'1/50000 ・ 線段圖',h:'比例尺 ＝ 圖上距離 : 實際距離',d:'計算比例尺前，圖上（公分）與實際（公尺或公里）一定要先換成「相同單位（公分）」。',p:1},
+    {t:'圖上與實際換算',l1:'實際 ＝ 圖上 × 分母',l2:'圖上 ＝ 實際 ÷ 分母',h:'比例尺換算：公分換公里減 5 個 0',d:'1 公里 ＝ 100,000 公分（5 個 0）。比例尺 1:50000 上量 2 公分，實際是 100,000 公分 ＝ 1 公里。',p:2},false);
+
+  /* ---- 小六社會 g6-soc:0..10 ---- */
+  V['g6-soc:0']=triViz('點點看：個人、群體與社會規範',
+    {t:'社會角色與責任',l1:'學生・子女・公民',l2:'不同角色有不同期待',h:'多重角色：每個人都有好幾個身分',d:'在家是子女、在學校是學生、在社區是鄰居，扮演好每個角色就能維持和諧秩序。',p:0},
+    {t:'個人與群體價值',l1:'尊重多元差異',l2:'同理心與合作',h:'群體互動：尊重與包容',d:'每個人成長背景不同、想法不同，用理性溝通取代偏見，團體才能合作進步。',p:1},
+    {t:'社會規範維持',l1:'習俗・道德・法律',l2:'由軟性到強制',h:'社會秩序：三道防線一起守護',d:'風俗與道德靠良心與禮貌，法律靠公權力保障每個人的安全與自由。',p:2},false);
+  V['g6-soc:1']=triViz('點點看：臺灣的位置、環境與文化',
+    {t:'關鍵地理位置',l1:'東亞海運樞紐',l2:'太平洋西側島嶼',h:'位置：連結東北亞與東南亞',d:'臺灣四面環海，位於太平洋與歐亞大陸交界，自古就是貿易與航運的重要據點。',p:0},
+    {t:'地形與氣候',l1:'山地多・河川短急',l2:'北回歸線經過',h:'自然環境：地形起伏大、雨量集中',d:'中央山脈縱貫南北，夏天受西南季風與颱風影響，冬天東北季風吹拂北部與東部。',p:2},
+    {t:'多元文化融合',l1:'原住民族・漢人',l2:'新住民文化共榮',h:'文化：多元族群共同生活',d:'原住民族、閩南、客家、外省與新住民帶來豐富語言、飲食與節慶，形成獨特的臺灣文化。',p:1},false);
+  V['g6-soc:2']=triViz('點點看：憲法、五權政府與公權力',
+    {t:'憲法最高位階',l1:'國家根本大法',l2:'保障人民基本權',h:'憲法：法律與命令都不能牴觸憲法',d:'憲法是位階最高的法，規定人民權利義務與政府組織，守護民主與人權。',p:3},
+    {t:'五權分立政府',l1:'行政・立法・司法',l2:'考試・監察',h:'五院分工制衡：避免權力集中',d:'行政院執行政策、立法院制定法律與審預算、司法院審判釋憲、考試院掌考選、監察院監督糾彈。',p:0},
+    {t:'中央與地方自治',l1:'地方處理在地事務',l2:'人民選舉與罷免',h:'民主參與：投票選出代表',d:'縣市政府與議會處理在地交通、教育與環保，人民透過選舉、罷免、創制、複決行使主權。',p:2},false);
+  V['g6-soc:3']=triViz('點點看：消費者權益與理財規劃',
+    {t:'聰明消費原則',l1:'需要 vs 想要',l2:'比價看標示與效期',h:'消費前先分辨「需要」與「想要」',d:'買東西前檢查有效期限、成分標示與商品檢驗標章，並索取發票作為憑證。',p:0},
+    {t:'消費權益救濟',l1:'消保法・1950專線',l2:'網購 7 天猶豫期',h:'消費爭議：依法爭取權益',d:'遇到瑕疵品或消費糾紛可保留收據要求退換，也可撥打 1950 消費者服務專線申訴。',p:3},
+    {t:'記帳與理財',l1:'收入 － 儲蓄 ＝ 支出',l2:'養成記帳好習慣',h:'理財規劃：先儲蓄再消費',d:'把零用錢分成「儲蓄、日常需要、愛心或彈性」三份，定期記帳就能看清錢花去哪裡。',p:2},false);
+  V['g6-soc:4']=triViz('點點看：科技發展與生活規範',
+    {t:'科技帶來便利',l1:'AI・網際網路',l2:'醫療與交通進步',h:'科技正面影響：提升效率與生活品質',d:'網路學習、高鐵與醫療技術讓生活更安全方便，縮短人與人之間的距離。',p:0},
+    {t:'科技隱憂與倫理',l1:'個資外洩・網路霸凌',l2:'假訊息要查證',h:'科技衝擊：學會保護隱私與辨識真偽',d:'不隨意點擊陌生連結、不轉傳未經查證的訊息，尊重他人網路隱私與肖像權。',p:3},
+    {t:'智慧財產權',l1:'尊重著作權與專利',l2:'標註出處不盜版',h:'科技規範：合法使用數位內容',d:'寫報告引用網路圖片或文字要標明來源，不下載盜版軟體與影片，保護創作者心血。',p:4},false);
+  V['g6-soc:5']=triViz('點點看：史前文化到清領時代變遷',
+    {t:'史前與原住民族',l1:'長濱・卑南・十三行',l2:'南島語族文化',h:'史前時代：沒有文字但留下器物',d:'從舊石器（長濱）到新石器（卑南）再到鐵器時代（十三行），展現早期先民的智慧。',p:1},
+    {t:'大航海時代',l1:'荷蘭・西班牙・鄭氏',l2:'國際貿易與漢人移墾',h:'17 世紀：臺灣走入世界貿易舞台',d:'荷蘭在南部、西班牙在北部貿易，後來鄭成功驅逐荷蘭並推動屯墾與文教。',p:0},
+    {t:'清帝國統治',l1:'水圳開發・開港通商',l2:'劉銘傳現代化建設',h:'清領時期：從封閉走向開港',d:'開港後茶、糖、樟腦外銷帶動北部興起，並開始興建鐵路、電報與新式學堂。',p:2},true);
+  V['g6-soc:6']=triViz('點點看：日治時代與戰後政治演變',
+    {t:'日治時期建設',l1:'縱貫鐵路・嘉南大圳',l2:'衛生與教育制度',h:'日治時期（1895–1945）：殖民與現代化並存',d:'總督府推動交通、水利與公學校教育，同時也引發臺灣人爭取議會設置與文化啟蒙。',p:1},
+    {t:'戰後初期與戒嚴',l1:'1945 戰後・二二八事件',l2:'1949–1987 戒嚴時期',h:'戰後政治：歷經威權統治與反思',d:'戒嚴時期限制言論與集會自由，人民透過民主運動不斷爭取自由與人權。',p:3},
+    {t:'解嚴與民主化',l1:'1987 解嚴・開放黨禁',l2:'1996 總統直選',h:'民主深化：政黨輪替成為常態',d:'解嚴後言論自由大幅開放，國會全面改選與總統直選讓臺灣成為成熟的民主國家。',p:0},true);
+  V['g6-soc:7']=triViz('點點看：戰後臺灣經濟發展三階段',
+    {t:'1950s 農業轉輕工業',l1:'土地改革・進口替代',l2:'紡織與食品加工',h:'第一階段：以農業培養工業',d:'三七五減租、耕者有其田提升農民收益，接著發展紡織、塑膠等民生輕工業。',p:2},
+    {t:'1960–70s 出口導向',l1:'加工出口區・十大建設',l2:'Made in Taiwan 起飛',h:'第二階段：基礎建設與外銷奇蹟',d:'設立高雄加工出口區，推動高速公路、機場、港口等十大建設，帶動經濟起飛。',p:1},
+    {t:'1980s~ 高科技與服務',l1:'新竹科學園區・半導體',l2:'智慧製造與文創服務',h:'第三階段：產業升級與全球供應鏈',d:'成立科學園區發展積體電路（IC）與資訊科技，臺灣半導體成為全球關鍵產業。',p:0},true);
+  V['g6-soc:8']=triViz('點點看：人口遷移、文化變遷與城鄉',
+    {t:'人口結構變遷',l1:'少子化・高齡化',l2:'長照與托育需求增',h:'人口挑戰：老化與出生率下降',d:'醫療進步使壽命延長，同時年輕人生育意願降低，需要完善長照與友善育兒政策。',p:3},
+    {t:'城鄉與人口移動',l1:'鄉村 → 都市就業',l2:'交通縮短城鄉距離',h:'人口遷移：工作機會吸引人口集中',d:'都市工作與就學資源多吸引人口移入，近年也推動地方創生吸引青年返鄉。',p:0},
+    {t:'文化傳承與創新',l1:'傳統工藝結合文創',l2:'保留老街與母語',h:'文化再生：老傳統也有新生命',d:'透過社區營造與文創設計，讓布袋戲、廟宇工藝與各族群母語繼續流傳。',p:2},false);
+  V['g6-soc:9']=triViz('點點看：都市化、工業化與環境保護',
+    {t:'都市化與工業化',l1:'高樓林立・工廠集中',l2:'交通便利與經濟繁榮',h:'發展的雙面刃：繁榮也帶來負荷',d:'人口與工廠高度集中都市，造成交通擁擠、房價上升與土地過度開發。',p:1},
+    {t:'常見環境問題',l1:'空氣・水・廢棄物污染',l2:'山坡地超限利用',h:'環境警訊：生態破壞影響健康',d:'廢氣與廢水排放污染河川與空氣，過度開發山坡地容易在豪雨時引發土石流。',p:3},
+    {t:'永續土地利用',l1:'綠建築・大眾運輸',l2:'資源回收與濕地保育',h:'解方：與自然共存的綠色城市',d:'多搭捷運公車、做好垃圾分類減量、保留公園綠地與濕地，讓城市可以呼吸。',p:2},false);
+  V['g6-soc:10']=triViz('點點看：全球關連與世界公民',
+    {t:'地球村與全球化',l1:'跨國貿易・文化交流',l2:'傳染病與氣候無國界',h:'全球關連：世界各國緊密相連',d:'我們吃的食物與用的手機來自世界各地；同樣地，氣候變遷與疫情也需要全球一起面對。',p:0},
+    {t:'人權與國際組織',l1:'WHO・WTO・NGO',l2:'臺灣參與國際人道援助',h:'國際參與：發揮臺灣的溫暖力量',d:'透過無國界醫生、慈濟等非政府組織與醫療援外，臺灣在國際社會持續貢獻心力。',p:4},
+    {t:'世界公民行動',l1:'關注 SDGs 永續目標',l2:'從減塑與節能做起',h:'實踐公民責任：在地行動、全球思考',d:'尊重多元文化、支持公平貿易、落實節能減碳，每個人都是負責任的世界公民。',p:2},false);
+
+  /* ---- 小六自然 g6-sci:0..9 ---- */
+  V['g6-sci:0']=triViz('點點看：科學探究與變因控制',
+    {t:'提出假設與變因',l1:'操作・控制・應變變因',l2:'每次只改「一個」',h:'公平實驗的祕密：控制變因',d:'「操作變因」是唯一故意改變的條件；其他條件（控制變因）必須完全相同；最後觀察結果（應變變因）。',p:0},
+    {t:'觀察與記錄',l1:'客觀數據・重複實驗',l2:'避免只做一次就下結論',h:'科學證據：用數據說話',d:'使用尺、碼表、溫度計精準測量並做成表格，多次實驗確認結果一致才可靠。',p:1},
+    {t:'圖表與結論',l1:'長條・折線圖判讀',l2:'驗證假設是否成立',h:'分析結論：圖表讓趨勢一目了然',d:'折線圖適合看隨時間或數值的變化趨勢；若實驗結果與假設不同，要誠實修正想法。',p:2},true);
+
+  V['g6-sci:1']=triViz('點點看：混合物的分離與溶解',
+    {t:'溶解與飽和',l1:'溶質 ＋ 溶劑 ＝ 溶液',l2:'加熱通常溶更多',h:'溶解現象：粒子均勻分散在水中',d:'食鹽或糖放進水裡溶解後看不見，但重量不變（質量守恆）；水溫升高通常能溶解更多溶質。',p:0},
+    {t:'過濾法（濾紙）',l1:'分離「不溶」固體',l2:'砂子留在濾紙上',h:'過濾：利用顆粒大小分離',d:'砂子不溶於水，倒進裝有濾紙的漏斗時，水會流下，砂子會被濾紙攔住。',p:1},
+    {t:'蒸發結晶法',l1:'分離「已溶」固體',l2:'水蒸發留下食鹽',h:'蒸發：利用沸點不同分離',d:'食鹽水無法用濾紙過濾，加熱讓水蒸發變成水蒸氣，鍋底就會留下白色的食鹽結晶。',p:2},true);
+
+  V['g6-sci:2']=triViz('點點看：燃燒、生鏽、發酵與酸鹼',
+    {t:'燃燒三要素',l1:'可燃物＋助燃物＋燃點',l2:'缺一就無法燃燒',h:'燃燒與滅火：拿掉任一要素就熄滅',d:'灑水是降低溫度（低於燃點）；蓋上鍋蓋或用二氧化碳滅火器是隔絕氧氣（助燃物）。',p:3},
+    {t:'氧化與發酵',l1:'鐵生鏽不可逆',l2:'酵母菌發酵產氣體',h:'化學變化：產生了新物質',d:'鐵生鏽產生氧化鐵、麵團發酵產生二氧化碳，都是產生新物質的不可逆變化。',p:1},
+    {t:'酸鹼與指示劑',l1:'石蕊：酸紅鹼藍',l2:'紫色高麗菜汁變色',h:'酸鹼性：用指示劑分辨',d:'酸性（檸檬汁、醋）讓藍色石蕊試紙變紅；鹼性（小蘇打水、肥皂水）讓紅色石蕊變藍。',p:4},false);
+
+  V['g6-sci:3']=triViz('點點看：能量的形式、轉換與熱傳播',
+    {t:'能量會轉換',l1:'電能 → 光能＋熱能',l2:'化學能 → 動能',h:'能量轉換：能量不會憑空消失',d:'吹風機把電能轉成風的動能與熱能；太陽能板把光能轉成電能；食物的化學能讓我們跑跳。',p:1},
+    {t:'電流與通路',l1:'正極 → 負極形成通路',l2:'串聯 vs 並聯',h:'電路：斷路不會亮，並聯互不影響',d:'電池串聯電壓變大燈泡更亮；燈泡並聯時拔掉一顆，另一顆依然會亮。',p:0},
+    {t:'熱的三大傳播',l1:'傳導・對流・輻射',l2:'保溫瓶阻斷三者',h:'熱的傳播：固體傳導、流體對流、真空輻射',d:'保溫瓶的真空夾層阻斷傳導與對流，銀色內壁反射熱輻射，所以能保溫。',p:3},false);
+
+  V['g6-sci:4']=triViz('點點看：力、摩擦力與簡單機械',
+    {t:'摩擦力',l1:'阻礙物體相對運動',l2:'接觸面越粗糙越大',h:'摩擦力：有時要增加、有時要減少',d:'鞋底刻紋路增加摩擦力防滑；腳踏車鏈條塗潤滑油減少摩擦力更好騎。',p:1},
+    {t:'槓桿原理',l1:'施力 × 施力臂 ＝ 抗力 × 抗力臂',l2:'施力臂長就省力',h:'槓桿：看支點、施力點、抗力點位置',d:'開瓶器與剪紙剪刀是省力槓桿（省力但費距離）；烤肉夾與筷子是費力槓桿（省時好操作）。',p:0},
+    {t:'滑輪與輪軸',l1:'定滑輪：改方向不省力',l2:'動滑輪：省力一半',h:'滑輪與輪軸：都是槓桿的變形',d:'方向盤與螺絲起子是輪軸，轉動大輪帶動小軸可以省力；動滑輪省力但要拉兩倍長的繩子。',p:2},false);
+
+  V['g6-sci:5']=triViz('點點看：地磁、指北針與電磁鐵',
+    {t:'地磁與指北針',l1:'指針 N 極指地理北方',l2:'同極相斥、異極相吸',h:'地球是大磁鐵：吸引指北針',d:'指北針受地磁影響指向南北；若把磁鐵或通電電線靠近指北針，指針就會發生偏轉。',p:0},
+    {t:'電磁鐵特性',l1:'通電有磁、斷電消失',l2:'電流反轉、磁極反轉',h:'電磁鐵：可控制開關與磁極方向',d:'漆包線繞在鐵棒上通電就變成電磁鐵，改變電池正負極方向，N、S 極也會對調。',p:1},
+    {t:'增強磁力兩招',l1:'增加電池（電流）',l2:'增加線圈匝數',h:'想吸起更多迴紋針？',d:'串聯更多電池增大電流，或把漆包線多繞幾圈，都能讓電磁鐵的磁力變得更強！',p:3},false);
+
+  V['g6-sci:6']=triViz('點點看：細胞、器官系統與生物分類',
+    {t:'細胞是基本單位',l1:'細胞核・細胞質・細胞膜',l2:'植物多了細胞壁葉綠體',h:'顯微鏡下的細胞：動植物不同點',d:'植物細胞比動物細胞多了保護用的「細胞壁」與行光合作用的「葉綠體」。',p:2},
+    {t:'生物體的層次',l1:'細胞 → 組織 → 器官',l2:'→ 器官系統 → 個體',h:'結構層次：分工合作維持生命',d:'許多相似細胞組成組織，多種組織構成器官（如胃、葉），器官合作成為消化或呼吸系統。',p:0},
+    {t:'生物分類法',l1:'依構造與特徵分類',l2:'脊椎／無脊椎動物',h:'分類檢索表：用二分法特徵區分',d:'哺乳類胎生哺乳、鳥類有羽毛、魚類用鰓呼吸、昆蟲有 6 隻腳與三對步足。',p:1},true);
+
+  V['g6-sci:7']=triViz('點點看：生態系、食物鏈與多樣性',
+    {t:'生產・消費・分解者',l1:'植物製造養分',l2:'菌類分解回歸大地',h:'生態系角色：缺一不可',d:'生產者（植物）行光合作用，消費者吃其他生物，分解者（細菌、真菌）把遺體分解成養分。',p:2},
+    {t:'食物鏈與食物網',l1:'太陽能 → 草 → 兔 → 鷹',l2:'箭頭指向吃的一方',h:'能量流動：網狀結構更穩定',d:'多條食物鏈交織成食物網，生物種類越多（多樣性高），生態系越不容易崩潰。',p:1},
+    {t:'外來種威脅',l1:'強勢搶奪棲地食物',l2:'不任意棄養放生',h:'保育多樣性：守護本土生態',d:'福壽螺、小花蔓澤蘭等外來種缺少天敵，會排擠本土生物生存，因此絕不隨意放生。',p:3},false);
+
+  V['g6-sci:8']=triViz('點點看：水循環、天氣圖與地表',
+    {t:'水循環四步驟',l1:'蒸發 → 凝結成雲',l2:'→ 降水 → 逕流回海',h:'水循環：太陽提供能量推動',d:'海水受熱蒸發上升，在高空遇冷凝結成小水滴形成雲，重了就下雨或下雪回到地面。',p:0},
+    {t:'認識天氣圖',l1:'H 高氣壓晴朗',l2:'L 低氣壓與鋒面多雨',h:'天氣圖：H、L 與冷暖鋒',d:'高氣壓（H）中心空氣下沉天氣晴朗；低氣壓（L）與冷鋒經過時常帶來雲雨與降溫。',p:1},
+    {t:'流水改變地表',l1:'上游侵蝕成峽谷',l2:'下游堆積成平原三角洲',h:'水與地貌：搬運與堆積',d:'河流上游水流急以侵蝕為主（V 形谷），下游水流緩慢泥沙堆積形成肥沃平原。',p:2},false);
+
+  V['g6-sci:9']=triViz('點點看：天然災害、能源與減碳',
+    {t:'常見天然災害',l1:'颱風・豪雨・土石流',l2:'地震避難三步驟',h:'防災警覺：認識環境風險',d:'颱風前固定招牌備妥防災包；豪雨時遠離溪流與山坡地；地震時「趴下、掩護、穩住」。',p:3},
+    {t:'再生 vs 非再生能源',l1:'太陽・風力・水力',l2:'煤・石油・天然氣會耗盡',h:'能源轉型：多用乾淨的再生能源',d:'化石燃料燃燒會產生大量二氧化碳，發展太陽能與離岸風電能減少碳排放。',p:2},
+    {t:'節能減碳行動',l1:'隨手關燈・少一次性的塑膠',l2:'多搭大眾運輸',h:'永續生活：從日常小事做起',d:'選擇在地當季食材、自備環保杯與購物袋、冷氣設定 26–28°C，一起減緩氣候變遷。',p:0},false);
+})();
 
 </script>
 <!-- ===== 國中 7-9 年級獨立資料檔（data/g{年級}-{科目代碼}.js） ===== -->
