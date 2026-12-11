@@ -481,7 +481,7 @@ window.VISUALS['g7-civ:1'] = {
     '</g>' +
     '<g class="vh" data-spot="law">' +
       '<rect x="12" y="130" width="316" height="48" rx="10" fill="#ffe4e6" stroke="#d6455b" stroke-width="2"/>' +
-      '<text x="170" y="150" text-anchor="middle" font-size="11.5" font-weight="800" fill="#a32418">性平三法：校園(性平教育) ・ 職場(性平工作) ・ 一般(性騷防治)</text>' +
+      '<text x="164" y="150" text-anchor="middle" font-size="11" font-weight="800" fill="#a32418">性平三法：校園・職場・一般性騷防治</text>' +
       '<text x="170" y="168" text-anchor="middle" font-size="11" fill="#22304d">家庭暴力求助：撥打 113 保護專線 ／ 聲請民事保護令</text>' +
       '<circle class="vh-dot" cx="318" cy="138" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
       '<text x="318" y="142" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
