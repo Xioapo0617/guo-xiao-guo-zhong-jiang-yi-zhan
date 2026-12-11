@@ -411,3 +411,378 @@ window.UNIT_DATA9.his = [
     ]
   }
 ];
+
+
+window.VISUALS = window.VISUALS || {};
+
+window.VISUALS['g9-his:0'] = {
+  title: '點點看：上古四大河谷文明與古希臘城邦',
+  def: 'river',
+  spots: {
+    river: ['四大河谷文明：大河灌溉促成農業與文字', '兩河流域（楔形文字、漢摩拉比法典）、埃及尼羅河（象形文字、太陽曆、金字塔）、印度河（種姓制度、佛教）、黃河流域（甲骨文）。'],
+    athens: ['雅典（Athens）：海上貿易與「直接民主」', '公民大會由成年男性公民直接投票決定國政（不含婦女、外邦人與奴隸），並發展出蘇格拉底、柏拉圖、亞里斯多德等哲學家。'],
+    sparta: ['斯巴達（Sparta）：尚武精神與「寡頭軍事政治」', '以少數斯巴達公民統治多數被征服者（希洛人），從小實施嚴格軍事訓練，重視集體紀律。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="四大河谷文明與古希臘城邦圖解">' +
+    '<g class="vh" data-spot="river">' +
+      '<rect x="12" y="14" width="316" height="72" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="170" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#8a4d00">上古四大河谷文明</text>' +
+      '<text x="170" y="54" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">兩河(漢摩拉比法典) ・ 埃及(金字塔/太陽曆)</text>' +
+      '<text x="170" y="72" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">印度(種姓/佛教) ・ 黃河(甲骨文)</text>' +
+      '<circle class="vh-dot" cx="316" cy="24" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="316" y="28" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="athens">' +
+      '<rect x="12" y="96" width="152" height="88" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="88" y="116" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">雅典（海洋商業）</text>' +
+      '<text x="88" y="138" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">直接民主（公民大會）</text>' +
+      '<text x="88" y="158" text-anchor="middle" font-size="10.5" fill="#20509e">哲學・戲劇・帕德嫩神廟</text>' +
+      '<text x="88" y="174" text-anchor="middle" font-size="10" fill="#5a6a8a">婦女與奴隸無公民權</text>' +
+      '<circle class="vh-dot" cx="154" cy="104" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="108" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="sparta">' +
+      '<rect x="176" y="96" width="152" height="88" rx="10" fill="#fee2e2" stroke="#d63a2f" stroke-width="2"/>' +
+      '<text x="252" y="116" text-anchor="middle" font-size="12.5" font-weight="800" fill="#a32418">斯巴達（內陸農業）</text>' +
+      '<text x="252" y="138" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">寡頭軍事體制</text>' +
+      '<text x="252" y="158" text-anchor="middle" font-size="10.5" fill="#a32418">尚武教育・重視紀律</text>' +
+      '<text x="252" y="174" text-anchor="middle" font-size="10" fill="#5a6a8a">波希戰爭後與雅典對抗</text>' +
+      '<circle class="vh-dot" cx="318" cy="104" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="108" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-his:1'] = {
+  title: '點點看：古羅馬政體演變與世界三大宗教',
+  def: 'rome',
+  spots: {
+    rome: ['古羅馬三階段：王政 → 共和（十二表法）→ 帝國', '共和時期貴族與平民妥協頒布《十二表法》（成文法基礎）；屋大維開啟羅馬帝國「羅馬和平」；後期分裂為東西羅馬（476年西羅馬滅亡）。'],
+    chr: ['基督教：源自巴勒斯坦猶太教，羅馬帝國定為國教', '耶穌傳揚愛與救贖；君士坦丁大帝頒布《米蘭詔書》合法化，狄奧多西定為國教，成為中古歐洲精神核心。'],
+    isl: ['伊斯蘭教（7世紀）：穆罕默德創立於阿拉伯半島', '經典為《古蘭經》，信奉唯一真主阿拉，奉行「五功」，政教合一迅速建立橫跨歐亞非的帝國。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="古羅馬與世界三大宗教圖解">' +
+    '<g class="vh" data-spot="rome">' +
+      '<rect x="12" y="14" width="316" height="66" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="170" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">古羅馬演變：王政 → 共和（十二表法）→ 帝國</text>' +
+      '<text x="170" y="54" text-anchor="middle" font-size="11" fill="#22304d">凱撒→屋大維(奧古斯都) ｜ 建築：圓拱、水道橋、萬神殿</text>' +
+      '<text x="170" y="70" text-anchor="middle" font-size="10.5" font-weight="700" fill="#d63a2f">395年分裂為東、西羅馬；476年西羅馬滅亡(中古開始)</text>' +
+      '<circle class="vh-dot" cx="316" cy="24" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="316" y="28" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="chr">' +
+      '<rect x="12" y="90" width="152" height="94" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="88" y="112" text-anchor="middle" font-size="12.5" font-weight="800" fill="#8a4d00">基督教（一神教）</text>' +
+      '<text x="88" y="134" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">《聖經》・耶穌基督</text>' +
+      '<text x="88" y="154" text-anchor="middle" font-size="10.5" fill="#8a4d00">米蘭詔書合法化</text>' +
+      '<text x="88" y="172" text-anchor="middle" font-size="10.5" fill="#22304d">後成羅馬帝國國教</text>' +
+      '<circle class="vh-dot" cx="154" cy="98" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="102" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="isl">' +
+      '<rect x="176" y="90" width="152" height="94" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="252" y="112" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0d5c42">伊斯蘭教（7世紀）</text>' +
+      '<text x="252" y="134" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">《古蘭經》・穆罕默德</text>' +
+      '<text x="252" y="154" text-anchor="middle" font-size="10.5" fill="#0d5c42">麥加・五功・政教合一</text>' +
+      '<text x="252" y="172" text-anchor="middle" font-size="10.5" fill="#22304d">兼通歐亞（與佛教並三大）</text>' +
+      '<circle class="vh-dot" cx="318" cy="98" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="102" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-his:2'] = {
+  title: '點點看：中古歐洲封建莊園與伊斯蘭文化橋樑',
+  def: 'feudal',
+  spots: {
+    feudal: ['中古西歐封建制度：土地采邑與主從契約', '國王分封土地給貴族（諸侯），貴族再分封給騎士，雙方互有「保護與效忠」的契約義務；但「我的附庸的附庸，不是我的附庸」，王權分散。'],
+    manor: ['莊園經濟：自給自足、農奴耕作（三田制）', '商業萎縮下，莊園生產生活所需一切物品；農奴束縛於土地上，須向領主繳納稅賦與服勞役。'],
+    arab: ['伊斯蘭黃金時代（阿拔斯王朝）：歐亞文化橋樑', '翻譯並保存古希臘典籍，吸收印度數字（阿拉伯數字）與中國造紙術、火藥、指南針並西傳歐洲，為文藝復興鋪路。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="中古歐洲封建與伊斯蘭黃金時代圖解">' +
+    '<g class="vh" data-spot="feudal">' +
+      '<rect x="12" y="14" width="156" height="170" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="90" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#8a4d00">西歐封建金字塔</text>' +
+      '<polygon points="90,46 66,76 114,76" fill="#fbbf24" stroke="#8a4d00"/><text x="90" y="69" text-anchor="middle" font-size="10.5" font-weight="800" fill="#4a3200">國王</text>' +
+      '<polygon points="64,80 116,80 128,110 52,110" fill="#fde68a" stroke="#8a4d00"/><text x="90" y="100" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">貴族／騎士</text>' +
+      '<polygon points="50,114 130,114 146,144 34,144" fill="#fef3c7" stroke="#8a4d00"/><text x="90" y="134" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">農奴（莊園）</text>' +
+      '<text x="90" y="168" text-anchor="middle" font-size="10.5" font-weight="700" fill="#8a4d00">主從契約・地方分權</text>' +
+      '<circle class="vh-dot" cx="158" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="158" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="manor">' +
+      '<rect x="176" y="14" width="152" height="80" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="252" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">莊園與十字軍影響</text>' +
+      '<text x="252" y="54" text-anchor="middle" font-size="10.5" fill="#22304d">莊園：自給自足・三田制</text>' +
+      '<text x="252" y="74" text-anchor="middle" font-size="10.5" font-weight="700" fill="#20509e">十字軍東征促進東西貿易</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="arab">' +
+      '<rect x="176" y="104" width="152" height="80" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="252" y="124" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">伊斯蘭文化橋樑</text>' +
+      '<text x="252" y="146" text-anchor="middle" font-size="10.5" fill="#22304d">保存古希臘典籍</text>' +
+      '<text x="252" y="166" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0d5c42">西傳造紙術・指南針・數字</text>' +
+      '<circle class="vh-dot" cx="318" cy="112" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="116" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-his:3'] = {
+  title: '點點看：文藝復興、大航海三角貿易與宗教改革',
+  def: 'ren',
+  spots: {
+    ren: ['文藝復興（14～16世紀）：從「神本」轉向「人文主義」', '源於義大利佛羅倫斯，復興古希臘羅馬文化，重視現世人生與人的價值（達文西、米開朗基羅、莎士比亞）。'],
+    trade: ['大航海與大西洋三角貿易（哥倫布大交換）', '歐洲運工業品換非洲黑奴 → 黑奴送往美洲種植甘蔗菸草與開採白銀 → 美洲原物料運回歐洲。白銀大量流入促使中國明朝實施「一條鞭法」。'],
+    ref: ['宗教改革（1517）：馬丁路德提出《九十五條論綱》', '反對教會販售「贖罪券」，主張「因信稱義」與人人可讀《聖經》，基督教分裂出「新教」（路德教派、喀爾文教派、英國國教派）。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="文藝復興大航海與宗教改革圖解">' +
+    '<g class="vh" data-spot="trade">' +
+      '<rect x="12" y="14" width="166" height="170" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="95" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#20509e">大西洋三角貿易</text>' +
+      '<circle cx="130" cy="60" r="16" fill="#93c5fd" stroke="#20509e"/><text x="130" y="64" text-anchor="middle" font-size="10.5" font-weight="800">歐洲</text>' +
+      '<circle cx="130" cy="144" r="16" fill="#fde68a" stroke="#8a4d00"/><text x="130" y="148" text-anchor="middle" font-size="10.5" font-weight="800">非洲</text>' +
+      '<circle cx="48" cy="102" r="16" fill="#a7f3d0" stroke="#0d5c42"/><text x="48" y="106" text-anchor="middle" font-size="10.5" font-weight="800">美洲</text>' +
+      '<line x1="130" y1="78" x2="130" y2="124" stroke="#d63a2f" stroke-width="2"/>' +
+      '<line x1="114" y1="136" x2="64" y2="112" stroke="#d63a2f" stroke-width="2"/>' +
+      '<line x1="64" y1="92" x2="114" y2="68" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="95" y="176" text-anchor="middle" font-size="10" font-weight="700" fill="#20509e">黑奴・白銀・物種大交換</text>' +
+      '<circle class="vh-dot" cx="168" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="168" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="ren">' +
+      '<rect x="186" y="14" width="142" height="80" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="257" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">文藝復興（義大利）</text>' +
+      '<text x="257" y="54" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">核心：人文主義</text>' +
+      '<text x="257" y="74" text-anchor="middle" font-size="10.5" fill="#8a4d00">達文西・方言文學</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="ref">' +
+      '<rect x="186" y="104" width="142" height="80" rx="10" fill="#fee2e2" stroke="#d63a2f" stroke-width="2"/>' +
+      '<text x="257" y="124" text-anchor="middle" font-size="12" font-weight="800" fill="#a32418">宗教改革（新教）</text>' +
+      '<text x="257" y="146" text-anchor="middle" font-size="10.5" font-weight="700" fill="#22304d">馬丁路德：因信稱義</text>' +
+      '<text x="257" y="166" text-anchor="middle" font-size="10.5" fill="#a32418">反贖罪券・耶穌會改革</text>' +
+      '<circle class="vh-dot" cx="318" cy="112" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="116" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-his:4'] = {
+  title: '點點看：科學革命、啟蒙運動與三大革命脈絡',
+  def: 'sci',
+  spots: {
+    sci: ['科學革命（16～17世紀）：以觀察實驗驗證自然規律', '哥白尼「日心說」、伽利略望遠鏡觀測、牛頓「萬有引力定律」與三大運動定律，奠定現代科學方法。'],
+    enl: ['啟蒙運動（18世紀）：將「理性」應用於人類社會與政治', '洛克（天賦人權）、孟德斯鳩（行政、立法、司法三權分立）、盧梭（主權在民）、伏爾泰（言論自由），直接啟發美法革命。'],
+    rev: ['英、美、法三大民主革命', '英國《權利法案》（1689）確立君主立憲；美國《獨立宣言》（1776）建立三權分立共和國；法國《人權宣言》（1789）與拿破崙《拿破崙法典》傳播自由平等。']
+  },
+  svg: '<svg viewBox="0 0 340 195" role="img" aria-label="科學革命啟蒙運動與三大革命圖解">' +
+    '<g class="vh" data-spot="sci">' +
+      '<rect x="14" y="14" width="312" height="50" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="28" y="34" font-size="12.5" font-weight="800" fill="#0d5c42">1. 科學革命（16-17世紀）</text>' +
+      '<text x="28" y="52" font-size="11" fill="#22304d">哥白尼(日心說) → 伽利略 → 牛頓(萬有引力・實驗理性)</text>' +
+      '<circle class="vh-dot" cx="314" cy="24" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="314" y="28" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="enl">' +
+      '<rect x="14" y="72" width="312" height="50" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="28" y="92" font-size="12.5" font-weight="800" fill="#8a4d00">2. 啟蒙運動（18世紀）</text>' +
+      '<text x="28" y="110" font-size="11" fill="#22304d">洛克(天賦人權)・孟德斯鳩(三權分立)・盧梭(主權在民)</text>' +
+      '<circle class="vh-dot" cx="314" cy="82" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="314" y="86" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="rev">' +
+      '<rect x="14" y="130" width="312" height="52" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="28" y="150" font-size="12.5" font-weight="800" fill="#20509e">3. 三大政治革命</text>' +
+      '<text x="28" y="168" font-size="11" fill="#22304d">英《權利法案》(君主立憲) → 美獨立 → 法《人權宣言》</text>' +
+      '<circle class="vh-dot" cx="314" cy="140" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="314" y="144" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-his:5'] = {
+  title: '點點看：工業革命影響與十九世紀民族統一／改革',
+  def: 'ind',
+  spots: {
+    ind: ['工業革命（18世紀末起於英國）：機器取代人力', '瓦特改良蒸汽機推動工廠制度與鐵路輪船。經濟上「資本主義」自由放任興起，也因貧富懸殊催生馬克思「社會主義」。'],
+    unify: ['德意志與義大利統一（民族主義）', '義大利：加富爾外交＋加里波底紅衫軍；德國：普魯士首相俾斯麥採「鐵血政策」，連敗丹、奧、法後於 1871 年建立德意志帝國。'],
+    ref: ['俄國農奴解放 ＆ 日本明治維新（1868）', '俄國亞歷山大二世解放農奴；日本推翻幕府，推行「殖產興業、富國強兵、文明開化」，成為亞洲唯一擺脫殖民並躋身列強的國家。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="工業革命與十九世紀民族主義圖解">' +
+    '<g class="vh" data-spot="ind">' +
+      '<rect x="12" y="14" width="316" height="64" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="170" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#8a4d00">工業革命（始於英國棉紡織＋瓦特蒸汽機）</text>' +
+      '<text x="170" y="54" text-anchor="middle" font-size="11" fill="#22304d">都市化・工廠制度・資本主義(亞當斯密) vs 社會主義(馬克思)</text>' +
+      '<circle class="vh-dot" cx="316" cy="24" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="316" y="28" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="unify">' +
+      '<rect x="12" y="88" width="152" height="96" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="88" y="110" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">德、義統一（1870s）</text>' +
+      '<text x="88" y="134" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">德：俾斯麥「鐵血政策」</text>' +
+      '<text x="88" y="154" text-anchor="middle" font-size="10.5" fill="#20509e">義：加富爾＋加里波底</text>' +
+      '<text x="88" y="172" text-anchor="middle" font-size="10" fill="#5a6a8a">民族主義浪潮高漲</text>' +
+      '<circle class="vh-dot" cx="154" cy="96" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="100" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="ref">' +
+      '<rect x="176" y="88" width="152" height="96" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="252" y="110" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0d5c42">俄國與日本改革</text>' +
+      '<text x="252" y="134" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">日：明治維新（西化強兵）</text>' +
+      '<text x="252" y="154" text-anchor="middle" font-size="10.5" fill="#0d5c42">俄：1861 解放農奴</text>' +
+      '<text x="252" y="172" text-anchor="middle" font-size="10" fill="#5a6a8a">日本躍升亞洲唯一列強</text>' +
+      '<circle class="vh-dot" cx="318" cy="96" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="100" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-his:6'] = {
+  title: '點點看：新帝國主義與第一次世界大戰陣營對照',
+  def: 'imp',
+  spots: {
+    imp: ['新帝國主義（19世紀末）：工業革命後搶奪原料與市場', '非洲幾乎被瓜分殆盡（僅衣索比亞、賴比瑞亞保持獨立）；巴爾幹半島因民族與宗教衝突複雜，被稱為「歐洲火藥庫」。'],
+    camp: ['一戰兩大陣營（1914–1918）：同盟國 vs 協約國', '同盟國（德、奧匈、鄂圖曼土耳其）；協約國（英、法、俄，後義大利倒戈與美國1917參戰）。導火線為「塞拉耶佛事件」。'],
+    end: ['戰後結果：俄國革命、凡爾賽條約與國際聯盟', '1917 俄國爆發「十月革命」（列寧建立世界第一個共產政權）；1919 巴黎和會《凡爾賽條約》嚴懲德國，埋下二戰隱憂。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="第一次世界大戰陣營對照圖解">' +
+    '<g class="vh" data-spot="imp">' +
+      '<rect x="12" y="14" width="316" height="48" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="170" y="34" text-anchor="middle" font-size="12" font-weight="800" fill="#8a4d00">導火線：1914 塞拉耶佛事件（巴爾幹「歐洲火藥庫」）</text>' +
+      '<text x="170" y="52" text-anchor="middle" font-size="10.5" fill="#22304d">背景：新帝國主義瓜分亞非、軍備競賽與秘密結盟</text>' +
+      '<circle class="vh-dot" cx="316" cy="24" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="316" y="28" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="camp">' +
+      '<rect x="12" y="70" width="152" height="64" rx="10" fill="#fee2e2" stroke="#d63a2f" stroke-width="2"/>' +
+      '<text x="88" y="90" text-anchor="middle" font-size="12.5" font-weight="800" fill="#a32418">同盟國</text>' +
+      '<text x="88" y="110" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">德、奧匈、鄂圖曼</text>' +
+      '<text x="88" y="126" text-anchor="middle" font-size="10" fill="#a32418">（義原屬同盟後倒戈）</text>' +
+      '<rect x="176" y="70" width="152" height="64" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="252" y="90" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">協約國（勝）</text>' +
+      '<text x="252" y="110" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">英、法、俄 ＋ 美、義、日</text>' +
+      '<text x="252" y="126" text-anchor="middle" font-size="10" fill="#20509e">1917 美國因無限制潛艇戰參戰</text>' +
+      '<circle class="vh-dot" cx="318" cy="78" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="82" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="end">' +
+      '<rect x="12" y="142" width="316" height="44" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="170" y="161" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0d5c42">戰後：《凡爾賽條約》嚴懲德國 ＋ 國際聯盟（美未加入）</text>' +
+      '<text x="170" y="177" text-anchor="middle" font-size="10.5" fill="#22304d">1917 俄國十月革命（列寧建立蘇維埃政權）</text>' +
+      '<circle class="vh-dot" cx="318" cy="150" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="154" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-his:7'] = {
+  title: '點點看：1929 經濟大恐慌與兩條截然不同的出路',
+  def: 'crash',
+  spots: {
+    crash: ['1929 紐約華爾街股市崩盤 → 全球經濟大恐慌', '生產過剩與金融投機泡沫破裂，引發銀行倒閉、工廠停工、失業率暴增，衝擊全球資本主義世界。'],
+    newdeal: ['民主陣營對策：美國「羅斯福新政」（政府介入救市）', '打破「自由放任」，由政府推動大型公共工程（如田納西河谷開發）、建立社會安全制度，創造就業機會。'],
+    fascism: ['德、義、日對策：走向極權法西斯與軍事擴張', '德國希特勒（納粹黨，反猶太與撕毀凡爾賽條約）、義大利墨索里尼（法西斯黨）、日本軍部（九一八事變侵華），以戰爭轉移國內危機。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="經濟大恐慌與極權政權興起圖解">' +
+    '<g class="vh" data-spot="crash">' +
+      '<rect x="40" y="14" width="260" height="54" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="170" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#8a4d00">1929 全球經濟大恐慌（美股崩盤）</text>' +
+      '<text x="170" y="54" text-anchor="middle" font-size="10.5" fill="#22304d">銀行倒閉・大量失業・保護關稅壁壘</text>' +
+      '<circle class="vh-dot" cx="290" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="290" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<line x1="120" y1="68" x2="88" y2="96" stroke="#94a3b8" stroke-width="2.5"/>' +
+    '<line x1="220" y1="68" x2="252" y2="96" stroke="#94a3b8" stroke-width="2.5"/>' +
+    '<g class="vh" data-spot="newdeal">' +
+      '<rect x="12" y="96" width="152" height="88" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="88" y="116" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">美國：羅斯福新政</text>' +
+      '<text x="88" y="138" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">政府主動干預經濟</text>' +
+      '<text x="88" y="158" text-anchor="middle" font-size="10.5" fill="#20509e">興建公共工程・社福</text>' +
+      '<text x="88" y="174" text-anchor="middle" font-size="10" fill="#5a6a8a">維持民主體制</text>' +
+      '<circle class="vh-dot" cx="154" cy="104" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="108" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="fascism">' +
+      '<rect x="176" y="96" width="152" height="88" rx="10" fill="#fee2e2" stroke="#d63a2f" stroke-width="2"/>' +
+      '<text x="252" y="116" text-anchor="middle" font-size="12.5" font-weight="800" fill="#a32418">德義日：極權擴張</text>' +
+      '<text x="252" y="138" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">希特勒・墨索里尼</text>' +
+      '<text x="252" y="158" text-anchor="middle" font-size="10.5" fill="#a32418">對外侵略轉移危機</text>' +
+      '<text x="252" y="174" text-anchor="middle" font-size="10" fill="#5a6a8a">終致第二次世界大戰</text>' +
+      '<circle class="vh-dot" cx="318" cy="104" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="108" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-his:8'] = {
+  title: '點點看：第二次世界大戰關鍵轉折與聯合國建立',
+  def: 'start',
+  spots: {
+    start: ['軸心國擴張與全面開戰（1939–1941）', '英法起初採「姑息政策」（慕尼黑會議）縱容德國；1939 德國閃擊波蘭，歐戰爆發。1941 德攻蘇、日偷襲珍珠港，美國參戰，形成「同盟國 vs 軸心國（德義日）」。'],
+    turn: ['戰爭轉折與軸心國敗降（1942–1945）', '太平洋中途島海戰、東線史達林格勒戰役、1944 諾曼第登陸反攻歐陸；1945 德國投降，美國對廣島長崎投原子彈後日本無條件投降。'],
+    un: ['戰後新秩序：聯合國（UN）取代國際聯盟', '1945 年成立，總部設於紐約，安理會五常任理事國（美、蘇/俄、英、法、中）擁有「否決權」，具備維持和平部隊。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="第二次世界大戰與聯合國圖解">' +
+    '<g class="vh" data-spot="start">' +
+      '<rect x="14" y="14" width="312" height="52" rx="10" fill="#fee2e2" stroke="#d63a2f" stroke-width="2"/>' +
+      '<text x="28" y="34" font-size="12" font-weight="800" fill="#a32418">1939–1941 戰火擴大</text>' +
+      '<text x="28" y="53" font-size="10.5" fill="#22304d">姑息失敗 → 1939 德侵波蘭 → 1941 珍珠港事變(美參戰)</text>' +
+      '<circle class="vh-dot" cx="314" cy="24" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="314" y="28" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="turn">' +
+      '<rect x="14" y="74" width="312" height="54" rx="10" fill="#fff3d6" stroke="#e08a00" stroke-width="2"/>' +
+      '<text x="28" y="94" font-size="12" font-weight="800" fill="#8a4d00">1942–1945 關鍵轉折與終戰</text>' +
+      '<text x="28" y="114" font-size="10.5" fill="#22304d">中途島・史達林格勒 → 1944 諾曼第登陸 → 1945 德日投降</text>' +
+      '<circle class="vh-dot" cx="314" cy="84" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="314" y="88" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="un">' +
+      '<rect x="14" y="136" width="312" height="48" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="28" y="156" font-size="12" font-weight="800" fill="#20509e">戰後秩序：聯合國（UN）1945 成立</text>' +
+      '<text x="28" y="174" font-size="10.5" fill="#22304d">安理會五常任理事國（美、俄、英、法、中）具「否決權」</text>' +
+      '<circle class="vh-dot" cx="314" cy="146" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="314" y="150" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
+
+window.VISUALS['g9-his:9'] = {
+  title: '點點看：冷戰兩極對峙、蘇聯解體與當代局勢',
+  def: 'usa',
+  spots: {
+    usa: ['民主陣營（美國領導）：圍堵政策、馬歇爾計畫、北約', '美援協助西歐經濟復興（馬歇爾計畫），並成立軍事組織「北大西洋公約組織（NATO）」，在亞洲歷經韓戰、越戰。'],
+    ussr: ['共產陣營（蘇聯領導）：鐵幕、柏林圍牆、華沙公約', '控制東歐共產國家，成立「華沙公約組織」抗衡北約，1962 年古巴飛彈危機一度將美蘇推向核戰邊緣。'],
+    end: ['冷戰結束（1989–1991）：柏林圍牆倒塌與蘇聯解體', '戈巴契夫改革開放後，1989 東歐劇變、柏林圍牆倒塌，1991 蘇聯正式解體，兩極對抗結束，世界邁向歐盟、中國等多極化與區域整合。']
+  },
+  svg: '<svg viewBox="0 0 340 198" role="img" aria-label="冷戰兩極對峙與蘇聯解體圖解">' +
+    '<g class="vh" data-spot="usa">' +
+      '<rect x="12" y="14" width="152" height="106" rx="10" fill="#dbeafe" stroke="#2d7ff9" stroke-width="2"/>' +
+      '<text x="88" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#20509e">美國民主陣營</text>' +
+      '<text x="88" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">圍堵政策</text>' +
+      '<text x="88" y="76" text-anchor="middle" font-size="10.5" fill="#20509e">馬歇爾計畫(美援西歐)</text>' +
+      '<text x="88" y="96" text-anchor="middle" font-size="10.5" font-weight="700" fill="#20509e">軍事：北約 (NATO)</text>' +
+      '<circle class="vh-dot" cx="154" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="154" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">1</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="ussr">' +
+      '<rect x="176" y="14" width="152" height="106" rx="10" fill="#fee2e2" stroke="#d63a2f" stroke-width="2"/>' +
+      '<text x="252" y="34" text-anchor="middle" font-size="12.5" font-weight="800" fill="#a32418">蘇聯共產陣營</text>' +
+      '<text x="252" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#22304d">鐵幕・東歐附庸國</text>' +
+      '<text x="252" y="76" text-anchor="middle" font-size="10.5" fill="#a32418">柏林圍牆・古巴危機</text>' +
+      '<text x="252" y="96" text-anchor="middle" font-size="10.5" font-weight="700" fill="#a32418">軍事：華沙公約組織</text>' +
+      '<circle class="vh-dot" cx="318" cy="22" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="26" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">2</text>' +
+    '</g>' +
+    '<g class="vh" data-spot="end">' +
+      '<rect x="12" y="130" width="316" height="56" rx="10" fill="#d1fae5" stroke="#159a6c" stroke-width="2"/>' +
+      '<text x="170" y="150" text-anchor="middle" font-size="12" font-weight="800" fill="#0d5c42">冷戰終結：1989 柏林圍牆倒塌 → 1991 蘇聯解體</text>' +
+      '<text x="170" y="170" text-anchor="middle" font-size="10.5" fill="#22304d">當代趨勢：歐盟整合、第三世界不結盟運動、全球化與反恐</text>' +
+      '<circle class="vh-dot" cx="318" cy="138" r="8.5" fill="#ffc93c" stroke="#b97e00" stroke-width="1.5"/>' +
+      '<text x="318" y="142" text-anchor="middle" font-size="11" font-weight="900" fill="#4a3200">3</text>' +
+    '</g>' +
+  '</svg>'
+};
